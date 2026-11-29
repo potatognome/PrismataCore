@@ -4,9 +4,9 @@
 
 id: PRISMATACORE-README
 udi: prismata.core.git.readme
-version: 1.1.0
+version: 1.1.1
 created: 2026-10-13
-last updated: 2026-11-15
+last updated: 2026-11-27
 
 ---
 
@@ -26,7 +26,7 @@ It contains no preview engine, no SDK tooling, and no tenant metadata.
 ### 1. Common Metadata Framework (CMF)
 PrismataCore defines the CMF envelope used to store every metadata object
 in the ecosystem. CMF provides a stable, future‑proof capsule, each containing
-exactly 10 fields represented in the following order:
+exactly 11 fields represented in the following order:
 
 #### The 5 *Descriptor* Fields - udi, id, kind, version, tenant
 Purpose: Find what you are looking for or identify what you have
@@ -41,6 +41,7 @@ Purpose: Cover all Content, Scope, Governance, Status & Metadata
 - source
 - metadata
 - relations
+- validation
 - notes
 - content
 
