@@ -3,7 +3,8 @@
 **Primary repository:** PrismataCore  
 **Timestamp:** 2026-11-29 19:43:00 -05:00  
 **Status:** READ-ONLY, PROPOSAL-BASED, FINAL  
-**Final Viability Score: 83.52/100**  
+**Final Viability Score: 83.52/100**
+**Previous Viability Score: 77.38/100**
 **Viability Band: Strong**
 
 ## Executive Summary

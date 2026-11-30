@@ -3,23 +3,24 @@
 **Status:** READ-ONLY, PROPOSAL-BASED  
 **Analysis timestamp:** 2026-11-29 19:40:00 -05:00  
 **Composite score:** 80.63/100
+**Previous score:** 78/100
 
 ## Summary
 
 Execution layers are structurally solid but not fully release-ready. The major blockers remain evidence-chain completeness, roadmap gating/ownership, and closure of known implementation document defects.
 
-## Layer Scores
+## File-by-File Scores
 
-| File | Score |
-|---|---:|
-| 3-01-requirements.yaml | 82 |
-| 3-02-risks.yaml | 80 |
-| 3-03-roadmap.yaml | 71 |
-| 4-01-interfaces.yaml | 88 |
-| 4-02-data-model.yaml | 85 |
-| 4-03-storage.yaml | 79 |
-| 4-04-configuration.yaml | 84 |
-| 4-05-development.yaml | 77 |
+| File | Previous | Score | Change |
+|---|---|---|---:|
+| 3-01-requirements.yaml | 82 | 82 | 0 |
+| 3-02-risks.yaml | 84 | 80 | -4 |
+| 3-03-roadmap.yaml | 68 | **71** | +3 |
+| 4-01-interfaces.yaml | 88 | 88 | 0 |
+| 4-02-data-model.yaml | 84 | 85 | +1 |
+| 4-03-storage.yaml | 78 | **79** | +1 |
+| 4-04-configuration.yaml | 84 | 84 | 0 |
+| 4-05-development.yaml | 76 | **77** | +1 |
 
 ## Key Findings
 

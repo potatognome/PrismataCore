@@ -12,12 +12,13 @@ source:
 
 metadata:
   name: Development
+  
   description: >
     Defines the development lifecycle, capability onboarding,
     ingestion processes, bootstrap processes, compliance
     expectations, registration workflows, and development
     practices used throughout the Prismata ecosystem.
-
+    
   tags:
     - prismata
     - development

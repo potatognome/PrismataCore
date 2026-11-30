@@ -1,6 +1,5 @@
 id: KAD-PRISMATA-4-02-DATA-MODEL
 udi: prismata.kad.implementation.data-model
-kind: KAD
 kind: knowledge architecture document
 version: 1.0.7
 tenant: null

@@ -3,6 +3,7 @@
 **Status:** READ-ONLY, PROPOSAL-BASED  
 **Analysis timestamp:** 2026-11-29 19:41:00 -05:00  
 **Composite score:** 79.00/100
+**Previous score:** 76.00/100
 
 ## Summary
 
@@ -10,14 +11,14 @@ Knowledge/reference governance is mature, but evidence population is still shall
 
 ## Layer Scores
 
-| File | Score |
-|---|---:|
-| 5-01-research.yaml | 79 |
-| 5-02-lessons-learned.yaml | 76 |
-| 5-03-retrospectives.yaml | 77 |
-| 9-01-glossary.yaml | 84 |
-| 9-02-appendices.yaml | 86 |
-| 9-03-references.yaml | 72 |
+| File | Previous | Score | Change |
+|---|---|---|---:|
+| 5-01-research.yaml | 78 | **79** | +1 |
+| 5-02-lessons-learned.yaml | 74 | **76** | +2 |
+| 5-03-retrospectives.yaml | 76 | **77** | +1 |
+| 9-01-glossary.yaml | 83 | 84 | +1 |
+| 9-02-appendices.yaml | 86 | 86 | 0 |
+| 9-03-references.yaml | 68 | **72** | +4 |
 
 ## Key Findings
 

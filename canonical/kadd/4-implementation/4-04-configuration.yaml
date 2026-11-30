@@ -12,6 +12,7 @@ source:
 
 metadata:
   name: Configuration
+  
   description: >
     Defines the configuration architecture, precedence
     hierarchy, inheritance model, override behavior,

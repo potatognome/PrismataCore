@@ -3,6 +3,7 @@
 ## Last Updated: 2026-10-27
 
 ## Purpose
+
 Agents must generate the canonical PrismataCore schema set and core validators.
 All schemas MUST conform to the Canonical Metadata Format (CMF) and runtime
 Prismata Schematic Object (PSO) model.

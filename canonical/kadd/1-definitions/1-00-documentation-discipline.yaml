@@ -1,13 +1,13 @@
-id: KAD-PRISMATA-1-00-DOCUMENTATION-DISCIPLINE
-udi: prismata.kad.definitions.documentation-discipline
+id: KAD-KADD-1-00-DOCUMENTATION-DISCIPLINE
+udi: kadd.kad.definitions.documentation-discipline
 kind: knowledge architecture document
-version: 1.0.10
+version: 2.0.0
 tenant: null
 
 source:
   author: Principal
   created: 2026-10-28
-  last-updated: 2026-11-27
+  last-updated: 2026-11-30
   path: canonical/kadd/1-definitions/1-00-documentation-discipline.yaml
 
 metadata:
@@ -16,7 +16,8 @@ metadata:
     Layered architecture-first documentation discipline for project documentation.
   tags:
     - plan-documents
-    - standards
+    - architectural discipline
+    - standard of practice
     - project-documentation
 
 relations:
