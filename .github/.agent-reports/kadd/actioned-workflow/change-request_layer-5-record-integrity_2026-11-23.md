@@ -1,6 +1,7 @@
 # KADD Change Request: Layer 5 Record Identity and Integrity
 
-**Status:** Draft
+**Status:** Actioned
+**Actioned Date:** 2026-11-27
 **Date Submitted:** 2026-11-23
 **Submitted By:** KADD Knowledge Analysis Agent
 **Priority:** High
@@ -139,9 +140,9 @@ Optionally add one actual research record for the 2026-11-23 KADD review cycle a
 
 ## Decision & Approval
 
-- [ ] Approved
+- [x] Approved
 - [ ] Approved with modifications
 - [ ] Deferred
 - [ ] Rejected
 
-**Principal:** Pending
+**Principal:** Approved

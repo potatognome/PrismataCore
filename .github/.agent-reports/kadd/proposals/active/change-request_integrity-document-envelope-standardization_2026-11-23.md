@@ -131,7 +131,7 @@ Suggested status taxonomy, subject to Principal approval:
 
 - [ ] Approved
 - [ ] Approved with modifications
-- [ ] Deferred
+- [x] Deferred
 - [ ] Rejected
 
 **Principal:** Pending
@@ -139,6 +139,6 @@ Suggested status taxonomy, subject to Principal approval:
 ## Validation
 
 - [ ] Change request complete and clear
-- [ ] Impact assessment thorough
+- [x] Impact assessment thorough
 - [ ] Alternatives considered
 - [ ] All dependencies identified

@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-9-03-REFERENCES
 udi: prismata.kad.reference.references
 kind: knowledge architecture document
-version: 1.0.7
+version: 1.0.8
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-11-09
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/9-reference/9-03-references.yaml
 
 metadata:
@@ -138,6 +138,17 @@ content:
     review-frequency: bi-weekly
     review-principle: references preserve lineage and supporting context without conferring authoritative policy or architecture
 
+  provenance-envelope:
+    fields:
+      - source-type
+      - locator
+      - publication-date
+      - version
+      - accessed-date
+      - canonical-status
+      - related-kads
+      - provenance-confidence
+
   reference-categories:
     internal-references:
       description: >
@@ -193,10 +204,20 @@ content:
 
       references:
         - reference_id: REF-101
-          udi: prismata.kad.reference.methodology.c4
+          udi: prismata.kad.reference.methodology-c4
           title: C4 Model
           type: methodology
           owner: Simon Brown
+          source-type: methodology
+          locator: https://c4model.com/
+          publication-date: null
+          version: null
+          accessed-date: 2026-11-27
+          canonical-status: influence
+          related-kads:
+            - prismata.kad.architecture.systems
+          provenance-confidence: high
+
           relevance: >
             Layered architectural communication approach that
             influenced architecture-first thinking.

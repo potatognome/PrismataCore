@@ -1,6 +1,7 @@
 # KADD Change Request: Relationship KAD Hierarchy
 
-**Status:** Draft  
+**Status:** Actioned
+**Actioned Date:** 2026-11-27
 **Date Submitted:** 2026-11-23  
 **Submitted By:** KADD Foundation Analysis Agent  
 **Priority:** High  
@@ -142,16 +143,16 @@ The exact descriptions and cardinalities require Principal/architecture-team rev
 
 ## Decision & Approval
 
-- [ ] Approved
+- [x] Approved
 - [ ] Approved with modifications
 - [ ] Deferred
 - [ ] Rejected
 
-**Principal:** Pending
+**Principal:** Approved
 
 ## Validation
 
-- [ ] Change request complete and clear
-- [ ] Impact assessment thorough
-- [ ] Alternatives considered
-- [ ] All dependencies identified
+- [x] Change request complete and clear
+- [x] Impact assessment thorough
+- [x] Alternatives considered
+- [x] All dependencies identified

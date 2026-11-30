@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-1-03-CONCEPTS
 udi: prismata.kad.definitions.concepts
 kind: knowledge architecture document
-version: 1.0.7
+version: 1.0.8
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-01
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/1-definitions/1-03-concepts.yaml
 
 metadata:
@@ -51,11 +51,10 @@ validation:
   agent-review:
     review-status: completed
     validation-status: valid
-    viability: strong
+    review-score: 92
     last-review-date: 2026-11-19
     next-review-date: 2027-02-19
     review-report: .github/.agent-reports/kadd/reviews/2026-11-19/kadd-review-report_2026-11-19_091500.md
-    readme: .github/.agent-reports/kadd/reviews/2026-11-19/README_2026-11-19.md
     errors: []
 
 notes:
@@ -100,6 +99,8 @@ content:
             governance, and knowledge organization depend.
 
         Capability UDI:
+          owner: PrismataCore
+          implementation-consumer: PrismataSDK
           purpose: >
             Provide a unique identity for a capability independent
             of the manifest that describes it.
@@ -349,4 +350,4 @@ content:
     behavioral rules, discoverable capabilities, organized
     knowledge, and reusable metadata. These concepts work
     together to create a self-describing, interoperable, and
-    continuously evolving cybernetic ecosystem. 
+    continuously evolving cybernetic ecosystem.

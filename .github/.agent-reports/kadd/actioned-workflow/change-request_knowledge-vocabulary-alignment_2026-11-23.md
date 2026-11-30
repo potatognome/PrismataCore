@@ -1,6 +1,7 @@
 # KADD Change Request: Knowledge Vocabulary Alignment
 
-**Status:** Draft
+**Status:** Actioned
+**Actioned Date:** 2026-11-27
 **Date Submitted:** 2026-11-23
 **Submitted By:** KADD Knowledge Analysis Agent
 **Priority:** High
@@ -133,9 +134,9 @@ Add validation that:
 
 ## Decision & Approval
 
-- [ ] Approved
+- [x] Approved
 - [ ] Approved with modifications
 - [ ] Deferred
 - [ ] Rejected
 
-**Principal:** Pending
+**Principal:** Approved

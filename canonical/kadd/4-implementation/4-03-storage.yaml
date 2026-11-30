@@ -5,9 +5,9 @@ version: 1.0.7
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-11-07
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/4-implementation/4-03-storage.yaml
 
 metadata:
@@ -135,7 +135,7 @@ content:
 
     PrismataCorp:
       owns:
-        - workspace-manageent
+        - workspace-management
         - tenant-management
         - tenant-governance
         - archives

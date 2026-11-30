@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-9-02-APPENDICES
 udi: prismata.kad.reference.appendices
 kind: knowledge architecture document
-version: 1.0.6
+version: 1.0.7
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-11-09
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/9-reference/9-02-appendices.yaml
 
 metadata:
@@ -140,13 +140,16 @@ content:
 
   appendices:
     - appendix_id: APPENDIX-001
-      udi: prismata.kad.appendix.ecosystem-lineage
+      udi: prismata.meta.appendix.ecosystem-lineage
       title: Ecosystem Lineage
       description: >
         High-level lineage showing the evolution of ideas that
         ultimately influenced Prismata.
 
       content:
+        sources:
+          - prismata.meta.reference.history.lumen
+          - prismata.meta.reference.history.data-migration
         lineage:
           - Lumen Project
           - Operational Data Migration Experience
@@ -162,7 +165,7 @@ content:
           - Knowledge preservation became a primary concern.
 
     - appendix_id: APPENDIX-002
-      udi: prismata.kad.appendix.kadd-layer-overview
+      udi: prismata.meta.appendix.kadd-layer-overview
       title: KADD Layer Overview
       description: >
         High-level overview of KADD layers and responsibilities.
@@ -194,7 +197,7 @@ content:
             purpose: Maintain durable supporting knowledge.
 
     - appendix_id: APPENDIX-003
-      udi: prismata.kad.appendix.document-lifecycle
+      udi: prismata.meta.appendix.document-lifecycle
       title: Knowledge Lifecycle
       description: >
         Illustrative lifecycle of knowledge as it matures.
@@ -218,7 +221,7 @@ content:
           - Learning may restart the cycle.
 
     - appendix_id: APPENDIX-004
-      udi: prismata.kad.appendix.relationship-taxonomy
+      udi: prismata.meta.appendix.relationship-taxonomy
       title: Relationship Taxonomy
       description: >
         Consolidated view of preferred relationship terminology.
@@ -263,7 +266,7 @@ content:
           - Relationship usage should remain consistent across KADs.
 
     - appendix_id: APPENDIX-005
-      udi: prismata.kad.appendix.proposal-governance-workflow
+      udi: prismata.meta.appendix.proposal-governance-workflow
       title: Proposal Governance Workflow
       description: >
         High-level workflow describing governance of canonical artifacts.
@@ -284,7 +287,7 @@ content:
           - Author intent should be preserved.
 
     - appendix_id: APPENDIX-006
-      udi: prismata.kad.appendix.kadd-agent-quick-reference
+      udi: prismata.meta.appendix.kadd-agent-quick-reference
       title: KADD Agent Quick Reference
       description: >
         Condensed overview of expected KADD agent behavior.
@@ -307,7 +310,7 @@ content:
           - Proposal Based
 
     - appendix_id: APPENDIX-007
-      udi: prismata.kad.appendix.prismata-core-beliefs
+      udi: prismata.meta.appendix.prismata-core-beliefs
       title: Core Ecosystem Beliefs
       description: >
         Summary of recurring ecosystem themes.
@@ -350,10 +353,8 @@ content:
       - Understand terminology.
 
   closing-summary: >
-    Appendices provide supporting structure around the
-    Prismata ecosystem without creating requirements,
+    Appendices provide supporting structure around the Prismata ecosystem without creating requirements,
     implementation commitments, or architectural authority.
 
-    Their purpose is to improve discoverability,
-    onboarding, navigation, governance understanding,
-    and long-term knowledge continuity.
+    Their purpose is to improve discoverability, onboarding, navigation, governance understanding, and
+    long-term knowledge continuity.

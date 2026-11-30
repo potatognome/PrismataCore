@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-3-03-ROADMAP
 udi: prismata.kad.planning.roadmap
 kind: knowledge architecture document
-version: 1.0.6
+version: 1.0.7
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-11-02
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/3-planning/3-03-roadmap.yaml
 
 metadata:
@@ -94,6 +94,21 @@ content:
     review-frequency: monthly
     review-principle: roadmap items must stay aligned to requirements, risks, constraints, and release readiness
 
+  release-sequencing:
+    phases:
+      - foundation
+      - enablement
+      - adoption
+      - hardening
+    gate-template:
+      entry-criteria:
+        - approved-proposal
+        - dependencies-satisfied
+      exit-criteria:
+        - success-metric-verified
+        - evidence-artifact-linked
+        - proposal-status-approved
+
   statuses:
     - planned
     - active
@@ -108,6 +123,17 @@ content:
       status: planned
       objective: Complete canonical schema coverage for all foundational ecosystem assets.
       success-metric: All PrismataCore foundational assets possess canonical schemas.
+      phase: foundation
+      repository: PrismataCore
+      owner: prismata-architecture-team
+      release-target: null
+      gate:
+        entry-criteria:
+          - approved-proposal
+          - dependencies-satisfied
+        exit-criteria:
+          - success-metric-verified
+          - evidence-artifact-linked
       dependencies:
         adrs:
           - prismata.kadd.adr.universal-identity-through-udi
@@ -445,4 +471,4 @@ content:
         roadmap:
           - prismata.kadd.roadmap.capability-ecosystem
           - prismata.kadd.roadmap.registry-framework
- 
+

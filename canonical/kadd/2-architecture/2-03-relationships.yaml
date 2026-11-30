@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-2-03-RELATIONSHIPS
 udi: prismata.kad.architecture.relationships
 kind: knowledge architecture document
-version: 1.0.7
+version: 1.0.8
 tenant: null
 
 source:
-  author: Prismata Architecture Team 
+  author: Principal
   created: 2026-11-02
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/2-architecture/2-03-relationships.yaml 
 
 metadata:
@@ -121,14 +121,14 @@ content:
         description: >
           A schema may govern many artifacts.
           An artifact conforms to one primary governing schema.
-        Schema-to-PSO:
-          cardinality: "1:N"
-          description: >
-            A schema may govern many runtime objects.
-        Schema-to-ExampleObject:
-          cardinality: "1:N"
-          description: >
-            A schema may have many example objects.
+      Schema-to-PSO:
+        cardinality: "1:N"
+        description: >
+          A schema may govern many runtime objects.
+      Schema-to-ExampleObject:
+        cardinality: "1:N"
+        description: >
+          A schema may have many example objects.
     
     law-relationships:
       Law-to-Schema:
@@ -164,51 +164,63 @@ content:
           Capabilities may require, consume, extend,
           aggregate, or compose with other capabilities.
       
-      registry-relationships:
-        Registry-to-Asset:
-          cardinality: "1:N"
-          description: >
-            A registry may index many ecosystem assets.
-        Asset-to-Registry:
-          cardinality: "N:N"
-          description: >
-            An asset may appear within multiple registries.
+    registry-relationships:
+      Registry-to-Asset:
+        cardinality: "1:N"
+        description: >
+          A registry may index many ecosystem assets.
+      Asset-to-Registry:
+        cardinality: "N:N"
+        description: >
+          An asset may appear within multiple registries.
+    
+    ecosystem-relationships:
+      PrismataCore-to-PrismataSDK:
+        cardinality: "1:N"
+        description: >
+          PrismataCore definitions may support many SDK components.
+      PrismataCore-to-PrismataCorp:
+        cardinality: "1:N"
+        description: >
+          PrismataCore definitions may govern many tenant ecosystems.
+      PrismataSDK-to-PrismataCorp:
+        cardinality: "N:N"
+        description: >
+          SDK runtime and tooling capabilities may be consumed by Corp governance services.
+      EcosystemConsumer-to-PrismataLayer:
+        cardinality: "N:N"
+        description: >
+          Consumers may depend on many Prismata layers and
+          each layer may support many consumer applications.
+    
+    tenant-relationships:
+      Tenant-to-Workspace:
+        cardinality: "1:N"
+        description: >
+          A tenant may own multiple workspaces.
+      Tenant-to-Vault:
+        cardinality: "1:N"
+        description: >
+          A tenant may own multiple vaults.
+      Tenant-to-SchemaOverride:
+        cardinality: "1:N"
+        description: >
+          A tenant may define many schema overrides.
+      Tenant-to-SchemaExtension:
+        cardinality: "1:N"
+        description: >
+          A tenant may define many schema extensions.
+      Tenant-to-Archive:
+        cardinality: "1:N"
+        description: >
+          A tenant may own many archives.
+      Archive-to-Provenance:
+        cardinality: "1:N"
+        description: >
+          Archive entries preserve provenance records and lineage context.
+      Vault-to-TenantGovernance:
+        cardinality: "N:1"
+        description: >
+          Vault controls operate under tenant governance policy boundaries.
 
-      ecosystem-relationships:
-        PrismataCore-to-PrismataSDK:
-          cardinality: "1:N"
-          description: >
-            PrismataCore definitions may support many SDK components.
-        PrismataCore-to-PrismataCorp:
-          cardinality: "1:N"
-          description: >
-            PrismataCore definitions may govern many tenant ecosystems.
-        EcosystemConsumer-to-PrismataLayer:
-          cardinality: "N:N"
-          description: >
-            Consumers may depend on many Prismata layers and
-            each layer may support many consumer applications.
 
-      tenant-relationships:
-        Tenant-to-Workspace:
-          cardinality: "1:N"
-          description: >
-            A tenant may own multiple workspaces.
-        Tenant-to-Vault:
-          cardinality: "1:N"
-          description: >
-            A tenant may own multiple vaults.
-        Tenant-to-SchemaOverride:
-          cardinality: "1:N"
-          description: >
-            A tenant may define many schema overrides.
-        Tenant-to-SchemaExtension:
-          cardinality: "1:N"
-          description: >
-            A tenant may define many schema extensions.
-        Tenant-to-Archive:
-          cardinality: "1:N"
-          description: >
-            A tenant may own many archives.
-
- 

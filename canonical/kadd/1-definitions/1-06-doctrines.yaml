@@ -5,7 +5,7 @@ version: 1.0.2
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-11-18
   updated: 2026-11-23
   path: canonical/kadd/1-definitions/1-06-doctrines.yaml

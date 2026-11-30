@@ -30,7 +30,7 @@ This directory manages the operational lifecycle for KADD proposals, reviews, an
 - In Review
 - Changes Requested
 - Approved
-- Implemented
+- Actioned
 - Archived
 - Rejected
 

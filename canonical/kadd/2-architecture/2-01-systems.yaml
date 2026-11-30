@@ -5,7 +5,7 @@ version: 1.0.7
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-10-30
   last-updated: 2026-11-23
   path: canonical/kadd/2-architecture/2-01-systems.yaml

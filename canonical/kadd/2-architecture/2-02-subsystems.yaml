@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-2-02-SUBSYSTEMS
 udi: prismata.kad.architecture.subsystems
 kind: knowledge architecture document
-version: 1.0.7
+version: 1.0.8
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-02
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/2-architecture/2-02-subsystems.yaml
 
 metadata:
@@ -137,6 +137,11 @@ content:
             Universal identity mechanism governing
             ecosystem asset identification.
 
+        CapabilityUDI:
+          classification: Foundation Asset
+          purpose: >
+            Canonical identity model for capabilities.
+
         Schemas:
           classification: Foundation Asset
           purpose: >
@@ -209,17 +214,17 @@ content:
             utility capabilities, operating-system
             abstractions, and common tooling support.
 
-        CapabilityUDI:
-          classification: Foundation Asset
-          purpose: >
-            Identity model governing capability discovery,
-            capability composition, and capability reuse.
-
         Registries:
           classification: Registry
           purpose: >
             Runtime discovery, indexing, and lookup
             services used by ecosystem components.
+
+        CapabilityRegistry:
+          classification: Registry
+          purpose: >
+            Runtime discovery, lookup, and resolution support
+            for capabilities identified by Capability UDIs.
 
         PSOValidators:
           classification: Validator
@@ -352,4 +357,4 @@ content:
 
       Foundational assets define the ecosystem.
       Subsystems operate the ecosystem.
-      Governance preserves the ecosystem. 
+      Governance preserves the ecosystem.

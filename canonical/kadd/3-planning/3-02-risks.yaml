@@ -5,9 +5,9 @@ version: 1.0.6
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-11-02
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/3-planning/3-02-risks.yaml
 
 metadata:

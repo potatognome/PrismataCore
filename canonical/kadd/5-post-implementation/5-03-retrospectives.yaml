@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-5-03-RETROSPECTIVES
 udi: prismata.kad.post-implementation.retrospectives
 kind: knowledge architecture document
-version: 1.0.4
+version: 1.0.5
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-11-14
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/5-post-implementation/5-03-retrospectives.yaml
 
 metadata:
@@ -88,7 +88,7 @@ validation:
   agent-review:
     review-status: completed
     validation-status: valid
-    viability: strong
+    review-score: 76
     last-review-date: 2026-11-19
     next-review-date: 2027-02-19
     review-report: .github/.agent-reports/kadd/reviews/2026-11-19/kadd-review-report_2026-11-19_091500.md
@@ -147,6 +147,8 @@ content:
 
   retrospective-record-model:
     required-elements:
+      - id
+      - udi
       - title
       - scope
       - review-period

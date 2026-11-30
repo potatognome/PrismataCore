@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-1-00-DOCUMENTATION-DISCIPLINE
 udi: prismata.kad.definitions.documentation-discipline
 kind: knowledge architecture document
-version: 1.0.9
+version: 1.0.10
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-10-28
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/1-definitions/1-00-documentation-discipline.yaml
 
 metadata:
@@ -34,11 +34,10 @@ validation:
   agent-review:
     review-status: completed
     validation-status: valid
-    viability: strong
-    last-review-date: 2026-11-19
+    review-score: 92
+    last-review-date: 2026-11-23
     next-review-date: 2027-05-19
-    readme: .github/.agent-reports/kadd/reviews/2026-11-19/README_2026-11-19.md
-    review-report: .github/.agent-reports/kadd/reviews/2026-11-19/kadd-review-report_2026-11-19_091500.md
+    review-report: .github/.agent-reports/kadd/reviews/2026-11-23/kadd-foundation-analysis_2026-11-23_195050.md
     errors: []
 
 notes:

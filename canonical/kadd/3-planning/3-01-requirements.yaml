@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-3-01-REQUIREMENTS
 udi: prismata.kad.planning.requirements
 kind: knowledge architecture document
-version: 1.0.6
+version: 1.0.7
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-11-02
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/3-planning/3-01-requirements.yaml
 
 metadata:
@@ -99,6 +99,9 @@ content:
       - source-architecture-decision
       - linked-risk
       - dependent-roadmap-item
+      - verification-method
+      - acceptance-evidence
+      - implementation-owner
 
   requirement-types:
     structural:
@@ -135,6 +138,17 @@ content:
       type: structural
       statement: >
         Every ecosystem asset SHALL possess a UDI.
+      source-adrs:
+        - prismata.kadd.adr.universal-identity-through-udi
+      linked-risks:
+        - prismata.kadd.risks.udi-namespace-fragmentation
+      roadmap-items:
+        - prismata.kadd.roadmap.core-schema-completion
+      verification:
+        method: validation-rule
+        acceptance-evidence: Addressable asset inventory validated against UDI rules.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-002
       udi: prismata.kadd.requirements.cmf-artifact-structure

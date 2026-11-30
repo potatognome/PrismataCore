@@ -1,7 +1,7 @@
 REQUIRED_FIELDS = [
     "id", "udi", "kind", "version", "tenant",
-    "source", "metadata", "content",
-    "relations", "validation", "notes",
+    "source", "metadata", "relations", 
+    "validation", "notes", "content",
 ]
 
 

@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-9-01-GLOSSARY
 udi: prismata.kad.reference.glossary
 kind: knowledge architecture document
-version: 1.1.8
+version: 1.1.9
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-10-31
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/9-reference/9-01-glossary.yaml
 
 metadata:
@@ -243,6 +243,8 @@ content:
         udi: prismata.kad.glossary.cudi
         term: cUDI
         acronym: Capability UDI
+        canonical: false
+        alias-of: prismata.kad.glossary.capability-udi
         definition: >
           An informal UDI subtype used to describe a capability identity.
 
@@ -250,38 +252,30 @@ content:
         udi: prismata.kad.glossary.mudi
         term: mUDI
         acronym: Manifest UDI
+        canonical: false
+        alias-of: prismata.kad.glossary.manifest-udi
         definition: >
           An informal UDI subtype used to describe a manifest artifact.
 
-      - id: GLOSSARY-015
-        udi: prismata.kad.glossary.sudi
-        term: sUDI
-        acronym: Schema UDI
+      - id: GLOSSARY-060
+        udi: prismata.kad.glossary.capability-udi
+        term: Capability UDI
+        acronym: null
+        aliases:
+          - cUDI
+        canonical: true
         definition: >
-          An informal UDI subtype used to describe a schema artifact.
+          Canonical identity term for capability assets.
 
-      - id: GLOSSARY-016
-        udi: prismata.kad.glossary.oudi
-        term: oUDI
-        acronym: Object UDI
+      - id: GLOSSARY-061
+        udi: prismata.kad.glossary.manifest-udi
+        term: Manifest UDI
+        acronym: null
+        aliases:
+          - mUDI
+        canonical: true
         definition: >
-          An informal UDI subtype used to describe an object definition
-          or reusable object asset.
-
-      - id: GLOSSARY-017
-        udi: prismata.kad.glossary.dudi
-        term: dUDI
-        acronym: Document UDI
-        definition: >
-          An informal UDI subtype used to describe a document artifact.
-
-      - id: GLOSSARY-018
-        udi: prismata.kad.glossary.rudi
-        term: rUDI
-        acronym: Runtime UDI
-        definition: >
-          An informal UDI subtype used to describe runtime-generated
-          artifacts.
+          Canonical identity term for manifest assets.
 
     architecture:
 
@@ -651,3 +645,24 @@ content:
           capability was developed natively for
           Prismata or derived through ingestion
           of an existing implementation.
+
+      - id: GLOSSARY-062
+        udi: prismata.kad.glossary.pcms-2026
+        term: PCMS-2026
+        acronym: null
+        definition: >
+          Menu-driven interaction framework for navigation and orchestration.
+
+      - id: GLOSSARY-063
+        udi: prismata.kad.glossary.vile
+        term: VILE
+        acronym: null
+        definition: >
+          Multiline editing environment for ecosystem assets and content.
+
+      - id: GLOSSARY-064
+        udi: prismata.kad.glossary.vise
+        term: VISE
+        acronym: null
+        definition: >
+          Structured editing environment for schemas, manifests, objects, and metadata.

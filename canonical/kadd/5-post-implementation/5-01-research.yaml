@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-5-01-RESEARCH
 udi: prismata.kad.post-implementation.research
 kind: knowledge architecture document
-version: 1.0.4
+version: 1.0.5
 tenant: null
 
 source:
-  author: Prismata Architecture Team
+  author: Principal
   created: 2026-11-14
-  last-updated: 2026-11-23
+  last-updated: 2026-11-27
   path: canonical/kadd/5-post-implementation/5-01-research.yaml
 
 metadata:
@@ -191,6 +191,8 @@ content:
 
   research-record-model:
     required-elements:
+      - id
+      - udi
       - title
       - objective
       - scope

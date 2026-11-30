@@ -1,6 +1,7 @@
 # KADD Change Request: Roadmap Release Sequencing
 
-**Status:** Draft  
+**Status:** Actioned
+**Actioned Date:** 2026-11-27
 **Date Submitted:** 2026-11-23  
 **Submitted By:** KADD Execution Analysis Agent  
 **Priority:** High  
@@ -73,9 +74,9 @@ Also add a roadmap coverage matrix or generated validation that identifies:
 
 ## Decision & Approval
 
-- [ ] Approved
+- [x] Approved
 - [ ] Approved with modifications
 - [ ] Deferred
 - [ ] Rejected
 
-**Principal:** Pending
+**Principal:** Approved.

@@ -114,7 +114,7 @@ The matrix should be a generated view or approved KAD-governed record, not a com
 
 - [ ] Approved
 - [ ] Approved with modifications
-- [ ] Deferred
+- [x] Deferred
 - [ ] Rejected
 
 **Principal:** Pending

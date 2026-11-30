@@ -1,6 +1,7 @@
 # KADD Change Request: Requirement Traceability Evidence
 
-**Status:** Draft  
+**Status:** Actioned
+**Actioned Date:** 2026-11-27
 **Date Submitted:** 2026-11-23  
 **Submitted By:** KADD Execution Analysis Agent  
 **Priority:** High  
@@ -70,9 +71,9 @@ Exact field names and cardinalities require architecture-team review.
 
 ## Decision & Approval
 
-- [ ] Approved
+- [x] Approved
 - [ ] Approved with modifications
 - [ ] Deferred
 - [ ] Rejected
 
-**Principal:** Pending
+**Principal:** Approved
