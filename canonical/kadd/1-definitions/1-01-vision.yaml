@@ -53,9 +53,9 @@ validation:
     review-status: completed
     validation-status: valid
     review-score: 93
-    last-review-date: 2026-11-23
+    last-review-date: 2026-11-29
     next-review-date: 2027-02-19
-    review-report: .github/.agent-reports/kadd/reviews/2026-11-23/kadd-foundation-analysis_2026-11-23_195050.md
+    review-report: .github/.agent-reports/kadd/reviews/2026-11-29/kadd-foundation-analysis_2026-11-29_193900.md
     errors: []
 
 notes:

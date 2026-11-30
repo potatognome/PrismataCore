@@ -64,10 +64,10 @@ validation:
   agent-review:
     review-status: completed
     validation-status: valid
-    review-score: 74
-    last-review-date: 2026-11-23
+    review-score: 76
+    last-review-date: 2026-11-29
     next-review-date: 2026-12-19
-    review-report: .github/.agent-reports/kadd/reviews/2026-11-23/kadd-knowledge-analysis_2026-11-23_200007.md
+    review-report: .github/.agent-reports/kadd/reviews/2026-11-29/kadd-knowledge-analysis_2026-11-29_194100.md
     errors: []
 
 notes:
