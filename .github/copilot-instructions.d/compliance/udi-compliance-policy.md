@@ -1,368 +1,589 @@
-# Prismata UDI Compliance Specification
-
-## Created: 2026-09-19  |  Last Updated: 2026-10-20
+# Prismata UDI Compliance Policy
 
 UDI: prismata.core.agent-instructions.udi-compliance-policy
-VERSION: 1.0.1
-OWNER: PrismataCore
-COVERS: PrismataCore, PrismataSDK, PrismataCorp, ThoughtFire, Prism repositories.
+VERSION: 1.1.0
+SOURCE:
+  AUTHOR: Principal
+  CREATED: 2026-09-19
+  LAST-UPDATED: 2026-12-01
+  PATH: .github/copilot-instructions.d/compliance/udi-compliance-policy.md
 
-### PURPOSE: Authoritative Identity Rules for All Artifact Generators, Validators, and Schemas
+## PURPOSE: Authoritative Identity Rules for All Artifact Generators, Validators, and Schemas
 
 - This document defines the **Universal Deterministic Identifier (UDI)** system for the Prismata ecosystem.  
-- All generators, validators, schema authors, and Copilot agents must follow this specification when creating, modifying, or validating Prismata artifacts.
+- All generators, validators, schema authors, and Copilot agents must follow this specification when creating,
+   modifying, or validating Prismata artifacts.
 - UDIs are the **single source of truth** for artifact identity across all Prismata subsystems.
 
-# 1. UDI Definition
+## 1. Purpose
 
-- A UDI is a **four‑segment**, **namespace‑prefixed**, **deterministic**, **immutable** identifier:
-- <namespace>.<scope>.<kind>.<slug>
-- Each segment has strict rules and must appear in the correct order.
+The **Universal Deterministic Identifier (UDI)** provides a consistent, deterministic, immutable addressing mechanism for all CMF artifacts.
 
-# 2. Segment Rules
+UDIs support:
 
-## 2.1 namespace
-- Lowercase
-- Typically `prismata`, `tenant-universe` or a named tenant-universe:
-  - `prismata`
-  - `tenant-universe`
-  - `lumen`
-  - `nebula`
-- Never changes once assigned.
+- Traceability
+- Composability
+- Cross-repository relationships
+- Multi-tenant knowledge management
+- Artifact lineage
+- Knowledge analytics
 
-## 2.2 scope
-- Lowercase
-- Kebab‑case
-- Must correspond to the subsystem or project folder path
-- Examples:
-  - `meta`
-  - `universe`
-  - `tooling`
-  - `tenant-custom-project`
+A UDI identifies an artifact independently of:
 
-## 2.3 kind
-Must be one of the **canonical UDI kinds**:
-
-```
-api-ref
-agent-instructions
-ast-node
-capability
-chroma-scheme
-colour-keys
-colour-role
-colour-scheme
-composition
-config
-document
-function-ref
-log-file
-manifest
-menu
-menu-item
-metadata
-pane
-pane-roles
-registry
-scan-result
-schema
-search-result
-service
-ui-framework
-```
-
-## 2.4 slug
-- Lowercase
-- Kebab‑case
-- Max 64 characters
-- Derived deterministically from:
-  - `metadata.name`, or
-  - file basename
-- Forbidden:
-  - randomness
-  - timestamps
-  - counters
-  - uppercase
-  - underscores
-  - non‑alphanumeric symbols (except hyphens)
+- Repository location
+- File path
+- Storage mechanism
+- Runtime implementation
 
 ---
 
-# 3. Canonical UDI Regex
+## 2. UDI Structure
 
-All UDIs must match:
+A UDI consists of exactly four segments:
 
-```
-^[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*\.[a-z][a-z0-9-]+$
-```
+**<namespace>.<scope>.<kind>.<slug>**
 
----
+Valid Examples:
 
-# 4. Ordering Rules
-
-The UDI segments must appear **exactly** in this order:
-
-1. namespace  
-2. scope  
-3. kind  
-4. slug  
-
-Any deviation is invalid.
-
-### INVALID_UDI_ORDERING examples:
-- `prismata.meta.slug.kind`
-- `prismata.schema.meta.my-slug`
-- `prismata.menu-item.menu.my-item`
-
-These must be reported as **INVALID_UDI_ORDERING**.
+- prismata.kad.definitions.vision
+- alexandria.prismata-kad.review.layer4-review
+- seshat.prismata-kad.lesson.review-before-expansion
+- alexandria.meta.schema.experiment-schema
 
 ---
 
-# 5. Determinism Rules
+## 3. Segment Definitions
 
-A UDI must be **derivable from content**.  
-Two identical artifacts must produce identical UDIs.
+### 3.1 Namespace
 
-Forbidden sources of entropy:
-- random UUIDs
+**NAMESPACE** identifies ownership, origin, or operational context.
+
+Question:
+
+- Who owns or produced this artifact?
+
+Valid Examples:
+
+- prismata
+- alexandria
+- seshat
+- pharos
+- kadd
+- sia
+- tenant-universe
+
+Rules:
+
+- kebab-case
+- immutable after assignment
+- globally unique within the ecosystem
+
+---
+
+### 3.2 Scope
+
+**SCOPE** identifies the strategic domain being described, developed, measured, reviewed, or analyzed.
+
+Question:
+
+- What domain does this artifact contribute to?
+
+Scopes are intentionally limited in quantity.
+New artifact categories should generally become new types rather than new scopes.
+
+---
+
+#### Scope Characteristics
+
+A scope should represent:
+
+- a capability area
+- a maturity domain
+- a strategic concern
+- a meaningful category for analytics
+
+A scope should not merely represent:
+
+- a file type
+- a folder
+- an implementation detail
+
+---
+
+#### Canonical Scope Examples
+
+- meta
+- capability
+- interface-object
+- tooling
+- kad
+- research
+- knowledge
+- observation
+- decision
+- governance
+
+Valid Examples:
+
+- prismata.kad.definitions.vision
+- alexandria.meta.schema.experiment-schema
+- alexandria.prismata-kad.change-request.promote-canonical-metadata
+- seshat.knowledge.lesson.review-before-expansion
+
+---
+
+### 3.3 Kind
+
+**KIND** identifies the classification of artifact.
+
+Question:
+
+- What kind of artifact is this?
+
+The kind category is expected to grow over time.
+
+---
+
+### Example Kinds
+
+- schema
+- manifest
+- agent-instructions
+- review
+- finding
+- lesson
+- experiment
+- change-request
+- adr
+- milestone
+- research-candidate
+- knowledge-pattern
+- experiment-proposal
+- menu
+- menu-item
+- pane
+- definition
+- architecture
+- planning
+- implementation
+- reference
+
+---
+
+### KAD Exception
+
+KAD artifacts use:
+
+- scope = `kad`
+
+and:
+
+- kind = <kad-layer-name>
+
+Valid Examples:
+
+- prismata.kad.definitions.vision
+- prismata.kad.architecture.relationships
+- prismata.kad.planning.roadmap
+- prismata.kad.implementation.interfaces
+- prismata.kad.reference.glossary
+
+---
+
+## 3.4 Slug
+
+Slug uniquely identifies the artifact.
+
+Question:
+
+- Which artifact is this?
+
+Rules:
+
+- lowercase
+- kebab-case
+- deterministic
+- immutable
+
+Must not contain:
+
+- randomness
 - timestamps
-- counters
-- hash digests
-- environment‑dependent values
+- generated counters
+- underscores
+- uppercase letters
+
+Valid Examples:
+
+- vision
+- layer4-review
+- cross-layer-traceability
+- experiment-schema
+- review-before-expansion
 
 ---
 
-# 6. Immutability Rules
+# 4. Generated Artifact UDIs
+
+Generated artifacts should preserve both:
+
+- producer
+- target domain
+
+Structure:
+
+<producer>.<target-scope>.<artifact-type>.<slug>
+
+Examples:
+
+alexandria.prismata-kad.review.layer4-review
+
+alexandria.prismata-kad.change-request.promote-describe-primitive
+
+seshat.prismata-kad.lesson.review-before-expansion
+
+sia.prismata-kad.research-candidate.capability-versioning-study
+
+These UDIs communicate:
+
+Who generated it?
+
+What domain it targets?
+
+What kind of artifact it is?
+
+Which specific artifact it is?
+
+---
+
+## 5. Governance Rules
+
+### Scope Conservation
+
+Scopes should remain relatively stable.
+
+Preference:
+
+Few scopes
+Many kinds
+
+A new scope should only be introduced when an artifact cannot be accurately represented using an existing strategic domain.
+
+---
+
+### Kind Expansion
+
+Artifact growth should primarily occur through:
+
+kind
+
+rather than:
+
+scope
+
+---
+
+### Immutability
 
 Once published:
+
 - A UDI **must never change**
 - Artifact evolution is handled through **version fields**, not UDI changes
 - Changing a UDI is a **breaking change** requiring a major version bump
 
 ---
 
-# 7. Required UDI Presence
+## 6. Guiding Principle
 
-All artifacts participating in Prismata tooling **must** have a UDI.
-
-This includes:
-- canonical schemas
-- object schemas
-- project schemas  
-- manifests  
-- capabilities  
-- menus  
-- menu items  
-- headers
-- UI framework artifacts  
-- panes  
-- pane roles  
-- colour schemes  
-- chroma schemes  
-- colour keys  
-- colour roles  
-- registries  
-- scan results  
-- log files  
-- documents  
-- compositions  
-- metadata artifacts  
-- config artifacts  
-
-No artifact may be “anonymous”.
+Namespace identifies ownership.
+Scope identifies the domain.
+Kind identifies the artifact.
+Slug identifies the instance.
 
 ---
 
-# 8. Drift Categories
+## 7. Validation
 
-Generators must avoid producing artifacts that fall into any of these drift categories.  
-Validators must detect them.
+**A valid UDI MUST match the following pattern:**
 
-## Critical Drift
-- MISSING_UDI  
-- INVALID_UDI_PATTERN  
-- INVALID_NAMESPACE  
-- INVALID_KIND  
-- INVALID_UDI_ORDERING  
-- UDI_COLLISION  
+- ^[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*\.[a-z][a-z0-9-]+$
 
-## High Drift
-- INVALID_SCOPE  
-- INVALID_SLUG  
-- KIND_MISMATCH  
+Pattern validation confirms only structural compliance.
 
-## Medium Drift
-- SCOPE_MISMATCH  
-- KIND_NOT_ALLOWED_FOR_PATH  
-- REDUNDANT_ID  
+Validators MUST additionally verify:
 
-## Low Drift
-- MISSING_KIND  
-- MISSING_METADATA_NAME  
+- namespace validity
+- scope validity
+- type validity
+- slug validity
 
 ---
 
-# 9. Artifact Generator Requirements
+## 8. Ordering
 
-Any generator producing Prismata artifacts must:
+UDI segments *must* appear **exactly** in this order:
 
-## 9.1 Always generate a valid UDI
-- Derive namespace from ecosystem
-- Derive scope from folder path
-- Derive kind from artifact type
-- Derive slug from metadata.name or filename
+1. namespace  
+2. scope  
+3. kind  
+4. slug  
 
-## 9.2 Always include metadata.name
-Slug derivation depends on it.
+**Any** deviation is invalid.
 
-## 9.3 Always include kind
-Must match canonical kind vocabulary.
+### INVALID_UDI_ORDERING examples
 
-## 9.4 Always validate UDI ordering
-Segments must not be swapped or misordered.
+- `prismata.meta.slug.kind`
+- `prismata.schema.meta.my-slug`
+- `prismata.menu-item.menu.my-item`
+- `prismata.meta.my-slug.schema`
+- `prismata.review.kad.layer4-review`
 
-## 9.5 Always avoid redundant IDs
-Generators must not produce:
-- `id:`
-- `schema_id:`
-- `capability_id:`
-- `menu_id:`
-unless explicitly required as aliases.
-
-## 9.6 Always produce deterministic slugs
-Slug must be stable across runs.
-
-## 9.7 Always produce UDI‑compliant manifests
-Manifests must include:
-- `udi`
-- `version`
-- `kind`
-- `application`
-- capability IDs using UDI format
+These must be reported as **INVALID_UDI_ORDERING**.
 
 ---
 
-# 10. UDI Regeneration Algorithm
+## 9. Determinism
 
-Generators must follow this algorithm when creating or repairing UDIs:
+UDIs MUST be deterministic.
+Equivalent artifacts MUST produce identical UDIs.
 
-1. **namespace**  
-   - Use ecosystem root (`prismata`, `lumen`, etc.)
+UDI generation MUST NOT depend upon:
 
-2. **scope**  
-   - Extract from folder path  
-   - Convert to kebab‑case
+- UUID
+- timestamps
+- counters
+- hashes
+- randomness
+- environment-specific values
 
-3. **kind**  
-   - Use canonical kind vocabulary  
-   - Must match artifact type
-
-4. **slug**  
-   - Lowercase  
-   - Kebab‑case  
-   - Derived from metadata.name or filename  
-   - Strip illegal characters  
-   - Truncate to 64 chars
-
-5. **Assemble UDI**  
-   ```
-   namespace.scope.kind.slug
-   ```
-
-6. **Validate against regex**
-
-7. **Check for collisions**
+The slug MUST be derived from artifact identity rather than creation context.
 
 ---
 
-# 11. Cross‑Document Uniqueness
+## 10. Required Presence
 
-Validators must ensure no two artifacts share the same UDI.
+Every managed artifacts MUST contain a UDI.
 
----
+This requirement applies to *all artifact* types, including but not limited to:
 
-# 12. Folder Path → Scope Mapping
+- schemas
+- manifests
+- capabilities
+- interface objects
+- KAD artifacts
+- reviews
+- findings
+- lessons
+- experiments
+- change requests
+- ADRs knowledge patterns
+- research candidates
 
-Generators must map folder paths to scopes:
-
-| Folder | Scope |
-|--------|--------|
-| `Meta/canonical/` | `meta` |
-| `Projects/<name>/config/` | `<name>` |
-| `ui-framework/` | `ui-framework` |
-| `colour-schemes/` | `colour-scheme` |
-| `chroma-schemes/` | `chroma-scheme` |
-| `pane/` | `pane` |
-| `pane-roles/` | `pane-roles` |
-| `registry/` | `registry` |
-| `log-files/` | `log-file` |
-
-This mapping is deterministic.
+Anonymous managed artifacts are prohibited.
 
 ---
 
-# 13. Artifact Type → Kind Mapping
+## 11. Drift Classification
 
-| Artifact Type | Kind |
-|---------------|------|
-| schema file | `schema` |
-| manifest file | `manifest` |
-| capability | `capability` |
-| menu | `menu` |
-| menu item | `menu-item` |
-| AST node | `ast-node` |
-| scan result | `scan-result` |
-| API reference | `api-ref` |
-| function reference | `function-ref` |
-| search result | `search-result` |
-| registry | `registry` |
-| config | `config` |
-| composition | `composition` |
-| metadata | `metadata` |
-| document | `document` |
-| log file | `log-file` |
-| pane | `pane` |
-| pane roles | `pane-roles` |
-| colour scheme | `colour-scheme` |
-| chroma scheme | `chroma-scheme` |
-| colour keys | `colour-keys` |
-| colour roles | `colour-roles` |
-| ui framework | `ui-framework` |
+### Critical
 
----
+Critical drift invalidates artifact identity.
 
-# 14. Enforcement Requirements
+- MISSING_UDI
+- INVALID_UDI_PATTERN
+- INVALID_UDI_ORDERING
+- UDI_COLLISION
+- INVALID_NAMESPACE
 
-All generators and validators must:
+### High
 
-- refuse to generate artifacts without UDIs  
-- refuse to generate artifacts with invalid UDIs  
-- refuse to generate artifacts with non‑canonical kinds  
-- refuse to generate artifacts with invalid ordering  
-- refuse to generate artifacts with non‑deterministic slugs  
-- refuse to generate artifacts with redundant IDs  
-- refuse to generate artifacts missing metadata.name  
-- refuse to generate artifacts missing kind  
+High drift compromises artifact classification.
+
+- INVALID_SCOPE
+- INVALID_TYP*
+- INVALID_SLUG
+- TYPE_MISMATCH
+
+### Medium
+
+Medium drift indicates governance inconsistency.
+
+- SCOPE_MISMATCH
+- REDUNDANT_ID
+
+### Low
+
+Low drift indicates incomplete supporting metadata.
+
+- MISSING_METADATA_NAME
 
 ---
 
-# 15. Summary
+## 12. Generator Requirements
 
-This document is the **authoritative identity specification** for Prismata.  
-All generators, validators, and schema authors must follow it.
+Generators MUST:
 
-UDIs must be:
-- present  
-- correct  
-- deterministic  
-- immutable  
-- unique  
-- ordered correctly  
-- kind‑aligned  
-- scope‑aligned  
-- slug‑derived  
-- regex‑valid  
-- drift‑free  
+- generate valid UDIs
+- generate deterministic UDIs
+- preserve existing UDIs
+- prevent UDI collisions
+- validate UDI ordering
+- validate scope assignment
+- validate kind assignment
 
-This is the foundation for all Prismata tooling.
+Generators MUST NOT:
 
+- generate anonymous artifacts
+- generate duplicate UDIs
+- generate non-deterministic slugs
+- generate redundant identity fields
+
+### CMF Artifacts
+
+All CMF artifacts (JSON/YAML) MUST contain:
+
+- id:
+- udi:
+- kind:
+- version:
+- tenant:
+- source:
+- metadata:
+- relations:
+- validation:
+- notes:
+- content:
+
+### Text Artifacts
+
+Text based artifacts SHOULD include:
+
+- udi:
+- version:
+- source:
+
+near the beginning of the document.
+
+---
+
+## 13. UDI Generation Procedure
+
+Generators MUST:
+
+1. Determine namespace.
+2. Determine scope.
+3. Determine kind.
+4. Generate slug.
+5. Assemble:
+
+**<namespace>.<scope>.<kind>.<slug>**
+
+6. Validate format.
+7. Validate governance rules.
+8. Check for collisions.
+
+Generation rules MUST follow the applicable scope and type registries.
+
+---
+
+## 14. Uniqueness
+
+- Every UDI MUST be globally unique.
+- No two artifacts MAY share the same UDI.
+- A UDI MUST identify exactly one artifact.
+
+---
+
+## 15. Scope Governance
+
+Scopes represent strategic domains.
+
+Valid Examples:
+
+- meta
+- capability
+- interface-object
+- tooling
+- kad
+- research
+- knowledge
+- observation
+- decision
+- governance
+
+New scopes SHOULD be introduced rarely.
+Implementations SHOULD prefer creating a new kind before creating a new scope.
+
+A scope SHOULD represent:
+
+- a strategic domain
+- a maturity domain
+- a capability area
+- a meaningful analytical category
+
+A scope SHOULD NOT represent:
+
+- a folder
+- a file type
+- a storage location
+- an implementation detail
+
+---
+
+## 16. Kind Governance
+
+Kinds classify artifacts within a scope.
+
+Valid Examples:
+
+- schema
+- manifest
+- agent-instructions
+- review
+- finding
+- lesson
+- experiment
+- change-request
+- adr
+- milestone
+- menu
+- menu-item
+- pane
+
+The kind vocabulary MAY grow over time.
+Kinds **MUST** remain semantically distinct.
+
+---
+
+## 17. Enforcement
+
+Generators and validators MUST reject artifacts that:
+
+- lack a UDI
+- contain an invalid UDI
+- violate UDI ordering
+- collide with an existing UDI
+- reference an invalid scope
+- reference an invalid kind
+- contain a non-deterministic slug
+
+Validators MUST classify detected violations according to the defined drift categories.
+
+---
+
+## 18. Compliance Statement
+
+This specification is the authoritative UDI governance standard.
+All generators, validators, repositories, templates, schemas, agents, and tooling **MUST comply with this poliy.**
+
+A compliant UDI is:
+
+- present
+- valid
+- deterministic
+- immutable
+- unique
+- ordered
+- governed
+
+The UDI is the canonical identity and addressability mechanism for the ecosystem.

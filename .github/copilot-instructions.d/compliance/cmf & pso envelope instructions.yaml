@@ -178,7 +178,7 @@ content: <dict>
 
 - All schemas MUST be updated to reflect the envelope model.
 - Schema definitions describe ONLY the structure of the content block.
-- Envelope fields (id, udi, kind, version, etc.) are NOT part of the schema.
+- Envelope fields (id, udi, kind, version, tenant) are NOT part of the schema.
 - Schema files themselves MUST also follow the envelope structure.
 
 ### MANIFESTS: RULES
