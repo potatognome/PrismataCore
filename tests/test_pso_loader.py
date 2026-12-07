@@ -11,13 +11,13 @@ FIXTURES = os.path.join(os.path.dirname(__file__), 'fixtures')
 
 
 def test_pso_loader():
-    known = {"prismata.core.schema.pane"}
+    known = {"prismata.core.test-schema.test-valid-cmf"}
     pso = load_pso(
         os.path.join(FIXTURES, "valid_cmf.yaml"),
         repo_scope="core",
         known_udis=known
     )
-    assert pso.udi == "prismata.core.schema.pane"
+    assert pso.udi == "prismata.core.test-schema.test-valid-cmf"
 
 
 if __name__ == "__main__":

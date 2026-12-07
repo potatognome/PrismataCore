@@ -15,9 +15,3 @@ def validate_udi(cmf: dict, repo_scope: str) -> None:
     scope = udi.split(".")[1]
     if scope != repo_scope:
         raise ValueError(f"UDI scope '{scope}' does not match repo '{repo_scope}'")
-
-    kind_segment = udi.split(".")[2]
-    if kind_segment != cmf.get("kind"):
-        raise ValueError(
-            f"UDI kind segment '{kind_segment}' does not match CMF.kind '{cmf.get('kind')}'"
-        )

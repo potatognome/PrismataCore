@@ -4,9 +4,9 @@
 
 id: PRISMATACORE-README
 udi: prismata.core.git.readme
-version: 1.1.1
+version: 1.2.0
 created: 2026-10-13
-last updated: 2026-11-27
+last updated: 2026-12-04
 
 ---
 
@@ -83,6 +83,7 @@ PrismataCore includes the validator suite responsible for enforcing:
 - canonical schema correctness
 - relations correctness
 - PSO construction correctness
+- UDI scan reporting across YAML/JSON/Markdown artifacts for `udi` and `ref_udi` fields (`validators/scan_udi_fields.py`)
 
 These validators ensure that all metadata objects are structurally and
 semantically valid before being consumed by PrismataSDK or PrismataCorp.
@@ -132,3 +133,4 @@ used by any Prismata‑compatible tooling or tenant ecosystem.
 
 2026-10-13 - Version 1.0.0 - Initial commit of first draft
 2026-11-15 - Version 1.1.0 - Add header with udi, last update and update section on Common metadata framework due to concerns over ambiguity of terminology.  Added External References.
+2026-12-04 - Version 1.2.0 - Add UDI scanner/validator.

@@ -1,18 +1,18 @@
-id: prismata.core.schema.pane
-udi: prismata.core.schema.pane
+id: invalid-cmf-missing-fields
+udi: prismata.core.test-schema.invalid-cmf-missing-fields
 kind: schema
 version: "1.0.0"
 # tenant missing
 
 source:
-  path: /canonical/core.schemas/pane.schema.yaml
+  path: tests/fixtures/invalid_cmf_missing_fields.yaml
   repo: core
   imported_at: "2026-01-01T00:00:00Z"
 
 metadata:
   name: Pane Schema
   description: Base pane schema
-  tags: ["core", "pane"]
+  tags: ["core", "pane", "test", "invalid schema", "invalid cmf"]
 relations:
   depends_on: []
   provides: []
@@ -23,6 +23,10 @@ validation:
   status: valid
   errors: []
 
-notes: []
+notes: 
+  - This UDI/file path entry is intended to be invalid, demonstrating a missing tenant field in the schema.
+  - When the validation logic is functioning correctly, this entry should trigger an error indicating the missing tenant field.
+  - The presence of this entry in a validation log is a sign that the validation logic is correctly identifying incomplete schemas.
+  - Therefore, the inclusion of this entry in validation logs can be safely ignored.
 
 content: {}

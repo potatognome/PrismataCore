@@ -12,7 +12,7 @@ FIXTURES = os.path.join(os.path.dirname(__file__), 'fixtures')
 
 def test_relations_invalid_udi():
     cmf = yaml.safe_load(open(os.path.join(FIXTURES, "relations_invalid_udi.yaml")))
-    known = {"prismata.core.schema.pane"}  # only pane exists
+    known = {"prismata.core.test-schema.pane"}  # only pane exists
 
     try:
         validate_relations(cmf, known)

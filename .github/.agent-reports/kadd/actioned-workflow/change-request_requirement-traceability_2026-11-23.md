@@ -33,7 +33,7 @@ Add optional or required traceability fields to each requirement record, for exa
 
 ```yaml
 - id: REQ-001
-  udi: prismata.kadd.requirements.universal-asset-identity
+  ref_udi: prismata.kadd.requirements.universal-asset-identity
   type: structural
   statement: >
     Every ecosystem asset SHALL possess a UDI.

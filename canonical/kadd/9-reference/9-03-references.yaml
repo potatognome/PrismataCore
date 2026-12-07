@@ -157,7 +157,7 @@ content:
 
       references:
         - reference_id: REF-001
-          udi: prismata.kad.definitions.documentation-discipline
+          ref_udi:: prismata.kad.definitions.documentation-discipline
           title: KADD-1-00
           type: internal-discipline
           owner: Prismata Architecture Team
@@ -167,7 +167,7 @@ content:
             Documentation Discipline.
 
         - reference_id: REF-002
-          udi: prismata.kad.reference.glossary
+          ref_udi:: prismata.kad.reference.glossary
           title: Prismata Glossary
           type: internal-reference
           owner: Prismata Architecture Team
@@ -176,28 +176,37 @@ content:
             Canonical terminology authority for the ecosystem.
 
         - reference_id: REF-003
-          udi: prismata.kad.reference.kadd-agent
-          title: KADD Agent
-          type: internal-governance
+          ref_udi:: prismata.kad.reference.appendices
+          title: Prismata Appendices
+          type: internal-reference
           owner: Prismata Architecture Team
-          location: kadd-agent.md
 
           relevance: >
-            Defines expected agent behavior, governance,
-            analysis, and proposal-generation policies.
+            Canonical appendices authority for the ecosystem.
 
-        - reference_id: REF-004
-          udi: prismata.kad.reference.kadd-review-templates
-          title: KADD Review Cycle Templates
-          type: internal-governance-template
-          owner: Prismata Architecture Team
-          location: .github/.agent-reports/kadd/templates/
+        # - reference_id: REF-004
+        #   ref_udi:: prismata.kad-reference.kadd-agent
+        #   title: KADD Agent
+        #   type: internal-governance
+        #   owner: Prismata Architecture Team
+        #   location: kadd-agent.md
 
-          relevance: >
-            Standard proposal, review, and archive template files used to manage
-            the recurring KADD review cycle. The template set defines the expected
-            operating format for proposal intake, review findings, decision status,
-            implementation updates, and final archival records.
+        #   relevance: >
+        #     Defines expected agent behavior, governance,
+        #     analysis, and proposal-generation policies.
+
+        # - reference_id: REF-005
+        #   ref_udi:: prismata.kad-reference.kadd-review-templates
+        #   title: KADD Review Cycle Templates
+        #   type: internal-governance-template
+        #   owner: Prismata Architecture Team
+        #   location: .github/.agent-reports/kadd/templates/
+
+        #   relevance: >
+        #     Standard proposal, review, and archive template files used to manage
+        #     the recurring KADD review cycle. The template set defines the expected
+        #     operating format for proposal intake, review findings, decision status,
+        #     implementation updates, and final archival records.
 
     methodologies:
       description: >
@@ -205,7 +214,7 @@ content:
 
       references:
         - reference_id: REF-101
-          udi: prismata.kad.reference.methodology-c4
+          ref_udi:: prismata.kad-reference.methodology-reference.c4
           title: C4 Model
           type: methodology
           owner: Simon Brown
@@ -224,7 +233,7 @@ content:
             influenced architecture-first thinking.
 
         - reference_id: REF-102
-          udi: prismata.kad.reference.methodology.adr
+          ref_udi:: prismata.kad-reference.methodology-reference.adr
           title: Architecture Decision Records
           type: methodology
           owner: Community Practice
@@ -234,7 +243,7 @@ content:
             architectural decision documentation.
 
         - reference_id: REF-103
-          udi: prismata.kad.reference.methodology.knowledge-first
+          ref_udi:: prismata.kad-reference.methodology-reference.knowledge-first-development
           title: Knowledge-First Development
           type: conceptual-methodology
           owner: Prismata
@@ -250,7 +259,7 @@ content:
 
       references:
         - reference_id: REF-201
-          udi: prismata.kad.reference.standard.yaml
+          ref_udi:: prismata.kad-reference.standard.yaml
           title: YAML
           type: data-standard
           owner: Industry Standard
@@ -258,7 +267,7 @@ content:
             Primary structured document format for KADs.
 
         - reference_id: REF-202
-          udi: prismata.kad.reference.standard.csv
+          ref_udi:: prismata.kad-reference.standard.csv
           title: CSV
           type: data-standard
           owner: Industry Standard
@@ -268,7 +277,7 @@ content:
             during operational data migration work.
 
         - reference_id: REF-203
-          udi: prismata.kad.reference.standard.utf8
+          ref_udi:: prismata.kad-reference.standard.utf8
           title: UTF-8
           type: encoding-standard
           owner: Industry Standard
@@ -278,7 +287,7 @@ content:
             migration and interoperability challenges.
 
         - reference_id: REF-204
-          udi: prismata.kad.reference.standard.iso8601
+          ref_udi:: prismata.kad-reference.standard.iso8601
           title: ISO8601
           type: date-standard
           owner: International Standard
@@ -293,7 +302,7 @@ content:
 
       references:
         - reference_id: REF-301
-          udi: prismata.kad.reference.history.lumen
+          ref_udi:: prismata.kad-reference.history.lumen
           title: Lumen Project
           type: historical-influence
           owner: The Principal
@@ -303,7 +312,7 @@ content:
             development of architecture-first and knowledge-centric thinking.
 
         - reference_id: REF-302
-          udi: prismata.kad.reference.history.data-migration
+          ref_udi:: prismata.kad-reference.history.data-migration
           title: Large-Scale Data Migration Experience
           type: historical-influence
           owner: The Principal
@@ -315,7 +324,7 @@ content:
             reusable architecture.
 
         - reference_id: REF-303
-          udi: prismata.kad.reference.history.python-toolchain
+          ref_udi:: prismata.kad-reference.history.python-toolchain
           title: Rapid Utility Tool Development
           type: historical-influence
           owner: The Principal
@@ -326,7 +335,7 @@ content:
             architectural foundations.
 
         - reference_id: REF-304
-          udi: prismata.kad.reference.history.python-typescript-transition
+          ref_udi:: prismata.kad-reference.history.python-typescript-transition
           title: Python to TypeScript Evolution
           type: historical-influence
           owner: The Principal
@@ -342,7 +351,7 @@ content:
 
       references:
         - reference_id: REF-401
-          udi: prismata.kad.reference.concept.metadata-driven
+          ref_udi:: prismata.kad-reference.concept.metadata-driven
           title: Metadata-Driven Systems
           type: conceptual-influence
 
@@ -351,7 +360,7 @@ content:
             as a primary source of behavior and understanding.
 
         - reference_id: REF-402
-          udi: prismata.kad.reference.concept.knowledge-preservation
+          ref_udi:: prismata.kad-reference.concept.knowledge-preservation
           title: Knowledge Preservation
           type: conceptual-influence
 
@@ -360,7 +369,7 @@ content:
             independent of implementation.
 
         - reference_id: REF-403
-          udi: prismata.kad.reference.concept.capability-thinking
+          ref_udi:: prismata.kad-reference.concept.capability-thinking
           title: Capability-Oriented Thinking
           type: conceptual-influence
 
@@ -369,7 +378,7 @@ content:
             toward reusable conceptual capabilities.
 
         - reference_id: REF-404
-          udi: prismata.kad.reference.concept.governance
+          ref_udi:: prismata.kad-reference.concept.governance
           title: Governance-As-Architecture
           type: conceptual-influence
 
@@ -383,7 +392,7 @@ content:
 
       references:
         - reference_id: REF-501
-          udi: prismata.kad.reference.future.doclibrarian
+          ref_udi:: prismata.kad-reference.future.doclibrarian
           title: DocLibrarian
           type: future-consumer
 
@@ -392,7 +401,7 @@ content:
             KADD-derived artifacts.
 
         - reference_id: REF-502
-          udi: prismata.kad.reference.future.orgarchitect
+          ref_udi:: prismata.kad-reference.future.orgarchitect
           title: OrgArchitect
           type: future-consumer
 
@@ -401,7 +410,7 @@ content:
             of ecosystem knowledge.
 
         - reference_id: REF-503
-          udi: prismata.kad.reference.future.prismsense
+          ref_udi:: prismata.kad-reference.future.prismsense
           title: PrismSense
           type: future-consumer
 

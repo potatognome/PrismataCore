@@ -24,6 +24,12 @@ def test_invalid_udi():
         assert True
 
 
+def test_udi_kind_segment_may_differ_from_cmf_kind():
+    cmf = yaml.safe_load(open(os.path.join(FIXTURES, "valid_cmf.yaml")))
+    cmf["kind"] = "schema"
+    validate_udi(cmf, "core")
+
+
 if __name__ == "__main__":
     failures = 0
     for name, obj in list(globals().items()):

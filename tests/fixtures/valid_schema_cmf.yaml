@@ -1,11 +1,11 @@
-id: prismata.core.schema.colour-scheme
-udi: prismata.core.schema.colour-scheme
+id: test-valid-schema-cmf
+udi: prismata.core.test-schema.test-valid-schema-cmf
 kind: schema
 version: "1.0.0"
 tenant: null
 
 source:
-  path: /canonical/core.schemas/colour-scheme.schema.yaml
+  path: tests/fixtures/valid_schema_cmf.yaml
   repo: core
   imported_at: "2026-01-01T00:00:00Z"
 

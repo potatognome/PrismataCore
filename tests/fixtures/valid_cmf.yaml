@@ -1,11 +1,12 @@
-id: prismata.core.schema.pane
-udi: prismata.core.schema.pane
+# This is a fully valid CMF schema file.
+id: test-valid-cmf
+udi: prismata.core.test-schema.test-valid-cmf
 kind: schema
 version: "1.0.0"
 tenant: null
 
 source:
-  path: /canonical/core.schemas/pane.schema.yaml
+  path: tests/fixtures/valid_cmf.yaml
   repo: core
   imported_at: "2026-01-01T00:00:00Z"
 
