@@ -1,13 +1,13 @@
 ﻿id: schema-driven-design-rules.agent-instructions
 udi: dev.metadata.agent-instructions.schema-driven-design-rules
 kind: agent-instructions
-version: 1.0.0
+version: 1.0.1
 tenant: null
 
 source:
   author: dev
   created: 2026-10-27
-  updated: 2026-10-31
+  updated: 2026-12-09
   path: .github/copilot-instructions.d/design/schema-driven-design-rules.yaml
 
 metadata:
@@ -84,40 +84,6 @@ content:
       type: boolean
       default: false
       description: Permit implementation-specific fields outside the schema definition.
-
-  # examples:
-    # correct: |
-      # Minimal Example:
-        # schema:
-          # name: Person
-          # fields:
-            # - name: firstName
-              # type: string
-
-      # Complete Example:
-        # schema:
-          # name: Person
-          # version: 1.0.0
-          # fields:
-            # - name: firstName
-              # type: string
-              # required: true
-          # validation:
-            # strict: true
-
-    # incorrect: |
-      # Example 1:
-        # fields:
-          # - someUnknownProperty
-
-      # Example 2:
-        # Schema behavior implemented through embedded executable code.
-
-      # Example 3:
-        # Required fields without validation definitions.
-
-      # Example 4:
-        # Duplicate field definitions across multiple schema sources.
 
   glossary:
     - schema

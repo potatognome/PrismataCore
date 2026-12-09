@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-5-03-RETROSPECTIVES
 udi: prismata.kad.post-implementation.retrospectives
 kind: knowledge architecture document
-version: 1.1.0
+version: 1.1.1
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-14
-  last-updated: 2026-12-07
+  last-updated: 2026-12-09
   path: canonical/kadd/5-post-implementation/5-03-retrospectives.yaml
 
 metadata:
@@ -128,7 +128,7 @@ content:
     and ecosystem outcomes.
 
   governance:
-    owner: prismata-architecture-team
+    owner: Principal
     review-frequency: quarterly
     review-principle: retrospectives improve future decisions without overriding approved architecture or policy
     archive-policy: preserve-by-status
