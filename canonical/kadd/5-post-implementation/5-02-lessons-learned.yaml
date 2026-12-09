@@ -1,13 +1,13 @@
 id: PRISMATA-KAD-5-02-LESSONS-LEARNED
 udi: prismata.kad.post-implementation.lessons-learned
 kind: knowledge architecture document
-version: 1.0.8
+version: 1.1.0
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-09
-  last-updated: 2026-11-27
+  last-updated: 2026-12-07
   path: canonical/kadd/5-post-implementation/5-02-lessons-learned.yaml
 
 metadata:
@@ -36,39 +36,53 @@ relations:
   conflict-resolution: preserve-author-intent
 
   imports:
-    - prismata.kad.reference.glossary
-    - prismata.kad.reference.references
-    - prismata.kad.reference.appendices
-    - prismata.kad.definitions.documentation-discipline
-    - prismata.kad.definitions.vision
-    - prismata.kad.definitions.project-profile
-    - prismata.kad.definitions.concepts
-    - prismata.kad.definitions.principles
-    - prismata.kad.definitions.doctrines
-    - prismata.kad.definitions.foundational-narratives
-    - prismata.kad.architecture.systems
-    - prismata.kad.architecture.subsystems
-    - prismata.kad.architecture.relationships
-    - prismata.kad.architecture.decisions
-    - prismata.kad.planning.requirements
-    - prismata.kad.planning.risks
-    - prismata.kad.planning.roadmap
-    - prismata.kad.implementation.interfaces
-    - prismata.kad.implementation.data-model
-    - prismata.kad.implementation.storage
-    - prismata.kad.implementation.configuration
-    - prismata.kad.implementation.development
-    - prismata.kad.post-implementation.research
+    udi_ref_set:
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
+      - prismata.kad.definitions.documentation-discipline
+      - prismata.kad.definitions.vision
+      - prismata.kad.definitions.project-profile
+      - prismata.kad.definitions.concepts
+      - prismata.kad.definitions.principles
+      - prismata.kad.definitions.doctrines
+      - prismata.kad.definitions.artifact-governance
+      - prismata.kad.definitions.foundational-narratives
+      - prismata.kad.architecture.systems
+      - prismata.kad.architecture.subsystems
+      - prismata.kad.architecture.relationships
+      - prismata.kad.architecture.decisions
+      - prismata.kad.architecture.repository-structure
+      - prismata.kad.planning.requirements
+      - prismata.kad.planning.risks
+      - prismata.kad.planning.roadmap
+      - prismata.kad.implementation.interfaces
+      - prismata.kad.implementation.data-model
+      - prismata.kad.implementation.storage
+      - prismata.kad.implementation.configuration
+      - prismata.kad.implementation.development
+      - prismata.kad.post-implementation.research
 
 validation:
   agent-review:
     review-status: completed
-    validation-status: valid
-    review-score: 76
-    last-review-date: 2026-11-29
-    next-review-date: 2026-12-19
-    review-report: .github/.agent-reports/kadd/reviews/2026-11-29/kadd-knowledge-analysis_2026-11-29_194100.md
-    errors: []
+    last-agent-review: 2026-12-04
+    next-agent-review: 2027-03-04
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+  
+  principal-review:
+    review-status: completed
+    last-principal-review: 2026-12-07
+    next-principal-review: 2027-03-07
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
 
 notes:
   - Lessons Learned Records (LLRs) are first-class knowledge artifacts.
@@ -83,7 +97,7 @@ content:
 
   governance:
     owner: prismata-architecture-team
-    review-frequency: monthly
+    review-frequency: quarterly
     review-principle: lessons learned remain evidence-based, durable, and aligned with project intent without becoming normative
     archive-policy: preserve-by-status
     proposal-review-lifecycle:

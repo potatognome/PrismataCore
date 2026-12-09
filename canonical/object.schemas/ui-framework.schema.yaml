@@ -1,7 +1,7 @@
-id: prismata.core.schema.ui-framework
+id: ui-framework
 udi: prismata.core.schema.ui-framework
 kind: schema
-version: 1.0.0
+version: 1.1.0
 tenant: null
 
 source:
@@ -22,14 +22,18 @@ metadata:
 
 relations:
   depends_on:
-    - prismata.core.schema.pane
-    - prismata.core.schema.menu
+    udi_ref_set:
+      - prismata.core.schema.pane
+      - prismata.core.schema.menu
   provides:
-    - prismata.core.schema.ui-framework
+    udi_ref_set:
+      - prismata.core.schema.ui-framework
   conflicts_with: []
 
 validation:
-  schema: prismata.core.schema.ui-framework
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.ui-framework
   status: valid
   errors: []
 
@@ -48,58 +52,63 @@ content:
       description: Optional. Border pattern for the UI framework. Defaults to 'single-line'.
 
     panes:
-      type: array
-      items:
-        type: string
-      description: Required. List of UDI strings of the pane objects.
+      udi_ref_set:
+        type: array
+        items:
+          type: string
+        description: Required. List of UDI strings of the pane objects.
+
     menus:
-      type: array
-      items:
-        type: string
-      description: Optional. List of UDI strings of the menu objects.
+      udi_ref_set:
+        type: array
+        items:
+          type: string
+        description: Optional. List of UDI strings of the menu objects.
 
     pane_bindings:
-      type: array
-      items:
-        type: object
-        fields:
-          pane:
-            type: string
-            description: Required. UDI of the pane.
-          pane_visibility_mode:
-            type: string
-            description: Optional. Visibility mode for the pane. Defaults to 'visible'.
-          pane_visibility_condition:
-            type: array
-            items:
+      udi_ref_set:
+
+        type: array
+        items:
+          type: object
+          fields:
+            pane:
               type: string
-            description: Only required when pane_visibility_mode is conditional. Condition for the visibility of the pane. Defaults to 'always'.
-          pane_enable_mode:
-            type: string
-            description: Optional. Enable mode for the pane. Defaults to 'enabled'.
-          pane_enable_condition:
-            type: array
-            items:
+              description: Required. UDI of the pane.
+            pane_visibility_mode:
               type: string
-            description: Only required when pane_enable_mode is conditional. Condition for the enable state of the pane. Defaults to 'always'.
-          menu:
-            type: string
-            description: Optional. UDI of the menu bound to the pane.
-          menu_visibility_mode:
-            type: string
-            description: Optional. Visibility mode for the menu. Defaults to 'visible'.
-          menu_visibility_condition:
-            type: array
-            items:
+              description: Optional. Visibility mode for the pane. Defaults to 'visible'.
+            pane_visibility_condition:
+              type: array
+              items:
+                type: string
+              description: Only required when pane_visibility_mode is conditional. Condition for the visibility of the pane. Defaults to 'always'.
+            pane_enable_mode:
               type: string
-            description: Only required when menu_visibility_mode is conditional. Condition for the visibility of the menu. Defaults to 'always'.
-          menu_enable_mode:
-            type: string
-            description: Optional. Enable mode for the menu. Defaults to 'enabled'.
-          menu_enable_condition:
-            type: array
-            items:
+              description: Optional. Enable mode for the pane. Defaults to 'enabled'.
+            pane_enable_condition:
+              type: array
+              items:
+                type: string
+              description: Only required when pane_enable_mode is conditional. Condition for the enable state of the pane. Defaults to 'always'.
+            menu:
               type: string
-            description: Only required when menu_enable_mode is conditional. Condition for the enable state of the menu. Defaults to 'always'.
-      description: Optional. List of pane-to-menu bindings.
+              description: Optional. UDI of the menu bound to the pane.
+            menu_visibility_mode:
+              type: string
+              description: Optional. Visibility mode for the menu. Defaults to 'visible'.
+            menu_visibility_condition:
+              type: array
+              items:
+                type: string
+              description: Only required when menu_visibility_mode is conditional. Condition for the visibility of the menu. Defaults to 'always'.
+            menu_enable_mode:
+              type: string
+              description: Optional. Enable mode for the menu. Defaults to 'enabled'.
+            menu_enable_condition:
+              type: array
+              items:
+                type: string
+              description: Only required when menu_enable_mode is conditional. Condition for the enable state of the menu. Defaults to 'always'.
+        description: Optional. List of pane-to-menu bindings.
   required: []

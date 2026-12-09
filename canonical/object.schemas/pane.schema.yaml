@@ -1,7 +1,7 @@
-id: prismata.core.schema.pane
+id: pane
 udi: prismata.core.schema.pane
 kind: schema
-version: 1.0.0
+version: 1.1.0
 tenant: null
 
 source:
@@ -22,15 +22,20 @@ metadata:
 
 relations:
   depends_on:
-    - prismata.core.schema.header
-    - prismata.core.schema.border-role
-    - prismata.core.schema.colour-role
+    udi_ref_set:
+      - prismata.core.schema.header
+      - prismata.core.schema.border-role
+      - prismata.core.schema.colour-role
   provides:
-    - prismata.core.schema.pane
-  conflicts_with: []
+    udi_ref_set:
+      - prismata.core.schema.pane
+  conflicts_with: 
+        udi_ref_set: []
 
 validation:
-  schema: prismata.core.schema.pane
+  schema: 
+    udi_ref_set:
+      - prismata.core.schema.pane
   status: valid
   errors: []
 

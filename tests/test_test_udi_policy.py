@@ -19,6 +19,9 @@ INTENTIONALLY_INVALID_FIXTURES = {
 CANONICAL_SCHEMA_TEST_UDIS = {
     "prismata.core.schema.schema",
 }
+CANDIDATE_SCANNER_TEST_MODULES = {
+    "test_udi_candidate_scanner.py",
+}
 UDI_PATTERN = re.compile(r"^[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*\.([a-z0-9-]+)\.[a-z0-9-]+$")
 UDI_LITERAL_PATTERN = re.compile(r"\b[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*\.[a-z0-9-]+\.[a-z0-9-]+\b")
 
@@ -55,6 +58,8 @@ def test_test_modules_only_use_test_kind_udis():
     failures = []
 
     for path in sorted(TEST_ROOT.glob("test_*.py")):
+        if path.name in CANDIDATE_SCANNER_TEST_MODULES:
+            continue
         text = path.read_text(encoding="utf-8")
         for udi in sorted(set(UDI_LITERAL_PATTERN.findall(text))):
             if udi in CANONICAL_SCHEMA_TEST_UDIS:

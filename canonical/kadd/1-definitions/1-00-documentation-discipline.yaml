@@ -1,13 +1,13 @@
 id: KAD-KADD-1-00-DOCUMENTATION-DISCIPLINE
 udi: kadd.kad.definitions.documentation-discipline
 kind: knowledge architecture document
-version: 2.0.0
+version: 2.2.0
 tenant: null
 
 source:
   author: Principal
   created: 2026-10-28
-  last-updated: 2026-11-30
+  last-updated: 2026-12-08
   path: canonical/kadd/1-definitions/1-00-documentation-discipline.yaml
 
 metadata:
@@ -27,19 +27,31 @@ relations:
   priority: high
   conflict-resolution: null
   imports: 
-    - prismata.kad.reference.glossary
-    - prismata.kad.reference.references
-    - prismata.kad.reference.appendices
+    udi_ref_set:
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
 
 validation:
   agent-review:
     review-status: completed
-    validation-status: valid
-    review-score: 92
-    last-review-date: 2026-11-29
-    next-review-date: 2027-05-19
-    review-report: .github/.agent-reports/kadd/reviews/2026-11-29/kadd-foundation-analysis_2026-11-29_193900.md
-    errors: []
+    last-agent-review: 2026-12-04
+    next-agent-review: 2027-01-04
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+  
+  principal-review:
+    review-status: completed
+    last-principal-review: 2026-12-07
+    next-principal-review: 2027-01-07
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
 
 notes:
   - Layered architecture-first documentation standard intended for planning, architecture, implementation, operation, and long-term project knowledge management.
@@ -62,257 +74,304 @@ content:
     review-principle: documentation discipline remains authoring guidance and should not be treated as operational policy or implementation mandate
 
   standard:
-    layers:
-      1:
-        name: Definition
-        purpose: >
-          Define project identity, purpose, terminology,
-          scope, and conceptual foundation.
-        description: >
-          Defines project purpose, identity,
-          terminology, and conceptual foundation.
-        prerequisites: []
-        outputs:
-          - concepts
-          - architecture
-      2:
-        name: Architecture
-        purpose: >
-          Define system structure, responsibilities,
-          boundaries, relationships, and architectural decisions.
-        description: >
-          Defines systems, subsystems,
-          relationships, and architectural decisions.
-        prerequisites:
-          - layer-1
-        outputs:
-          - planning
-          - implementation
-      3:
-        name: Planning
-        purpose: >
-          Define what should be built,
-          why it should be built,
-          and how work should be prioritized.
-        description: >
-          Defines requirements, risks,
-          roadmap, and planning artifacts.
-        prerequisites:
-          - layer-1
-          - layer-2
-        outputs:
-          - implementation
-      4:
-        name: Implementation
-        purpose: >
-          Define implementation details,
-          interfaces, models, configuration,
-          storage, and development information.
-        description: >
-          Defines technical implementation,
-          interfaces, schemas, storage,
-          configuration, and development details.
-        prerequisites:
-          - layer-1
-          - layer-2
-          - layer-3
-        outputs:
-          - operation
-      5:
-        name: PostImplementation
-        purpose: >
-          Capture discoveries, observations,
-          lessons learned, retrospectives,
-          and historical project knowledge.
-        description: >
-          Captures observations, lessons,
-          findings, retrospectives,
-          and historical knowledge.
-        prerequisites:
-          - layer-4
-        outputs:
-          - future-improvements
-      9:
-        name: Reference
-        purpose: >
-          Maintain authoritative,
-          evergreen project reference material.
-        description: >
-          Permanent reference documents,
-          glossary, appendices, references,
-          and standards.
-        prerequisites: []
-        outputs:
-          - all-layers
+    kad-layer-1:
+      name: Definition
+      purpose: >
+        Define project identity, purpose, terminology,
+        scope, and conceptual foundation.
+      description: >
+        Defines project purpose, identity,
+        terminology, and conceptual foundation.
+      prerequisites: []
+      outputs:
+        - concepts
+        - architecture
+
+    kad-layer-2:
+      name: Architecture
+      purpose: >
+        Define system structure, responsibilities,
+        boundaries, relationships, and architectural decisions.
+      description: >
+        Defines systems, subsystems,
+        relationships, and architectural decisions.
+      prerequisites:
+        - layer-1
+      outputs:
+        - planning
+        - implementation
+
+    kad-layer-3:
+      name: Planning
+      purpose: >
+        Define what should be built,
+        why it should be built,
+        and how work should be prioritized.
+      description: >
+        Defines requirements, risks,
+        roadmap, and planning artifacts.
+      prerequisites:
+        - layer-1
+        - layer-2
+      outputs:
+        - implementation
+
+    kad-layer-4:
+      name: Implementation
+      purpose: >
+        Define implementation details,
+        interfaces, models, configuration,
+        storage, and development information.
+      description: >
+        Defines technical implementation,
+        interfaces, schemas, storage,
+        configuration, and development details.
+      prerequisites:
+        - layer-1
+        - layer-2
+        - layer-3
+      outputs:
+        - operation
+
+    kad-layer-5:
+      name: PostImplementation
+      purpose: >
+        Capture discoveries, observations,
+        lessons learned, retrospectives,
+        and historical project knowledge.
+      description: >
+        Captures observations, lessons,
+        findings, retrospectives,
+        and historical knowledge.
+      prerequisites:
+        - layer-4
+      outputs:
+        - future-improvements
+
+    kad-layer-9:
+      kad-layer: 9
+      kad-category: reference
+      name: Reference
+      purpose: >
+        Maintain authoritative,
+        evergreen project reference material.
+      description: >
+        Permanent reference documents,
+        glossary, appendices, references,
+        and standards.
+      prerequisites: []
+      outputs:
+        - all-layers
+
     documents:
-      - id: DOC-VISION
+      - id: KAD-PRISMATA-1-01-VISION
         file: 1-01-vision.yaml
-        layer: 1
-        category: definition
+        kad-layer: 1
+        kad-category: definition
         name: Vision
         required: true
         default_status: stub
-      - id: DOC-PROFILE
+
+      - id: KAD-PRISMATA-1-02-PROJECT-PROFILE
         file: 1-02-project-profile.yaml
-        layer: 1
-        category: definition
+        kad-layer: 1
+        kad-category: definition
         name: Project Profile
         required: true
         default_status: stub
-      - id: DOC-CONCEPTS
+
+      - id: KAD-PRISMATA-1-03-CONCEPTS
         file: 1-03-concepts.yaml
-        layer: 1
-        category: definition
+        kad-layer: 1
+        kad-category: definition
         name: Concepts
         required: true
         default_status: stub
-      - id: DOC-PRINCIPLES
+
+      - id: KAD-PRISMATA-1-04-PRINCIPLES
         file: 1-04-principles.yaml
-        layer: 1
-        category: definition
+        kad-layer: 1
+        kad-category: definition
         name: Principles
         required: true
         default_status: stub
-      - id: DOC-FOUNDATIONAL-NARRATIVES
+
+      - id: KAD-PRISMATA-1-05-FOUNDATIONAL-NARRATIVES
         file: 1-05-foundational-narratives.yaml
-        layer: 1
-        category: definition
+        kad-layer: 1
+        kad-category: definition
         name: Foundational Narratives
-        required: true
+        required: false
         default_status: stub
-      - id: DOC-DOCTRINES
+
+      - id: KAD-PRISMATA-1-06-DOCTRINES
         file: 1-06-doctrines.yaml
-        layer: 1
-        category: definition
+        kad-layer: 1
+        kad-category: definition
         name: Doctrines
         required: true
         default_status: stub
-      - id: DOC-SYSTEMS
+
+      - id: KAD-PRISMATA-1-07-ARTIFACT-GOVERNANCE
+        file: 1-07-artifact-governance.yaml
+        kad-layer: 1
+        kad-category: definition
+        name: Artifact Governance
+        required: true
+        default_status: stub
+
+      - id: KAD-PRISMATA-2-01-SYSTEMS
         file: 2-01-systems.yaml
-        layer: 2
-        category: architecture
+        kad-layer: 2
+        kad-category: architecture
         name: Systems
         required: true
         default_status: stub
-      - id: DOC-SUBSYSTEMS
+
+      - id: KAD-PRISMATA-2-02-SUBSYSTEMS
         file: 2-02-subsystems.yaml
-        layer: 2
-        category: architecture
+        kad-layer: 2
+        kad-category: architecture
         name: Subsystems
         required: true
         default_status: stub
-      - id: DOC-RELATIONSHIPS
+
+      - id: KAD-PRISMATA-2-03-RELATIONSHIPS
         file: 2-03-relationships.yaml
-        layer: 2
-        category: architecture
+        kad-layer: 2
+        kad-category: architecture
         name: Relationships
         required: true
         default_status: stub
-      - id: DOC-DECISIONS
+
+      - id: KAD-PRISMATA-2-04-DECISIONS
         file: 2-04-decisions.yaml
-        layer: 2
-        category: architecture
+        kad-layer: 2
+        kad-category: architecture
         name: Decisions
         required: true
         default_status: stub
-      - id: DOC-REQUIREMENTS
+
+      - id: KAD-PRISMATA-2-05-REPOSITORY-STRUCTURE
+        file: 2-05-repository-structure.yaml
+        kad-layer: 2
+        kad-category: architecture
+        name: Repository Structure
+        required: true
+        default_status: stub
+
+      - id: KAD-PRISMATA-3-01-REQUIREMENTS
         file: 3-01-requirements.yaml
-        layer: 3
-        category: planning
+        kad-layer: 3
+        kad-category: planning
         name: Requirements
         required: true
         default_status: stub
-      - id: DOC-RISKS
+
+      - id: KAD-PRISMATA-3-02-RISKS
         file: 3-02-risks.yaml
-        layer: 3
-        category: planning
+        kad-layer: 3
+        kad-category: planning
         name: Risks
         required: true
         default_status: stub
-      - id: DOC-ROADMAP
+
+      - id: KAD-PRISMATA-3-03-ROADMAP
         file: 3-03-roadmap.yaml
-        layer: 3
-        category: planning
+        kad-layer: 3
+        kad-category: planning
         name: Roadmap
         required: true
         default_status: stub
-      - id: DOC-INTERFACES
+
+      - id: KAD-PRISMATA-4-01-INTERFACES
         file: 4-01-interfaces.yaml
-        layer: 4
-        category: implementation
+        kad-layer: 4
+        kad-category: implementation
         name: Interfaces
         required: true
         default_status: stub
-      - id: DOC-DATA-MODEL
+
+      - id: KAD-PRISMATA-4-02-DATA-MODEL
         file: 4-02-data-model.yaml
-        layer: 4
-        category: implementation
+        kad-layer: 4
+        kad-category: implementation
         name: Data Model
         required: true
         default_status: stub
-      - id: DOC-STORAGE
+
+      - id: KAD-PRISMATA-4-03-STORAGE
         file: 4-03-storage.yaml
-        layer: 4
-        category: implementation
+        kad-layer: 4
+        kad-category: implementation
         name: Storage
         required: true
         default_status: stub
-      - id: DOC-CONFIGURATION
+
+      - id: KAD-PRISMATA-4-04-CONFIGURATION
         file: 4-04-configuration.yaml
-        layer: 4
-        category: implementation
+        kad-layer: 4
+        kad-category: implementation
         name: Configuration
         required: true
         default_status: stub
-      - id: DOC-DEVELOPMENT
+
+      - id: KAD-PRISMATA-4-05-DEVELOPMENT
         file: 4-05-development.yaml
-        layer: 4
-        category: implementation
+        kad-layer: 4
+        kad-category: implementation
         name: Development
         required: true
         default_status: stub
-      - id: DOC-RESEARCH
+
+      - id: KAD-PRISMATA-5-01-RESEARCH
         file: 5-01-research.yaml
-        layer: 5
-        category: post-implementation
+        kad-layer: 5
+        kad-category: post-implementation
         name: Research
         required: true
         default_status: stub
-      - id: DOC-LESSONS-LEARNED
+
+      - id: KAD-PRISMATA-5-02-LESSONS-LEARNED
         file: 5-02-lessons-learned.yaml
-        layer: 5
-        category: post-implementation
+        kad-layer: 5
+        kad-category: post-implementation
         name: Lessons Learned
         required: true
         default_status: stub
-      - id: DOC-RETROSPECTIVES
+
+      - id: KAD-PRISMATA-5-03-RETROSPECTIVES
         file: 5-03-retrospectives.yaml
-        layer: 5
-        category: post-implementation
+        kad-layer: 5
+        kad-category: post-implementation
         name: Retrospectives
         required: false
         default_status: stub
-      - id: DOC-GLOSSARY
+
+      - id: KAD-PRISMATA-9-01-GLOSSARY
         file: 9-01-glossary.yaml
-        layer: 9
-        category: reference
+        kad-layer: 9
+        kad-category: reference
         name: Glossary
         required: true
         default_status: approved
-      - id: DOC-APPENDICES
+
+      - id: KAD-PRISMATA-9-02-APPENDICES
         file: 9-02-appendices.yaml
-        layer: 9
-        category: reference
+        kad-layer: 9
+        kad-category: reference
         name: Appendices
         required: false
         default_status: stub
-      - id: DOC-REFERENCES
+
+      - id: KAD-PRISMATA-9-03-REFERENCES
         file: 9-03-references.yaml
-        layer: 9
-        category: reference
+        kad-layer: 9
+        kad-category: reference
         name: References
         required: false
         default_status: stub
+
   schema:
     cmf:
       required_fields:
@@ -327,6 +386,7 @@ content:
         - validation
         - notes
         - content
+
   governance:
     statuses:
       - stub
@@ -336,6 +396,7 @@ content:
       - approved
       - deprecated
       - archived
+
     status-guidelines:
       lifecycle-status:
         purpose: Tracks the governance state of the entire KAD document.
@@ -347,6 +408,7 @@ content:
           - approved
           - deprecated
           - archived
+
       review-status:
         purpose: Tracks the result or current state of a formal document review.
         values:
@@ -357,6 +419,7 @@ content:
           - changes-requested
           - deprecated
           - archived
+
       maturity:
         purpose: >
           Describes descriptive completeness and stability of document content.
@@ -368,6 +431,7 @@ content:
         rule: >
           Item status sets are defined by the containing KAD and must not reuse
           document lifecycle or review-status values unless intentionally identical.
+
       naming:
         rule: Use lowercase kebab-case for status values.
         examples:
@@ -378,6 +442,7 @@ content:
           - "passed review"
           - "ready for review"
           - "approved-for-review"
+
     validation:
       require_standard_filenames: true
       require_cmf_envelope: true
@@ -390,6 +455,7 @@ content:
       allow_layer_expansion: true
       allow_custom_documents: true
       preserve_unknown_documents: true
+
   automation:
     agent_behavior:
       prompt_for_missing_files: true
@@ -404,6 +470,7 @@ content:
       identify_missing_dependencies: true
       identify_unreferenced_documents: true
       identify_orphaned_documents: true
+
     tooling:
       standard_is_source_of_truth: true
       scaffold_from_standard: true

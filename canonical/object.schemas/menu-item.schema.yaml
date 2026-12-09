@@ -1,7 +1,7 @@
-id: prismata.core.schema.menu-item
+id: menu-item
 udi: prismata.core.schema.menu-item
 kind: schema
-version: 1.0.0
+version: 1.1.0
 tenant: null
 
 source:
@@ -22,13 +22,18 @@ metadata:
 
 relations:
   depends_on:
-    - prismata.core.schema.menu
+    udi_ref_set:
+      - prismata.core.schema.menu
   provides:
-    - prismata.core.schema.menu-item
-  conflicts_with: []
+    udi_ref_set:
+      - prismata.core.schema.menu-item
+  conflicts_with:
+    udi_ref_set: []
 
 validation:
-  schema: prismata.core.schema.menu-item
+  schema: 
+    udi_ref_set:
+      - prismata.core.schema.menu-item
   status: valid
   errors: []
 

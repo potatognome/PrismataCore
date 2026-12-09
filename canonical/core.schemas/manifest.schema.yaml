@@ -1,13 +1,14 @@
 id: manifest
 udi: prismata.core.schema.manifest
 kind: schema
-version: 1.0.0
+version: 1.2.0
 tenant: null
 
 source:
+  author: Principal
+  created: 2026-10-13
+  last-updated: 2026-12-07
   path: canonical/core.schemas/manifest.schema.yaml
-  repo: PrismataCore
-  imported_at: "2026-01-01T00:00:00Z"
 
 metadata:
   name: Manifest Schema
@@ -22,12 +23,17 @@ metadata:
     - core
 
 relations:
-  depends_on: []
-  provides: []
-  conflicts_with: []
+  depends_on: 
+    udi_ref_set: []
+  provides:
+    udi_ref_set: []
+  conflicts_with:
+    udi_ref_set: []
 
 validation:
-  schema: prismata.core.schema.schema
+  schema:
+    udi_ref_set:
+    - prismata.core.schema.schema
   status: valid
   errors: []
 

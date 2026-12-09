@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-3-02-RISKS
 udi: prismata.kad.planning.risks
 kind: knowledge architecture document
-version: 1.0.6
+version: 1.1.1
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-02
-  last-updated: 2026-11-27
+  last-updated: 2026-12-08
   path: canonical/kadd/3-planning/3-02-risks.yaml
 
 metadata:
@@ -41,34 +41,46 @@ relations:
   conflict-resolution: Risks identify potential threats and should inform planning, governance, architecture, and future mitigation activities.
   
   imports:
-    - prismata.kad.definitions.documentation-discipline
-    - prismata.kad.definitions.vision
-    - prismata.kad.definitions.project-profile
-    - prismata.kad.definitions.concepts
-    - prismata.kad.definitions.principles
-    - prismata.kad.definitions.doctrines
-    - prismata.kad.definitions.foundational-narratives
-    - prismata.kad.architecture.systems
-    - prismata.kad.architecture.subsystems
-    - prismata.kad.architecture.relationships
-    - prismata.kad.architecture.decisions
-    - prismata.kad.planning.requirements
-    - prismata.kad.reference.glossary
-    - prismata.kad.reference.references
-    - prismata.kad.reference.appendices
+    udi_ref_set:
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
+      - prismata.kad.definitions.documentation-discipline
+      - prismata.kad.definitions.vision
+      - prismata.kad.definitions.project-profile
+      - prismata.kad.definitions.concepts
+      - prismata.kad.definitions.principles
+      - prismata.kad.definitions.doctrines
+      - prismata.kad.definitions.artifact-governance
+      - prismata.kad.definitions.foundational-narratives
+      - prismata.kad.architecture.systems
+      - prismata.kad.architecture.subsystems
+      - prismata.kad.architecture.relationships
+      - prismata.kad.architecture.decisions
+      - prismata.kad.architecture.repository-structure
+      - prismata.kad.planning.requirements
   
 validation:
   agent-review:
     review-status: completed
-    validation-status: valid
-    review-score: 80
-    viability: strong
-    last-review-date: 2026-11-29
-    next-review-date: 2027-02-19
-    review-report: .github/.agent-reports/kadd/reviews/2026-11-29/kadd-execution-analysis_2026-11-29_194000.md
-    readme: .github/.agent-reports/kadd/reviews/2026-11-29/README_2026-11-29.md
-    errors: []
+    last-agent-review: 2026-12-04
+    next-agent-review: 2027-01-04
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
   
+  principal-review:
+    review-status: completed
+    last-principal-review: 2026-12-07
+    next-principal-review: 2027-01-07
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+
 notes:
   - Risks identify threats rather than failures.
   - Risks should remain technology-agnostic whenever practical.
@@ -77,7 +89,7 @@ notes:
   - Risk UDIs exist for indexing, traceability, comparison, automation, and relationships.
   - Risk severity and probability assessments belong to operational governance processes and not to this KAD.
   - Risk records remain evidence-based and should inform governance without becoming operational control policy.
-  - 2026-11-23 - Addition of validation section to main CMF fields and populated with agent review report metadata.
+  - 2026-11-23 - Addition of validation section to main CMF fields and populated with agent review report metadata.  Updated 2026-12-07
 
 content:
   status: active

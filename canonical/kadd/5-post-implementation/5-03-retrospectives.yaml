@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-5-03-RETROSPECTIVES
 udi: prismata.kad.post-implementation.retrospectives
 kind: knowledge architecture document
-version: 1.0.5
+version: 1.1.0
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-14
-  last-updated: 2026-11-27
+  last-updated: 2026-12-07
   path: canonical/kadd/5-post-implementation/5-03-retrospectives.yaml
 
 metadata:
@@ -60,41 +60,54 @@ relations:
     without review and approval.
 
   imports:
-    - prismata.kad.reference.glossary
-    - prismata.kad.reference.references
-    - prismata.kad.reference.appendices
-    - prismata.kad.definitions.documentation-discipline
-    - prismata.kad.definitions.vision
-    - prismata.kad.definitions.project-profile
-    - prismata.kad.definitions.concepts
-    - prismata.kad.definitions.principles
-    - prismata.kad.definitions.doctrines
-    - prismata.kad.definitions.foundational-narratives
-    - prismata.kad.architecture.systems
-    - prismata.kad.architecture.subsystems
-    - prismata.kad.architecture.relationships
-    - prismata.kad.architecture.decisions
-    - prismata.kad.planning.requirements
-    - prismata.kad.planning.risks
-    - prismata.kad.planning.roadmap
-    - prismata.kad.implementation.interfaces
-    - prismata.kad.implementation.data-model
-    - prismata.kad.implementation.storage
-    - prismata.kad.implementation.configuration
-    - prismata.kad.implementation.development
-    - prismata.kad.post-implementation.research
-    - prismata.kad.post-implementation.lessons-learned
+    udi_ref_set:
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
+      - prismata.kad.definitions.documentation-discipline
+      - prismata.kad.definitions.vision
+      - prismata.kad.definitions.project-profile
+      - prismata.kad.definitions.concepts
+      - prismata.kad.definitions.principles
+      - prismata.kad.definitions.doctrines
+      - prismata.kad.definitions.artifact-governance
+      - prismata.kad.definitions.foundational-narratives
+      - prismata.kad.architecture.systems
+      - prismata.kad.architecture.subsystems
+      - prismata.kad.architecture.relationships
+      - prismata.kad.architecture.decisions
+      - prismata.kad.architecture.repository-structure
+      - prismata.kad.planning.requirements
+      - prismata.kad.planning.risks
+      - prismata.kad.planning.roadmap
+      - prismata.kad.implementation.interfaces
+      - prismata.kad.implementation.data-model
+      - prismata.kad.implementation.storage
+      - prismata.kad.implementation.configuration
+      - prismata.kad.implementation.development
+      - prismata.kad.post-implementation.research
+      - prismata.kad.post-implementation.lessons-learned
 
 validation:
   agent-review:
     review-status: completed
-    validation-status: valid
-    review-score: 77
-    last-review-date: 2026-11-29
-    next-review-date: 2027-02-19
-    review-report: .github/.agent-reports/kadd/reviews/2026-11-29/kadd-knowledge-analysis_2026-11-29_194100.md
-    readme: .github/.agent-reports/kadd/reviews/2026-11-29/README_2026-11-29.md
-    errors: []
+    last-agent-review: 2026-12-04
+    next-agent-review: 2027-03-04
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+  
+  principal-review:
+    review-status: completed
+    last-principal-review: 2026-12-07
+    next-principal-review: 2027-03-07
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
 
 notes:
   - Retrospectives should focus on learning rather than blame.

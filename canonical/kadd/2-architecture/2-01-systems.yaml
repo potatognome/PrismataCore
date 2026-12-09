@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-2-01-SYSTEMS
 udi: prismata.kad.architecture.systems
 kind: knowledge architecture document
-version: 1.0.7
+version: 1.1.0
 tenant: null
 
 source:
   author: Principal
   created: 2026-10-30
-  last-updated: 2026-11-23
+  last-updated: 2026-12-07
   path: canonical/kadd/2-architecture/2-01-systems.yaml
 
 metadata:
@@ -42,16 +42,17 @@ relations:
   priority: critical
   conflict-resolution: System responsibilities are exclusive and non-overlapping unless explicitly documented.
   imports:
-    - prismata.kad.definitions.documentation-discipline
-    - prismata.kad.definitions.vision
-    - prismata.kad.definitions.project-profile
-    - prismata.kad.definitions.concepts
-    - prismata.kad.definitions.principles
-    - prismata.kad.definitions.doctrines
-    - prismata.kad.definitions.foundational-narratives
-    - prismata.kad.reference.glossary
-    - prismata.kad.reference.references
-    - prismata.kad.reference.appendices
+    udi_ref_set:
+      - prismata.kad.definitions.documentation-discipline
+      - prismata.kad.definitions.vision
+      - prismata.kad.definitions.project-profile
+      - prismata.kad.definitions.concepts
+      - prismata.kad.definitions.principles
+      - prismata.kad.definitions.doctrines
+      - prismata.kad.definitions.foundational-narratives
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
 
 validation:
   agent-review:

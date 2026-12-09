@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-4-02-DATA-MODEL
 udi: prismata.kad.implementation.data-model
 kind: knowledge architecture document
-version: 1.0.7
+version: 1.1.0
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-03
-  last-updated: 2026-11-23
+  last-updated: 2026-12-07
   path: canonical/kadd/4-implementation/4-02-data-model.yaml
 
 metadata:
@@ -55,36 +55,48 @@ relations:
     and relationships.
 
   imports:
-    - prismata.kad.reference.glossary
-    - prismata.kad.reference.references
-    - prismata.kad.reference.appendices
-    - prismata.kad.definitions.documentation-discipline
-    - prismata.kad.definitions.vision
-    - prismata.kad.definitions.project-profile
-    - prismata.kad.definitions.concepts
-    - prismata.kad.definitions.principles
-    - prismata.kad.definitions.doctrines
-    - prismata.kad.definitions.foundational-narratives
-    - prismata.kad.architecture.systems
-    - prismata.kad.architecture.subsystems
-    - prismata.kad.architecture.relationships
-    - prismata.kad.architecture.decisions
-    - prismata.kad.planning.requirements
-    - prismata.kad.planning.risks
-    - prismata.kad.planning.roadmap
-    - prismata.kad.implementation.interfaces
+    udi_ref_set:
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
+      - prismata.kad.definitions.documentation-discipline
+      - prismata.kad.definitions.vision
+      - prismata.kad.definitions.project-profile
+      - prismata.kad.definitions.concepts
+      - prismata.kad.definitions.principles
+      - prismata.kad.definitions.doctrines
+      - prismata.kad.definitions.artifact-governance
+      - prismata.kad.definitions.foundational-narratives
+      - prismata.kad.architecture.systems
+      - prismata.kad.architecture.subsystems
+      - prismata.kad.architecture.relationships
+      - prismata.kad.architecture.decisions
+      - prismata.kad.architecture.repository-structure
+      - prismata.kad.planning.requirements
+      - prismata.kad.planning.risks
+      - prismata.kad.planning.roadmap
+      - prismata.kad.implementation.interfaces
  
 validation:
   agent-review:
     review-status: completed
-    validation-status: valid
-    review-score: 85
-    viability: strong
-    last-review-date: 2026-11-29
-    next-review-date: 2026-12-03
-    review-report: .github/.agent-reports/kadd/reviews/2026-11-29/kadd-execution-analysis_2026-11-29_194000.md
-    readme: .github/.agent-reports/kadd/reviews/2026-11-29/README_2026-11-29.md
-    errors: []
+    last-agent-review: 2026-12-04
+    next-agent-review: 2027-01-04
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+  
+  principal-review:
+    review-status: completed
+    last-principal-review: 2026-12-07
+    next-principal-review: 2027-01-07
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
  
 notes:
   - Not all addressable entities are artifacts.
@@ -111,7 +123,7 @@ content:
 
   governance:
     owner: prismata-architecture-team
-    review-frequency: bi-weekly
+    review-frequency: monthly
     review-principle: data model definitions remain canonical structural definitions and should not be treated as storage or runtime implementation mandates
 
   classification-hierarchy:

@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-1-03-CONCEPTS
 udi: prismata.kad.definitions.concepts
 kind: knowledge architecture document
-version: 1.0.8
+version: 1.1.0
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-01
-  last-updated: 2026-11-27
+  last-updated: 2026-12-07
   path: canonical/kadd/1-definitions/1-03-concepts.yaml
 
 metadata:
@@ -40,12 +40,13 @@ relations:
   conflict-resolution: Concept definitions take precedence over implementation interpretations.
 
   imports:
-    - prismata.kad.definitions.documentation-discipline
-    - prismata.kad.definitions.vision
-    - prismata.kad.definitions.project-profile
-    - prismata.kad.reference.glossary
-    - prismata.kad.reference.references
-    - prismata.kad.reference.appendices
+    udi_ref_set:
+      - prismata.kad.definitions.documentation-discipline
+      - prismata.kad.definitions.vision
+      - prismata.kad.definitions.project-profile
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
 
 validation:
   agent-review:

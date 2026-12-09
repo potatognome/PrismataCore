@@ -1,13 +1,14 @@
 id: cmf
 udi: prismata.core.schema.cmf
 kind: schema
-version: 1.0.0
+version: 1.2.0
 tenant: null
 
 source:
+  author: Principal
+  created: 2026-10-13
+  last-updated: 2026-12-07
   path: canonical/core.schemas/cmf.schema.yaml
-  repo: PrismataCore
-  imported_at: "2026-10-13T00:00:00Z"
 
 metadata:
   name: CMF envelope Schema
@@ -20,13 +21,17 @@ metadata:
 
 relations:
   depends_on:
-    - prismata.core.schema.schema
+    udi_ref_set:
+      - prismata.core.schema.schema
   provides:
-    - prismata.core.schema.cmf
+    udi_ref_set:
+      - prismata.core.schema.cmf
   conflicts_with: []
 
 validation:
-  schema: prismata.core.schema.cmf
+  schema: 
+    udi_ref_set:
+      - prismata.core.schema.cmf
   status: valid
   errors: []
 

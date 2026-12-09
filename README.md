@@ -83,7 +83,28 @@ PrismataCore includes the validator suite responsible for enforcing:
 - canonical schema correctness
 - relations correctness
 - PSO construction correctness
-- UDI scan reporting across YAML/JSON/Markdown artifacts for `udi` and `ref_udi` fields (`validators/scan_udi_fields.py`)
+- UDI scan reporting across YAML/JSON/Markdown artifacts for root `udi`, singular `ref_udi`, and list `udi_ref_set` fields (`validators/scan_udi_fields.py`)
+- Externally available recursive UDI candidate scanning for strict four-segment regex matches (`validators/udi_candidate_scanner.py`)
+
+The candidate scanner accepts one folder and is always recursive. It scans
+`.md`, `.json`, `.yaml`, and `.yml` files and always writes both CSV and
+Markdown reports:
+
+```bash
+python -m PrismataCore.validators.udi_candidate_scanner C:\artifacts --csv-output C:\temp\udi-candidates.csv --markdown-output C:\temp\udi-candidates.md
+```
+
+Source paths are scan-relative and show at most three parent directories by
+default. Use `--max-parents` to change the limit, or `--full-path` to print the
+complete absolute path (which overrides `--max-parents`):
+
+```bash
+python -m PrismataCore.validators.udi_candidate_scanner C:\artifacts --max-parents 5
+python -m PrismataCore.validators.udi_candidate_scanner C:\artifacts --full-path --max-parents 0
+```
+
+Python callers can use `PrismataCore.scan_udi_candidates(folder)` or
+`PrismataCore.scan_and_write_udi_candidates(folder, csv_path, markdown_path)`.
 
 These validators ensure that all metadata objects are structurally and
 semantically valid before being consumed by PrismataSDK or PrismataCorp.

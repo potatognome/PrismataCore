@@ -1,0 +1,313 @@
+id: artifact-governance
+udi: prismata.kad.definitions.artifact-governance
+kind: kad-document
+version: 1.0.0
+tenant: null
+
+source: {}
+
+metadata:
+
+relations: []
+
+validation: {}
+
+notes: []
+
+content:
+
+  purpose: >
+    Define the governance dimensions that apply
+    to all artifacts within the Prismata ecosystem.
+
+  principle: >
+    Origin, priority, and validation are
+    independent governance dimensions.
+    No dimension may be used as a substitute
+    for another.
+
+  governance_dimensions:
+    - origin
+    - priority
+    - validation
+
+  origin:
+    purpose: >
+      Identify where an artifact originated.
+    question: >
+      Who created this artifact?
+    values:
+      - principal
+      - agent
+      - joint
+      - external
+    rules:
+      - Origin establishes provenance.
+      - Origin establishes lineage.
+      - Origin does not establish correctness.
+      - Origin does not establish validation status.
+      - Origin does not establish authority over evidence.
+
+  priority:
+    purpose: >
+      Determine workflow urgency and processing order.
+
+    question: >
+      How urgently should this artifact be addressed?
+
+    levels:
+      - null
+      - low
+      - medium
+      - high
+      - critical
+      - fatal
+      - catastrophic
+
+    rules:
+      - Priority affects workflow ordering.
+      - Priority affects review ordering.
+      - Priority does not establish correctness.
+      - Priority does not establish validation status.
+      - Priority does not override evidence.
+
+    examples:
+
+      principal-proposal:
+
+
+
+        description: >
+
+          May receive elevated processing priority
+
+          because it represents intentional direction.
+
+
+
+        implication: >
+
+          Elevated attention does not imply
+
+          elevated correctness.
+
+
+
+      catastrophic-finding:
+
+
+
+        description: >
+
+          May outrank all other work regardless
+
+          of origin.
+
+
+
+  validation:
+
+
+
+    purpose: >
+
+      Represent confidence established through
+
+      review, evidence, experimentation,
+
+      and verification.
+
+
+
+    question: >
+
+
+
+      What survived scrutiny?
+
+
+
+    states:
+
+
+
+      - unreviewed
+
+
+
+      - reviewed
+
+
+
+      - supported
+
+
+
+      - validated
+
+
+
+      - invalidated
+
+
+
+      - superseded
+
+
+
+    rules:
+
+
+
+      - Validation is evidence driven.
+
+
+
+      - Validation may increase.
+
+
+
+      - Validation may decrease.
+
+
+
+      - All origins are subject to validation.
+
+
+
+      - All priorities are subject to validation.
+
+
+
+      - Validation determines confidence.
+
+
+
+  falsifiability:
+
+
+
+    principle: >
+
+
+
+      Any artifact may be challenged,
+
+      tested, contradicted, superseded,
+
+      or invalidated.
+
+
+
+    examples:
+
+
+
+      principal-proposal:
+
+
+
+        valid_outcomes:
+
+
+
+          - validated
+
+
+
+          - invalidated
+
+
+
+          - superseded
+
+
+
+      agent-finding:
+
+
+
+        valid_outcomes:
+
+
+
+          - validated
+
+
+
+          - invalidated
+
+
+
+          - superseded
+
+
+
+  emergence_model:
+
+
+
+    principle: >
+
+
+
+      Principal-authored artifacts represent
+
+      intentional direction.
+
+
+
+      Agent-generated artifacts represent
+
+      emergent discovery.
+
+
+
+      Neither establishes correctness.
+
+
+
+    guidance:
+
+
+
+      - Intentional direction may influence priority.
+
+
+
+      - Emergent discoveries may influence priority.
+
+
+
+      - Validation remains independent.
+
+
+
+  governance_rule: >
+
+
+
+    Origin determines provenance.
+
+
+
+    Priority determines attention.
+    Validation determines confidence.
+
+  anti_patterns:
+    - Assuming principal authorship implies correctness.
+    - Assuming agent authorship implies lower validity.
+    - Using priority as evidence.
+    - Using authority as evidence.
+    - Skipping validation due to origin.
+
+  success_criteria:
+	- All artifacts preserve provenance.
+    - All artifacts may carry priority.
+    - All artifacts may be validated.
+    - Principal artifacts remain falsifiable.
+    - Agent artifacts may achieve validation.
+    - Confidence emerges from evidence.
+    - Validation remains independent of origin.
+    - Validation remains independent of priority.
+

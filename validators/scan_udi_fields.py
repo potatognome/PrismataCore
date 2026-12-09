@@ -34,7 +34,8 @@ VALIDITY_NONCONFORMANCES = {NONCONFORMANCE_INVALID_SEGMENT_COUNT}
 UNIQUENESS_NONCONFORMANCES = {NONCONFORMANCE_NON_UNIQUE}
 
 SUPPORTED_EXTENSIONS = {".yaml", ".yml", ".json", ".md"}
-UDI_FIELD_NAMES = {"udi", "ref_udi"}
+UDI_FIELD_NAMES = {"udi", "ref_udi", "udi_ref_set"}
+REFERENCE_FIELD_NAMES = {"ref_udi", "udi_ref_set"}
 
 
 @dataclass
@@ -91,7 +92,7 @@ class NonUniqueUdiHandler(NonConformanceHandler):
     severity = SEVERITY_CRITICAL
 
     def evaluate(self, record: UdiRecord, context: ScanContext) -> bool:
-        if record.field_name != "udi":
+        if record.field_name in REFERENCE_FIELD_NAMES:
             return False
         return context.udi_counts.get(record.udi, 0) > 1
 
@@ -192,7 +193,10 @@ def parse_markdown_text(text: str) -> List[Tuple[str, str, str]]:
 def parse_markdown_line_level_udi(
     lines: Sequence[str], block_ranges: Sequence[Tuple[int, int]]
 ) -> List[Tuple[str, str, str]]:
-    pattern = re.compile(r"^\s*(udi|ref_udi)\s*:+\s*([^\s#]+)\s*$", re.IGNORECASE)
+    pattern = re.compile(
+        r"^\s*(udi|ref_udi|udi_ref_set)\s*:+\s*([^\s#]+)\s*$",
+        re.IGNORECASE,
+    )
     values: List[Tuple[str, str, str]] = []
 
     for line_no, line in enumerate(lines, start=1):
@@ -223,6 +227,16 @@ def find_udi_fields(node: Any, path: str) -> List[Tuple[str, str, str]]:
                 field_name = normalize_field_name(key)
                 if isinstance(value, str):
                     values.append((next_path, value, field_name))
+                elif field_name == "udi_ref_set" and isinstance(value, list):
+                    for index, item in enumerate(value):
+                        if isinstance(item, str):
+                            values.append(
+                                (
+                                    f"{next_path}[{index}]",
+                                    item,
+                                    field_name,
+                                )
+                            )
             values.extend(find_udi_fields(value, next_path))
     elif isinstance(node, list):
         for idx, item in enumerate(node):

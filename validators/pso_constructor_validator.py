@@ -39,6 +39,47 @@ class PSO:
     validation: ValidationInfo
     notes: List[str]
 
+
+def relation_udis(value) -> List[str]:
+    if isinstance(value, list):
+        return value
+    if isinstance(value, dict) and set(value) == {"udi_ref_set"}:
+        udis = value["udi_ref_set"]
+        if isinstance(udis, list):
+            return udis
+    raise ValueError(
+        "Relation value must be a list or object containing udi_ref_set"
+    )
+
+
+def reference_udi(value) -> str:
+    if isinstance(value, str):
+        return value
+    if isinstance(value, dict) and set(value) == {"udi_ref_set"}:
+        udis = value["udi_ref_set"]
+        if isinstance(udis, list) and len(udis) == 1 and isinstance(udis[0], str):
+            return udis[0]
+    raise ValueError("Reference must be a string or a single-item udi_ref_set")
+
+
+def source_info(src: dict) -> SourceInfo:
+    imported_at = src.get("imported_at")
+    if imported_at is None:
+        imported_at = src.get("last-updated")
+    if imported_at is None:
+        imported_at = src.get("created")
+    if imported_at is None:
+        imported_at = ""
+    else:
+        imported_at = str(imported_at)
+
+    return SourceInfo(
+        path=str(src.get("path", "")),
+        repo=str(src.get("repo", "PrismataCore")),
+        imported_at=imported_at,
+    )
+
+
 def pso_from_cmf(cmf: dict) -> PSO:
     # assume cmf_envelope_validator + udi_validator already run
     src = cmf["source"]
@@ -52,11 +93,7 @@ def pso_from_cmf(cmf: dict) -> PSO:
         kind=cmf["kind"],
         version=cmf["version"],
         tenant=cmf["tenant"],
-        source=SourceInfo(
-            path=src["path"],
-            repo=src["repo"],
-            imported_at=src["imported_at"],
-        ),
+        source=source_info(src),
         metadata=MetadataInfo(
             name=meta["name"],
             description=meta.get("description"),
@@ -64,12 +101,12 @@ def pso_from_cmf(cmf: dict) -> PSO:
         ),
         content=cmf["content"],
         relations=RelationsInfo(
-            depends_on=rel["depends_on"],
-            provides=rel["provides"],
-            conflicts_with=rel["conflicts_with"],
+            depends_on=relation_udis(rel["depends_on"]),
+            provides=relation_udis(rel["provides"]),
+            conflicts_with=relation_udis(rel["conflicts_with"]),
         ),
         validation=ValidationInfo(
-            schema=val["schema"],
+            schema=reference_udi(val["schema"]),
             status=val["status"],
             errors=val.get("errors", []),
         ),

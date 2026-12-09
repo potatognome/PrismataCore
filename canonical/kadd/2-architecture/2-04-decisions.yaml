@@ -1,17 +1,19 @@
 id: KAD-PRISMATA-2-04-DECISIONS
 udi: prismata.kad.architecture.decisions
 kind: knowledge architecture document
-version: 1.0.7
+version: 1.1.0
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-02
-  last-updated: 2026-11-23
+  last-updated: 2026-12-07
   path: canonical/kadd/2-architecture/2-04-decisions.yaml
 
 metadata:
   name: Architectural Decisions
+  kad-layer: 2
+  kad-type: architecture
   description: Canonical architectural positions that define how Prismata is intended to be structured, governed, implemented, secured, and evolved.
   tags:
     - prismata
@@ -25,10 +27,12 @@ relations:
     - Architecture
     - Governance
     - Standards
+
   scope:
     - Architectural Positions
     - Ecosystem Decisions
     - Structural Decisions
+
   exclusions:
     - Historical Decisions
     - Requirements
@@ -36,34 +40,48 @@ relations:
     - Implementation Details
     - Research Findings
     - Retrospectives
+
   priority: critical
+
   conflict-resolution: Architectural decisions take precedence over implementation preferences and localized design choices.
+
   imports:
-    - prismata.kad.definitions.documentation-discipline
-    - prismata.kad.definitions.vision
-    - prismata.kad.definitions.project-profile
-    - prismata.kad.definitions.concepts
-    - prismata.kad.definitions.principles
-    - prismata.kad.definitions.doctrines
-    - prismata.kad.definitions.foundational-narratives
-    - prismata.kad.architecture.systems
-    - prismata.kad.architecture.subsystems
-    - prismata.kad.architecture.relationships
-    - prismata.kad.reference.glossary
-    - prismata.kad.reference.references
-    - prismata.kad.reference.appendices
+    udi_ref_set:
+      - prismata.kad.definitions.documentation-discipline
+      - prismata.kad.definitions.vision
+      - prismata.kad.definitions.project-profile
+      - prismata.kad.definitions.concepts
+      - prismata.kad.definitions.principles
+      - prismata.kad.definitions.doctrines
+      - prismata.kad.definitions.foundational-narratives
+      - prismata.kad.architecture.systems
+      - prismata.kad.architecture.subsystems
+      - prismata.kad.architecture.relationships
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
 
 validation:
   agent-review:
     review-status: completed
-    validation-status: valid
-    review-score: 90
-    viability: strong
-    last-review-date: 2026-11-29
-    next-review-date: 2027-02-19
-    review-report: .github/.agent-reports/kadd/reviews/2026-11-29/kadd-foundation-analysis_2026-11-29_193900.md
-    readme: .github/.agent-reports/kadd/reviews/2026-11-29/README_2026-11-29.md
-    errors: []
+    last-agent-review: 2026-12-04
+    next-agent-review: 2027-03-04
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+    
+  principal-review:
+    review-status: null
+    last-principal-review: null
+    next-principal-review: 2027-03-08
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+
 
 notes:
   - Architectural decisions describe intended architecture rather than historical outcomes.

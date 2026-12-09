@@ -1,7 +1,7 @@
 id: schema
 udi: prismata.core.schema.schema
 kind: schema
-version: 1.0.0
+version: 1.1.0
 tenant: null
 
 source:
@@ -28,7 +28,9 @@ relations:
   conflicts_with: []
 
 validation:
-  schema: prismata.core.schema.schema
+  schema: 
+    udi_ref_set:
+      - prismata.core.schema.schema
   status: valid
   errors: []
 

@@ -1,7 +1,7 @@
-id: prismata.core.schema.colour-scheme
+id: colour-scheme
 udi: prismata.core.schema.colour-scheme
 kind: schema
-version: 1.0.0
+version: 1.1.0
 tenant: null
 
 source:
@@ -22,14 +22,19 @@ metadata:
 
 relations:
   depends_on:
-    - prismata.core.schema.colour-role
-    - prismata.core.schema.chromascheme
+    udi_ref_set:
+      - prismata.core.schema.colour-role
+      - prismata.core.schema.chromascheme
   provides:
-    - prismata.core.schema.colour-scheme
-  conflicts_with: []
+    udi_ref_set:
+      - prismata.core.schema.colour-scheme
+  conflicts_with:
+    udi_ref_set: []
 
 validation:
-  schema: prismata.core.schema.colour-scheme
+  schema: 
+    udi_ref_set:
+      - prismata.core.schema.colour-scheme
   status: valid
   errors: []
 notes:

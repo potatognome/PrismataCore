@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-9-03-REFERENCES
 udi: prismata.kad.reference.references
 kind: knowledge architecture document
-version: 1.0.8
+version: 1.1.1
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-09
-  last-updated: 2026-11-27
+  last-updated: 2026-12-08
   path: canonical/kadd/9-reference/9-03-references.yaml
 
 metadata:
@@ -60,45 +60,58 @@ relations:
     Decisions, and associated KADs.
 
   imports:
-    - prismata.kad.reference.appendices
-    - prismata.kad.reference.glossary
-    - prismata.kad.definitions.documentation-discipline
-    - prismata.kad.definitions.vision
-    - prismata.kad.definitions.project-profile
-    - prismata.kad.definitions.concepts
-    - prismata.kad.definitions.principles
-    - prismata.kad.definitions.doctrines
-    - prismata.kad.definitions.foundational-narratives
-    - prismata.kad.architecture.systems
-    - prismata.kad.architecture.subsystems
-    - prismata.kad.architecture.relationships
-    - prismata.kad.architecture.decisions
-    - prismata.kad.planning.requirements
-    - prismata.kad.planning.risks
-    - prismata.kad.planning.roadmap
-    - prismata.kad.implementation.interfaces
-    - prismata.kad.implementation.data-model
-    - prismata.kad.implementation.storage
-    - prismata.kad.implementation.configuration
-    - prismata.kad.implementation.development
-    - prismata.kad.post-implementation.research
-    - prismata.kad.post-implementation.lessons-learned
-    - prismata.kad.post-implementation.retrospectives
+    udi_ref_set:
+      - prismata.kad.reference.glossary
+      - prismata.kad.reference.references
+      - prismata.kad.reference.appendices
+      - prismata.kad.definitions.documentation-discipline
+      - prismata.kad.definitions.vision
+      - prismata.kad.definitions.project-profile
+      - prismata.kad.definitions.concepts
+      - prismata.kad.definitions.principles
+      - prismata.kad.definitions.doctrines
+      - prismata.kad.definitions.artifact-governance
+      - prismata.kad.definitions.foundational-narratives
+      - prismata.kad.architecture.systems
+      - prismata.kad.architecture.subsystems
+      - prismata.kad.architecture.relationships
+      - prismata.kad.architecture.decisions
+      - prismata.kad.architecture.repository-structure
+      - prismata.kad.planning.requirements
+      - prismata.kad.planning.risks
+      - prismata.kad.planning.roadmap
+      - prismata.kad.implementation.interfaces
+      - prismata.kad.implementation.data-model
+      - prismata.kad.implementation.storage
+      - prismata.kad.implementation.configuration
+      - prismata.kad.implementation.development
+      - prismata.kad.post-implementation.research
+      - prismata.kad.post-implementation.lessons-learned
+      - prismata.kad.post-implementation.retrospectives
 
 validation:
   agent-review:
     review-status: completed
-    validation-status: valid
-    review-score: 72
-    viability: strong
-    last-review-date: 2026-11-29
-    next-review-date: 2026-12-03
-    review-report: .github/.agent-reports/kadd/reviews/2026-11-29/kadd-knowledge-analysis_2026-11-29_194100.md
-    readme: .github/.agent-reports/kadd/reviews/2026-11-29/README_2026-11-29.md
-    errors: []
+    last-agent-review: 2026-12-04
+    next-agent-review: 2027-01-04
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
+  
+  principal-review:
+    review-status: completed
+    last-principal-review: 2026-12-07
+    next-principal-review: 2027-01-07
+    findings:
+      overall-rating: null
+      scorecard: []
+      udi_ref_set: []
+      file_paths: []
 
   recurring-pass:
-    cadence: bi-weekly
+    cadence: monthly
     trigger: >
       Runs during KADD review cycles and whenever the glossary or canonical
       vocabulary evolves.
