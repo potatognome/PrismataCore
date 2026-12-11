@@ -1,6 +1,6 @@
 # KADD Reference
 
-The authoritative architectural intent is maintained in `canonical/kadd/`.
+The architectural intent is maintained in `evolution/kadd/`.
 Use the layered KADD set rather than reconstructing architecture from source files.
 
 ## Relevant Layers

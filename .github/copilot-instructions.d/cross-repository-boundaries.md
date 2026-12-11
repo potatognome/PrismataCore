@@ -21,6 +21,6 @@ or implement runtime rendering.
 ## Workspace Resolution
 
 When repositories are sibling checkouts, reference the relative PrismataCore
-`canonical/kadd/` directory. When cloned separately, resolve Core/KADD through
+`evolution/kadd/` directory. When cloned separately, resolve Core/KADD through
 a documented dependency or the environment-specific PrismataCore checkout.
 Do not duplicate KAD files across repositories.

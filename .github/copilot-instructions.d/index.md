@@ -21,8 +21,8 @@
 
 ## Precedence
 
-- Canonical KADD files in `canonical/kadd/` are architectural authority.
+- Evolving KADD files in `evolution/kadd/` are the repository's architectural knowledge collection.
 - Core repository Copilot instructions enforce repository execution policy.
 - Supplementary modules constrain or specialize that policy.
-- Operational reports under `.github/.agent-reports/kadd/` are records, not
-  replacements for canonical KAD definitions.
+- Operational reports under `evolution/change-requests/` and `evolution/reviews/`
+  are records, not replacements for KAD definitions.

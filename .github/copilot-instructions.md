@@ -1,6 +1,6 @@
 # PrismataCore — Canonical Schema Generation Instructions
 
-## Last Updated: 2026-10-27
+## Last Updated: 2026-12-10
 
 ## Purpose
 
@@ -20,8 +20,8 @@ Its authority is limited to:
 - Core manifests
 - Validators and reference test assets
 
-The normative architectural source is `canonical/kadd/`.
-Operational KADD proposals and reviews belong in `.github/.agent-reports/kadd/`.
+The evolving architectural source is `evolution/kadd/`.
+Operational KADD proposals and reviews belong in `evolution/change-requests/` and `evolution/reviews/`.
 Repository instruction modules are indexed at `.github/copilot-instructions.d/index.md`.
 
 PrismataSDK consumes Core definitions and owns runtime implementation.
@@ -155,18 +155,18 @@ Validators MUST operate ONLY on CMF and PSO envelopes.
 
 ## KADD Governance and Proposal Workflow
 
-PrismataCore maintains a layered KADD workflow for reviewing, updating, approving, and archiving change records. The authoritative KADs live in `canonical/kadd/`, while the operational review and archival process lives in `.github/.agent-reports/kadd/`.
+PrismataCore maintains a layered KADD workflow for reviewing, updating, approving, and archiving change records. The KAD collection lives in `evolution/kadd/`, while operational proposals and reviews live under `evolution/change-requests/` and `evolution/reviews/`.
 
 Agents and contributors must follow the operational workflow:
 
-- Proposals are created and tracked under `.github/.agent-reports/kadd/proposals/`.
-- Review records and recommendation memos are stored under `.github/.agent-reports/kadd/reviews/`.
-- Approved or superseded matters are archived under `.github/.agent-reports/kadd/archive/`.
-- Historical snapshots remain in `.github/.agent-reports/kadd/historical/` for traceability.
+- Proposals are created and tracked under `evolution/change-requests/proposals/`.
+- Review records and recommendation memos are stored under `evolution/reviews/`.
+- Actioned matters are filed under `evolution/change-requests/actioned-workflow/`.
+- Historical snapshots remain with the review or change-request record set for traceability.
 - Status values must be explicit: `Proposed`, `In Review`, `Changes Requested`, `Approved`, `Implemented`, `Archived`, or `Rejected`.
 - Canonical KAD updates should be aligned with the approved proposal and should preserve the governance record through the review and archival lifecycle.
 
-Use the templates in `.github/.agent-reports/kadd/templates/` for proposal, review, and archive record creation. See `.github/copilot-instructions.d/kadd-workflow.md` for the full change-management protocol.
+Use templates under `evolution/reviews/agent/templates/` for review and archive record creation. See `.github/copilot-instructions.d/kadd-workflow.md` for the full change-management protocol.
 
 ## UDI Compliance
 

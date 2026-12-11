@@ -4,24 +4,24 @@ The KADD governance workflow is a repeatable review cycle for proposals, reviews
 
 ## Operating Model
 
-- Canonical KAD files in `canonical/kadd/` are the normative reference set.
-- `.github/.agent-reports/kadd/` is the operational governance workspace for proposals and review records.
+- KAD files in `evolution/kadd/` are the architectural knowledge reference set.
+- `evolution/change-requests/` and `evolution/reviews/` are the operational governance workspaces for proposals and review records.
 - Every proposal or review artifact must preserve a clear status and archival destination.
 
 ## Required Lifecycle
 
-1. Proposal creation in `.github/.agent-reports/kadd/proposals/inbox/` or `proposals/active/`.
-2. Review documentation in `.github/.agent-reports/kadd/reviews/` or inline within the proposal.
+1. Proposal creation in `evolution/change-requests/proposals/active/`.
+2. Review documentation in `evolution/reviews/` or inline within the proposal.
 3. Decision update indicating one of: Proposed, In Review, Changes Requested, Approved, Actioned, Archived, Rejected.
-4. Once implementation is complete, mark the proposal `Status: Actioned` and move or file it in `.github/.agent-reports/kadd/actioned-workflow/`.
-5. Archive of final accepted or superseded artifacts in `.github/.agent-reports/kadd/archive/` and retention in `.github/.agent-reports/kadd/historical/` when traceability matters.
+4. Once implementation is complete, mark the proposal `Status: Actioned` and file it in `evolution/change-requests/actioned-workflow/`.
+5. Retain accepted or superseded artifacts with their change-request or review records for traceability.
 
 ## Documentation Rules
 
 - Maintain current status in the document header.
 - Record owner, review date, and decision rationale.
 - Distinguish between a recommendation and the final decision.
-- When a proposal is approved and implemented, mark it `Actioned` and file it under `.github/.agent-reports/kadd/actioned-workflow/`.
+- When a proposal is approved and implemented, mark it `Actioned` and file it under `evolution/change-requests/actioned-workflow/`.
 - Preserve prior versions in historical archives when the document materially changes.
     - Run the reference-validation pass for glossary, appendices, and references during each review cycle.
 
@@ -34,9 +34,8 @@ The KADD governance workflow is a repeatable review cycle for proposals, reviews
 
 ## Templates
 
-Use the templates in `.github/.agent-reports/kadd/templates/` for standard workflow entries:
+Use the templates under `evolution/reviews/agent/templates/` for standard workflow entries:
 
-- `.github/kad-change-proposal.template.md`
 - `review-template.md`
 - `archive-template.md`
 
@@ -46,4 +45,4 @@ The value of KADD is not only in creating documents; it is in preserving a disci
 
 ## Practical Rule
 
-Approved or implemented work should be moved into `.github/.agent-reports/kadd/actioned-workflow/` once the action is complete. The actioned folder is the operational home for closed governance work, while the canonical KADs in `canonical/kadd/` remain the normative source set.
+Approved or implemented work should be moved into `evolution/change-requests/actioned-workflow/` once the action is complete. The actioned folder is the operational home for closed governance work, while the KAD collection in `evolution/kadd/` remains the architectural knowledge reference set.
