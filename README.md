@@ -109,6 +109,28 @@ Python callers can use `PrismataCore.scan_udi_candidates(folder)` or
 These validators ensure that all metadata objects are structurally and
 semantically valid before being consumed by PrismataSDK or PrismataCorp.
 
+### Shared policy scanner wrappers
+
+Phase 6 shared-policy wrappers are available under:
+
+- `scripts/shared-policy-scan/`
+
+Each wrapper invokes `validators/scan_udi_fields.py` with repository overlay and
+mode selection from `validators/shared/policies`.
+
+Examples:
+
+```powershell
+powershell -File .\scripts\shared-policy-scan\scan-prismatacore.ps1 -Mode strict
+powershell -File .\scripts\shared-policy-scan\scan-alexandria.ps1 -Mode advisory
+```
+
+The shared driver also supports explicit target override:
+
+```powershell
+powershell -File .\scripts\shared-policy-scan\Invoke-SharedPolicyScan.ps1 -Repository Seshat -Mode strict -TargetPath C:\Repository\Daniel\dev_local\Seshat
+```
+
 ---
 
 ## Architectural Role
