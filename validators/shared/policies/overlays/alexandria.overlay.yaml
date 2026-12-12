@@ -1,0 +1,52 @@
+id: overlay-alexandria
+udi: prismata.core.validator-profile.overlay-alexandria
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Principal
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: validators/shared/policies/overlays/alexandria.overlay.yaml
+
+metadata:
+  name: Overlay Alexandria
+  target_kind: validator-profile
+  description: Repository overlay policy for Alexandria.
+  tags: [validators, policy, overlay, alexandria]
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - prismata.core.validator-profile.shared-policy-contract
+  provides:
+    udi_ref_set:
+      - prismata.core.validator-profile.overlay-alexandria
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes: []
+
+content:
+  repository: Alexandria
+  allowed_namespaces: [alexandria, prismata, seshat, sia]
+  enforced_paths:
+    strict:
+      - canonical/**
+      - evolution/**
+      - docs/**/*.yaml
+    advisory:
+      - templates/**
+      - examples/**
+  excluded_paths:
+    - "**/archive/**"
+    - "**/__pycache__/**"
+

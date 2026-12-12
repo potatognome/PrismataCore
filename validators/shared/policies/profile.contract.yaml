@@ -1,0 +1,70 @@
+id: policy-contract
+udi: prismata.core.validator-profile.shared-policy-contract
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Principal
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: validators/shared/policies/profile.contract.yaml
+
+metadata:
+  name: Shared Validator Policy Contract
+  target_kind: validator-profile
+  description: Shared contract for CMF/UDI validator profile bundles.
+  tags:
+    - validators
+    - policy
+    - contract
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - prismata.core.schema.cmf
+  provides:
+    udi_ref_set:
+      - prismata.core.validator-profile.shared-policy-contract
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes:
+  - Runtime policy loader reads this contract and combines it with selected mode and overlay profiles.
+
+content:
+  profile_version: 1.0.0
+  default_severity: error
+  rule_set:
+    cmf:
+      - cmf-root-exact-11
+      - cmf-required-subfields
+      - cmf-root-extra-fields-forbidden
+    udi:
+      - udi-required
+      - udi-four-segment-order
+      - udi-regex-kebab-slug
+      - udi-uniqueness
+    relations:
+      - relations-shape-required
+      - relations-udi-ref-shape
+    content:
+      - content-required
+      - content-profile-by-kind
+  path_classes:
+    authoritative:
+      description: Governance-critical artifacts.
+    fixtures-intentional-invalid:
+      description: Known-invalid fixtures excluded from strict compliance counts.
+    templates-placeholder:
+      description: Templates with placeholders that preserve envelope shape.
+    examples-normative:
+      description: Examples targeted for eventual strict conformance.
+

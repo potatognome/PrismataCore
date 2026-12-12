@@ -1,0 +1,54 @@
+id: advisory-mode
+udi: prismata.core.validator-profile.advisory-mode-profile
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Principal
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: validators/shared/policies/modes/advisory.mode.yaml
+
+metadata:
+  name: Advisory Mode Profile
+  target_kind: validator-profile
+  description: Warning-only policy for templates, fixtures, and examples.
+  tags:
+    - validators
+    - policy
+    - mode
+    - advisory
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - prismata.core.validator-profile.shared-policy-contract
+  provides:
+    udi_ref_set:
+      - prismata.core.validator-profile.advisory-mode-profile
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes: []
+
+content:
+  mode: advisory
+  behavior:
+    on_error: warn
+    on_warning: warn
+  required_rules:
+    - cmf-root-exact-11
+    - udi-required
+  target_path_classes:
+    - templates-placeholder
+    - fixtures-intentional-invalid
+    - examples-normative
+

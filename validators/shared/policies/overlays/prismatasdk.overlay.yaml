@@ -1,0 +1,51 @@
+id: overlay-prismatasdk
+udi: prismata.core.validator-profile.overlay-prismatasdk
+kind: validator-profile
+version: 1.0.0
+tenant: null
+
+source:
+  author: Principal
+  created: 2026-12-12
+  last-updated: 2026-12-12
+  path: validators/shared/policies/overlays/prismatasdk.overlay.yaml
+
+metadata:
+  name: Overlay PrismataSDK
+  target_kind: validator-profile
+  description: Repository overlay policy for PrismataSDK.
+  tags: [validators, policy, overlay, prismatasdk]
+
+relations:
+  depends_on:
+    udi_ref_set:
+      - prismata.core.validator-profile.shared-policy-contract
+  provides:
+    udi_ref_set:
+      - prismata.core.validator-profile.overlay-prismatasdk
+  conflicts_with:
+    udi_ref_set: []
+
+validation:
+  schema:
+    udi_ref_set:
+      - prismata.core.schema.schema
+  status: pending
+  errors: []
+
+notes: []
+
+content:
+  repository: PrismataSDK
+  allowed_namespaces: [prismata, alexandria, seshat]
+  enforced_paths:
+    strict:
+      - canonical/**
+      - docs/**/*.yaml
+    advisory:
+      - examples/**
+  excluded_paths:
+    - archive-unwrapped/**
+    - archive-wrapped/**
+    - "**/__pycache__/**"
+
