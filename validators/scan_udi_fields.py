@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import fnmatch
 import json
 import logging
 import re
@@ -546,7 +547,66 @@ def build_arg_parser() -> argparse.ArgumentParser:
         choices=["DEBUG", "INFO", "WARNING", "ERROR"],
         help="Logger verbosity",
     )
+    parser.add_argument(
+        "--policy-root",
+        default=None,
+        help="Optional shared policy root (validators/shared/policies)",
+    )
+    parser.add_argument(
+        "--repository",
+        default=None,
+        help="Optional repository overlay name (requires --mode)",
+    )
+    parser.add_argument(
+        "--mode",
+        default=None,
+        choices=["strict", "advisory"],
+        help="Optional validation mode (requires --repository)",
+    )
     return parser
+
+
+def _relative_scan_path(file_path: str, target: Path) -> str:
+    file_abs = Path(file_path).resolve()
+    if target.is_dir():
+        base = target.resolve()
+    else:
+        base = target.resolve().parent
+    try:
+        relative = file_abs.relative_to(base)
+    except ValueError:
+        relative = file_abs
+    return str(relative).replace("\\", "/")
+
+
+def _path_matches_any(path_text: str, patterns: Sequence[str]) -> bool:
+    return any(fnmatch.fnmatchcase(path_text, pattern) for pattern in patterns)
+
+
+def _filter_records_by_runtime_policy(
+    records: Sequence[UdiRecord],
+    target: Path,
+    overlay_content: Dict[str, Any],
+    mode_content: Dict[str, Any],
+) -> List[UdiRecord]:
+    mode_name = str(mode_content.get("mode", "")).lower()
+    enforced = overlay_content.get("enforced_paths", {})
+    mode_patterns = enforced.get(mode_name, [])
+    excluded_patterns = overlay_content.get("excluded_paths", [])
+    if not isinstance(mode_patterns, list):
+        raise ValueError(f"overlay enforced_paths.{mode_name} must be a list")
+    if not isinstance(excluded_patterns, list):
+        raise ValueError("overlay excluded_paths must be a list")
+
+    kept: List[UdiRecord] = []
+    for record in records:
+        relative = _relative_scan_path(record.file_path, target)
+        if _path_matches_any(relative, excluded_patterns):
+            continue
+        if mode_patterns and not _path_matches_any(relative, mode_patterns):
+            continue
+        kept.append(record)
+    return kept
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
@@ -573,6 +633,45 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     records = collect_records(target, args.recursive)
     apply_non_conformance_handlers(records)
+
+    selected_policy: Optional[Dict[str, Any]] = None
+    if args.repository or args.mode or args.policy_root:
+        if not args.repository or not args.mode:
+            parser.error("--repository and --mode are required when using policy selection")
+            return 2
+        if __package__:
+            from .shared_policy_loader import load_shared_policy_bundle, select_runtime_policy
+        else:
+            import os
+            import sys
+
+            sys.path.insert(
+                0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+            )
+            from PrismataCore.validators.shared_policy_loader import (
+                load_shared_policy_bundle,
+                select_runtime_policy,
+            )
+
+        policy_root = (
+            Path(args.policy_root).resolve()
+            if args.policy_root
+            else Path(__file__).resolve().parent / "shared" / "policies"
+        )
+        bundle = load_shared_policy_bundle(policy_root)
+        selected_policy = select_runtime_policy(bundle, args.repository, args.mode)
+        records = _filter_records_by_runtime_policy(
+            records=records,
+            target=target,
+            overlay_content=selected_policy["overlay"],
+            mode_content=selected_policy["mode"],
+        )
+        LOGGER.info(
+            "Applied policy selection: repository=%s, mode=%s, records_in_scope=%d",
+            args.repository,
+            args.mode,
+            len(records),
+        )
 
     severity_filter = parse_set_arg(args.nonconformance_severity, normalize_upper=True)
     code_filter = parse_set_arg(args.nonconformance_codes, normalize_upper=False)
@@ -613,6 +712,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         critical_count,
         minor_count,
     )
+
+    if selected_policy and selected_policy["mode"].get("mode", "").lower() == "strict":
+        if critical_count > 0 or minor_count > 0:
+            return 1
 
     return 0
 

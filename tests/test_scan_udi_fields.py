@@ -10,6 +10,7 @@ from PrismataCore.validators.scan_udi_fields import (
     NONCONFORMANCE_NON_UNIQUE,
     apply_non_conformance_handlers,
     collect_records,
+    main,
 )
 
 
@@ -112,6 +113,78 @@ def test_scan_schema_field_definitions_ignored():
         assert len(records) == 1
         assert records[0].field_name == "udi"
         assert records[0].udi == "prismata.core.schema.schema"
+
+
+def test_scan_policy_strict_returns_nonzero_on_nonconformance():
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        canonical = root / "canonical"
+        canonical.mkdir(parents=True, exist_ok=True)
+
+        payload = "\n".join(
+            [
+                "id: x",
+                "udi: prismata.core.test-schema.example",
+                "kind: test-schema",
+            ]
+        ) + "\n"
+        (canonical / "a.yaml").write_text(payload, encoding="utf-8")
+        (canonical / "b.yaml").write_text(payload, encoding="utf-8")
+
+        policy_root = (
+            Path(__file__).resolve().parents[1] / "validators" / "shared" / "policies"
+        )
+        rc = main(
+            [
+                str(root),
+                "-o",
+                "--output",
+                "terminal",
+                "--policy-root",
+                str(policy_root),
+                "--repository",
+                "PrismataCore",
+                "--mode",
+                "strict",
+            ]
+        )
+        assert rc == 1
+
+
+def test_scan_policy_advisory_returns_zero_on_nonconformance():
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        examples = root / "examples"
+        examples.mkdir(parents=True, exist_ok=True)
+
+        payload = "\n".join(
+            [
+                "id: x",
+                "udi: prismata.core.test-schema.example",
+                "kind: test-schema",
+            ]
+        ) + "\n"
+        (examples / "a.yaml").write_text(payload, encoding="utf-8")
+        (examples / "b.yaml").write_text(payload, encoding="utf-8")
+
+        policy_root = (
+            Path(__file__).resolve().parents[1] / "validators" / "shared" / "policies"
+        )
+        rc = main(
+            [
+                str(root),
+                "-o",
+                "--output",
+                "terminal",
+                "--policy-root",
+                str(policy_root),
+                "--repository",
+                "PrismataSDK",
+                "--mode",
+                "advisory",
+            ]
+        )
+        assert rc == 0
 
 
 if __name__ == "__main__":
