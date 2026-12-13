@@ -31,7 +31,7 @@ Provide a deterministic run sequence for CMF and UDI structural validation in Pr
 
 ```bash
 # UDI field scan
-python -m PrismataCore.validators.scan_udi_fields <TARGET_PATH>
+python -m PrismataCore.validators.scan_udi_fields <TARGET_PATH> -o
 
 # UDI candidate scan
 python -m PrismataCore.validators.udi_candidate_scanner <TARGET_PATH>

@@ -34,7 +34,7 @@ Run a complete validator cycle for CMF and UDI quality gates with explicit block
 
 ## Required Pipeline
 
-1. `python -m PrismataCore.validators.scan_udi_fields <target-path>`
+1. `python -m PrismataCore.validators.scan_udi_fields <target-path> -o`
 2. CMF envelope validation using `validators/cmf_envelope_validator.py`
 3. UDI validation using `validators/udi_validator.py`
 4. For `kind: schema`, run `validators/canonical_schema_validator.py`
