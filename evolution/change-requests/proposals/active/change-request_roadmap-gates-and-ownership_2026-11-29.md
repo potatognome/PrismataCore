@@ -1,6 +1,6 @@
 # KADD Change Request: Roadmap Gates and Ownership
 
-**Status:** Draft  
+**Status:** Deferred  
 **Date Submitted:** 2026-11-29  
 **Priority:** High  
 **Submitted By:** KADD Execution Analysis

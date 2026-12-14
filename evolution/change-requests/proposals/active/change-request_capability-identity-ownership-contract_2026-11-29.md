@@ -1,6 +1,6 @@
 # KADD Change Request: Capability Identity Ownership Contract
 
-**Status:** Draft  
+**Status:** Deferred  
 **Date Submitted:** 2026-11-29  
 **Priority:** High  
 **Submitted By:** KADD Foundation Analysis

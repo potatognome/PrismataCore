@@ -1,6 +1,6 @@
 # KADD Change Request: Layer 5 Record Population and IDs
 
-**Status:** Draft  
+**Status:** Deferred  
 **Date Submitted:** 2026-11-29  
 **Priority:** Medium  
 **Submitted By:** KADD Knowledge Analysis

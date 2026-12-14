@@ -1,6 +1,6 @@
 # KADD Change Request: Requirement Evidence Envelope
 
-**Status:** Draft  
+**Status:** Deferred  
 **Date Submitted:** 2026-11-29  
 **Priority:** High  
 **Submitted By:** KADD Execution Analysis

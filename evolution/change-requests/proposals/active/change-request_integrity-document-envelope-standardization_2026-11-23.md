@@ -1,6 +1,6 @@
 # KADD Change Request: Document Envelope Standardization
 
-**Status:** Draft
+**Status:** Deferred
 **Date Submitted:** 2026-11-23
 **Submitted By:** KADD Integrity & Cohesion Analysis Agent
 **Priority:** High

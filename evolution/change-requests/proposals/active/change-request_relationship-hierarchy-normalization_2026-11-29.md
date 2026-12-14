@@ -1,6 +1,6 @@
 # KADD Change Request: Relationship Hierarchy Normalization
 
-**Status:** Draft  
+**Status:** Deferred  
 **Date Submitted:** 2026-11-29  
 **Priority:** Critical  
 **Submitted By:** KADD Integrity & Cohesion Analysis
