@@ -1,13 +1,13 @@
-id: KAD-PRISMATA-1-04-PRINCIPLES
+﻿id: KAD-PRISMATA-1-04-PRINCIPLES
 udi: prismata.kad.definitions.principles
 kind: knowledge architecture document
-version: 1.1.1
+version: 1.1.2
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-01
-  last-updated: 2026-12-08
+  last-updated: 2026-12-14
   path: evolution/kadd/1-definitions/1-04-principles.yaml
 
 metadata:
@@ -45,7 +45,7 @@ relations:
     approaches exist.
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.definitions.documentation-discipline
       - prismata.kad.definitions.vision
       - prismata.kad.definitions.project-profile
@@ -314,3 +314,4 @@ content:
     and understanding become easier to discover,
     easier to manage, easier to reuse, easier to govern,
     and easier to preserve over time. 
+

@@ -1,4 +1,4 @@
-udi: prismata.core.dev-guide.validators
+﻿udi: prismata.core.dev-guide.validators
 version: 1.0.0
 source:
   author: Principal
@@ -16,13 +16,13 @@ enforcement.
 
 ## Validator Components
 
-- `validators/cmf_envelope_validator.py` — CMF root-field validation
-- `validators/udi_validator.py` — UDI pattern and repository scope validation
-- `validators/relations_validator.py` — relation reference validation
-- `validators/canonical_schema_validator.py` — schema structure checks
-- `validators/scan_udi_fields.py` — recursive UDI/ref_udi/udi_ref_set scanning
-- `validators/shared_policy_loader.py` — shared policy contract + mode + overlay loader
-- `validators/udi_candidate_scanner.py` — broad regex candidate scanning
+- `validators/cmf_envelope_validator.py` â€” CMF root-field validation
+- `validators/udi_validator.py` â€” UDI pattern and repository scope validation
+- `validators/relations_validator.py` â€” relation reference validation
+- `validators/canonical_schema_validator.py` â€” schema structure checks
+- `validators/scan_udi_fields.py` â€” recursive UDI/ref_udi/udi-ref-set scanning
+- `validators/shared_policy_loader.py` â€” shared policy contract + mode + overlay loader
+- `validators/udi_candidate_scanner.py` â€” broad regex candidate scanning
 
 ## Shared Policy Files
 
@@ -78,3 +78,4 @@ python tests/test_shared_policy_loader.py
 - Use `ref_udi` for references and `udi` for artifact identity.
 - Avoid widening strict scopes without a clear governance decision.
 - Treat intentional-invalid fixture paths as advisory scope unless explicitly approved otherwise.
+

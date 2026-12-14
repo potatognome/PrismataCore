@@ -1,13 +1,13 @@
-id: KAD-PRISMATA-1-02-PROJECT-PROFILE
+﻿id: KAD-PRISMATA-1-02-PROJECT-PROFILE
 udi: prismata.kad.definitions.project-profile
 kind: knowledge architecture document
-version: 1.1.0
+version: 1.1.1
 tenant: null
 
 source:
   author: Principal
   created: 2026-10-31
-  last-updated: 2026-12-07
+  last-updated: 2026-12-14
   path: evolution/kadd/1-definitions/1-02-project-profile.yaml
 
 metadata:
@@ -43,7 +43,7 @@ relations:
   priority: critical
   conflict-resolution: Project responsibilities and boundaries take precedence over feature expansion and implementation convenience.
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.definitions.documentation-discipline
       - prismata.kad.definitions.vision
       - prismata.kad.reference.glossary
@@ -241,3 +241,4 @@ content:
     knowledge organization, and interoperability while enabling
     increasingly sophisticated ecosystem applications to evolve
     independently around it. 
+

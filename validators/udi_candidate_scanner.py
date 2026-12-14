@@ -30,7 +30,7 @@ UDI_CANDIDATE_PATTERN = re.compile(
 )
 
 LIKELY_FIELD_PATTERN = re.compile(
-    r"(?i)\b(?:udi|ref_udi|udi_ref_set|imports?|depends_on|provides|conflicts_with|schema|validation)\b\s*[:=]"
+    r"(?i)\b(?:udi|ref_udi|udi-ref-set|imports?|depends_on|provides|conflicts_with|schema|validation)\b\s*[:=]"
 )
 
 

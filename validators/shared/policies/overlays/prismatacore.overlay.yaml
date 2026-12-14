@@ -18,17 +18,17 @@ metadata:
 
 relations:
   depends_on:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.validator-profile.shared-policy-contract
   provides:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.validator-profile.overlay-prismatacore
   conflicts_with:
-    udi_ref_set: []
+    udi-ref-set: []
 
 validation:
   schema:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.schema
   status: pending
   errors: []

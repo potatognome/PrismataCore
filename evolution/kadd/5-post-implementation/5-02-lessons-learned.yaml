@@ -1,7 +1,7 @@
-id: PRISMATA-KAD-5-02-LESSONS-LEARNED
+﻿id: PRISMATA-KAD-5-02-LESSONS-LEARNED
 udi: prismata.kad.post-implementation.lessons-learned
 kind: knowledge architecture document
-version: 1.1.1
+version: 1.1.2
 tenant: null
 
 source:
@@ -36,7 +36,7 @@ relations:
   conflict-resolution: preserve-author-intent
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.reference.glossary
       - prismata.kad.reference.references
       - prismata.kad.reference.appendices
@@ -71,7 +71,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
   
   principal-review:
@@ -81,7 +81,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
 notes:
@@ -133,12 +133,17 @@ content:
       - related
       - lifecycle-owner
       - evidence-source
+      - provenance
+      - review-status
     status-values:
       - proposed
       - accepted
       - adopted
       - superseded
       - archived
+    conformance-rule: >
+      Every lesson record must declare provenance, lifecycle owner, and review status,
+      and may not be used for governance decisions without these values.
 
   lesson-lifecycle:
     - captured
@@ -253,5 +258,6 @@ content:
         - 1-01-vision.yaml
         - 2-01-systems.yaml
         - 9-01-glossary.yaml
+
 
 

@@ -1,4 +1,4 @@
-id: colour-scheme
+﻿id: colour-scheme
 udi: prismata.core.schema.colour-scheme
 kind: schema
 version: 1.1.0
@@ -22,18 +22,18 @@ metadata:
 
 relations:
   depends_on:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.colour-role
       - prismata.core.schema.chromascheme
   provides:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.colour-scheme
   conflicts_with:
-    udi_ref_set: []
+    udi-ref-set: []
 
 validation:
   schema: 
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.colour-scheme
   status: valid
   errors: []
@@ -68,3 +68,4 @@ content:
     - semantic
     - gradients
     - roles
+

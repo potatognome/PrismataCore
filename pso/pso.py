@@ -1,8 +1,8 @@
-"""
-PrismataCore — PSO (Prismata Schematic Object)
+﻿"""
+PrismataCore â€” PSO (Prismata Schematic Object)
 
 The PSO is the canonical runtime representation of any CMF object.
-It is schema‑agnostic, deterministic, and stable across schema evolution.
+It is schemaâ€‘agnostic, deterministic, and stable across schema evolution.
 
 CMF = storage capsule
 PSO = runtime capsule
@@ -17,7 +17,7 @@ from typing import Optional, List, Dict
 
 
 # ------------------------------------------------------------
-# Envelope Sub‑Objects
+# Envelope Subâ€‘Objects
 # ------------------------------------------------------------
 
 @dataclass
@@ -30,7 +30,7 @@ class SourceInfo:
 
 @dataclass
 class MetadataInfo:
-    """Human‑readable metadata for CMF/PSO objects."""
+    """Humanâ€‘readable metadata for CMF/PSO objects."""
     name: str
     description: Optional[str]
     tags: List[str]
@@ -38,34 +38,34 @@ class MetadataInfo:
 
 @dataclass
 class RelationsInfo:
-    """UDI‑based dependency relationships."""
+    """UDIâ€‘based dependency relationships."""
     depends_on: List[str]
     provides: List[str]
     conflicts_with: List[str]
 
 
 def relation_udis(value) -> List[str]:
-    """Flatten either legacy list or canonical udi_ref_set relation values."""
+    """Flatten either legacy list or canonical udi-ref-set relation values."""
     if isinstance(value, list):
         return value
-    if isinstance(value, dict) and set(value) == {"udi_ref_set"}:
-        udis = value["udi_ref_set"]
+    if isinstance(value, dict) and set(value) == {"udi-ref-set"}:
+        udis = value["udi-ref-set"]
         if isinstance(udis, list):
             return udis
     raise ValueError(
-        "Relation value must be a list or object containing udi_ref_set"
+        "Relation value must be a list or object containing udi-ref-set"
     )
 
 
 def reference_udi(value) -> str:
-    """Flatten singular or udi_ref_set-wrapped schema references."""
+    """Flatten singular or udi-ref-set-wrapped schema references."""
     if isinstance(value, str):
         return value
-    if isinstance(value, dict) and set(value) == {"udi_ref_set"}:
-        udis = value["udi_ref_set"]
+    if isinstance(value, dict) and set(value) == {"udi-ref-set"}:
+        udis = value["udi-ref-set"]
         if isinstance(udis, list) and len(udis) == 1 and isinstance(udis[0], str):
             return udis[0]
-    raise ValueError("Reference must be a string or a single-item udi_ref_set")
+    raise ValueError("Reference must be a string or a single-item udi-ref-set")
 
 
 def source_info(src: Dict) -> SourceInfo:
@@ -95,7 +95,7 @@ class ValidationInfo:
 
 
 # ------------------------------------------------------------
-# PSO — Prismata Schematic Object
+# PSO â€” Prismata Schematic Object
 # ------------------------------------------------------------
 
 @dataclass
@@ -104,7 +104,7 @@ class PSO:
     Canonical runtime representation of a CMF object.
 
     All fields mirror the CMF envelope.
-    The `content` field is schema‑agnostic and may evolve freely.
+    The `content` field is schemaâ€‘agnostic and may evolve freely.
     """
 
     id: str
@@ -122,7 +122,7 @@ class PSO:
 
 
 # ------------------------------------------------------------
-# CMF → PSO Constructor
+# CMF â†’ PSO Constructor
 # ------------------------------------------------------------
 
 def pso_from_cmf(cmf: Dict) -> PSO:
@@ -136,7 +136,7 @@ def pso_from_cmf(cmf: Dict) -> PSO:
     - relations_validator has run
 
     This function performs no validation itself.
-    It is a pure, deterministic CMF → PSO transformation.
+    It is a pure, deterministic CMF â†’ PSO transformation.
     """
 
     src = cmf["source"]
@@ -175,3 +175,4 @@ def pso_from_cmf(cmf: Dict) -> PSO:
 
         notes=cmf["notes"],
     )
+

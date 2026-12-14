@@ -35,8 +35,8 @@ VALIDITY_NONCONFORMANCES = {NONCONFORMANCE_INVALID_SEGMENT_COUNT}
 UNIQUENESS_NONCONFORMANCES = {NONCONFORMANCE_NON_UNIQUE}
 
 SUPPORTED_EXTENSIONS = {".yaml", ".yml", ".json", ".md"}
-UDI_FIELD_NAMES = {"udi", "ref_udi", "udi_ref_set"}
-REFERENCE_FIELD_NAMES = {"ref_udi", "udi_ref_set"}
+UDI_FIELD_NAMES = {"udi", "ref_udi", "udi-ref-set"}
+REFERENCE_FIELD_NAMES = {"ref_udi", "udi-ref-set"}
 
 
 @dataclass
@@ -195,7 +195,7 @@ def parse_markdown_line_level_udi(
     lines: Sequence[str], block_ranges: Sequence[Tuple[int, int]]
 ) -> List[Tuple[str, str, str]]:
     pattern = re.compile(
-        r"^\s*(udi|ref_udi|udi_ref_set)\s*:+\s*([^\s#]+)\s*$",
+        r"^\s*(udi|ref_udi|udi-ref-set)\s*:+\s*([^\s#]+)\s*$",
         re.IGNORECASE,
     )
     values: List[Tuple[str, str, str]] = []
@@ -228,7 +228,7 @@ def find_udi_fields(node: Any, path: str) -> List[Tuple[str, str, str]]:
                 field_name = normalize_field_name(key)
                 if isinstance(value, str):
                     values.append((next_path, value, field_name))
-                elif field_name == "udi_ref_set" and isinstance(value, list):
+                elif field_name == "udi-ref-set" and isinstance(value, list):
                     for index, item in enumerate(value):
                         if isinstance(item, str):
                             values.append(

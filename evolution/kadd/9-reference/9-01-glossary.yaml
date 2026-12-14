@@ -1,13 +1,13 @@
-id: KAD-PRISMATA-9-01-GLOSSARY
+﻿id: KAD-PRISMATA-9-01-GLOSSARY
 udi: prismata.kad.reference.glossary
 kind: knowledge architecture document
-version: 1.2.0
+version: 1.2.1
 tenant: null
 
 source:
   author: Principal
   created: 2026-10-31
-  last-updated: 2026-12-07
+  last-updated: 2026-12-14
   path: evolution/kadd/9-reference/9-01-glossary.yaml
 
 metadata:
@@ -51,7 +51,7 @@ relations:
     interpretation across all KADs.
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.reference.references
       - prismata.kad.reference.appendices
       - prismata.kad.definitions.documentation-discipline
@@ -87,7 +87,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
   
   principal-review:
@@ -97,7 +97,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
   recurring-pass:

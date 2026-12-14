@@ -1,7 +1,7 @@
-id: KAD-PRISMATA-5-01-RESEARCH
+﻿id: KAD-PRISMATA-5-01-RESEARCH
 udi: prismata.kad.post-implementation.research
 kind: knowledge architecture document
-version: 1.1.1
+version: 1.1.2
 tenant: null
 
 source:
@@ -60,7 +60,7 @@ relations:
     decisions without governance review.
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.reference.glossary
       - prismata.kad.reference.references
       - prismata.kad.reference.appendices
@@ -94,7 +94,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
   
   principal-review:
@@ -104,7 +104,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
 notes:
@@ -183,6 +183,11 @@ content:
         Research related to architecture,
         governance, structure, composition,
         and ecosystem evolution.
+      provenance-requirements:
+        - record-owner
+        - evidence-source
+        - lifecycle-status
+        - review-status
 
     technical:
       description: >
@@ -216,13 +221,16 @@ content:
       - conclusions
       - lifecycle-status
       - evidence-source
+      - provenance
+      - record-owner
+      - review-status
 
     optional-elements:
       - references
       - recommendations
     governance-rule: >
-      Research records without stable identity, lifecycle status, and evidence
-      provenance shall not be used as review evidence for promotion or archival
+      Research records without stable identity, lifecycle status, evidence provenance,
+      owner, and review status shall not be used as review evidence for promotion or archival
       decisions.
       - follow-up-actions
       - supporting-artifacts
@@ -274,3 +282,4 @@ content:
     answers but to preserve understanding in
     a durable, discoverable, and governable
     form.
+

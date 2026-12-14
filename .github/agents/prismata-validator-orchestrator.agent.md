@@ -1,4 +1,4 @@
----
+﻿---
 name: prismata-validator-orchestrator
 description: Orchestrates deterministic CMF and UDI validation using PrismataCore validators.
 ---
@@ -46,7 +46,7 @@ Run a complete validator cycle for CMF and UDI quality gates with explicit block
 
 - No duplicate root `udi` values in the cycle set.
 - No duplicate singular `ref_udi` values where uniqueness is declared by policy.
-- `udi_ref_set` collisions are reported as warnings unless policy marks them blocking.
+- `udi-ref-set` collisions are reported as warnings unless policy marks them blocking.
 - Any duplicate in root `udi` is blocking.
 
 ## Version Management Rules
@@ -68,3 +68,4 @@ Run a complete validator cycle for CMF and UDI quality gates with explicit block
 
 - `PASS`: no blocking findings
 - `BLOCKED`: one or more blocking findings
+

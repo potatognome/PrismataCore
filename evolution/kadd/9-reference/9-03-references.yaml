@@ -1,7 +1,7 @@
-id: KAD-PRISMATA-9-03-REFERENCES
+﻿id: KAD-PRISMATA-9-03-REFERENCES
 udi: prismata.kad.reference.references
 kind: knowledge architecture document
-version: 1.1.2
+version: 1.1.3
 tenant: null
 
 source:
@@ -60,7 +60,7 @@ relations:
     Decisions, and associated KADs.
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.reference.glossary
       - prismata.kad.reference.references
       - prismata.kad.reference.appendices
@@ -97,7 +97,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
   
   principal-review:
@@ -107,7 +107,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
   recurring-pass:
@@ -164,6 +164,9 @@ content:
       - provenance-confidence
       - authority-status
       - evidence-lineage
+      - owner
+      - canonicality
+      - source-locator
     required-classification:
       - canonical
       - derivative
@@ -172,11 +175,20 @@ content:
     governance-rule: >
       References without provenance class, authority status, and evidence lineage
       are not valid review evidence for canonical governance decisions.
+    conformance-rule: >
+      Every reference entry must declare owner, canonicality, source-locator, and evidence-lineage,
+      and must classify whether it is canonical, derivative, draft, or legacy before it is accepted as review evidence.
 
   reference-categories:
     internal-references:
       description: >
         Canonical Prismata ecosystem artifacts.
+      provenance-requirements:
+        - owner
+        - source-locator
+        - canonicality
+        - authority-status
+        - evidence-lineage
 
       references:
         - reference_id: REF-001
@@ -184,6 +196,18 @@ content:
           title: KADD-1-00
           type: internal-discipline
           owner: Prismata Architecture Team
+          source-type: internal-document
+          source-locator: evolution/kadd/1-definitions/1-00-documentation-discipline.yaml
+          publication-date: null
+          version: 2.2.1
+          accessed-date: 2026-12-14
+          canonical-status: canonical
+          canonicality: canonical
+          authority-status: authoritative
+          evidence-lineage: internal-canonical-source
+          provenance-confidence: high
+          related-kads:
+            - prismata.kad.definitions.documentation-discipline
 
           relevance: >
             Foundational definition of the Knowledge Architecture
@@ -194,6 +218,18 @@ content:
           title: Prismata Glossary
           type: internal-reference
           owner: Prismata Architecture Team
+          source-type: internal-document
+          source-locator: evolution/kadd/9-reference/9-01-glossary.yaml
+          publication-date: null
+          version: 1.2.1
+          accessed-date: 2026-12-14
+          canonical-status: canonical
+          canonicality: canonical
+          authority-status: authoritative
+          evidence-lineage: internal-canonical-source
+          provenance-confidence: high
+          related-kads:
+            - prismata.kad.reference.glossary
 
           relevance: >
             Canonical terminology authority for the ecosystem.
@@ -203,6 +239,18 @@ content:
           title: Prismata Appendices
           type: internal-reference
           owner: Prismata Architecture Team
+          source-type: internal-document
+          source-locator: evolution/kadd/9-reference/9-02-appendices.yaml
+          publication-date: null
+          version: 1.1.1
+          accessed-date: 2026-12-14
+          canonical-status: canonical
+          canonicality: canonical
+          authority-status: authoritative
+          evidence-lineage: internal-canonical-source
+          provenance-confidence: high
+          related-kads:
+            - prismata.kad.reference.appendices
 
           relevance: >
             Canonical appendices authority for the ecosystem.
@@ -242,11 +290,15 @@ content:
           type: methodology
           owner: Simon Brown
           source-type: methodology
+          source-locator: https://c4model.com/
           locator: https://c4model.com/
           publication-date: null
           version: null
           accessed-date: 2026-11-27
           canonical-status: influence
+          canonicality: derivative
+          authority-status: influential
+          evidence-lineage: external-methodology-influence
           related-kads:
             - prismata.kad.architecture.systems
           provenance-confidence: high
@@ -260,6 +312,19 @@ content:
           title: Architecture Decision Records
           type: methodology
           owner: Community Practice
+          source-type: methodology
+          source-locator: https://adr.github.io/
+          locator: https://adr.github.io/
+          publication-date: null
+          version: null
+          accessed-date: 2026-11-27
+          canonical-status: influence
+          canonicality: derivative
+          authority-status: influential
+          evidence-lineage: external-methodology-influence
+          related-kads:
+            - prismata.kad.architecture.decisions
+          provenance-confidence: high
 
           relevance: >
             Influenced Prismata decision governance and
@@ -270,6 +335,19 @@ content:
           title: Knowledge-First Development
           type: conceptual-methodology
           owner: Prismata
+          source-type: conceptual-methodology
+          source-locator: internal-project-practice
+          locator: internal-project-practice
+          publication-date: null
+          version: null
+          accessed-date: 2026-12-14
+          canonical-status: influence
+          canonicality: derivative
+          authority-status: internal-practice
+          evidence-lineage: internal-project-practice
+          related-kads:
+            - prismata.kad.definitions.documentation-discipline
+          provenance-confidence: medium
 
           relevance: >
             Emerging project philosophy emphasizing durable
@@ -286,6 +364,19 @@ content:
           title: YAML
           type: data-standard
           owner: Industry Standard
+          source-type: data-standard
+          source-locator: https://yaml.org/
+          locator: https://yaml.org/
+          publication-date: null
+          version: null
+          accessed-date: 2026-12-14
+          canonical-status: external-standard
+          canonicality: derivative
+          authority-status: accepted-standard
+          evidence-lineage: external-standard-reference
+          related-kads:
+            - prismata.kad.definitions.documentation-discipline
+          provenance-confidence: high
           relevance: >
             Primary structured document format for KADs.
 
@@ -294,6 +385,18 @@ content:
           title: CSV
           type: data-standard
           owner: Industry Standard
+          source-type: data-standard
+          source-locator: https://www.rfc-editor.org/rfc/rfc4180
+          locator: https://www.rfc-editor.org/rfc/rfc4180
+          publication-date: null
+          version: null
+          accessed-date: 2026-12-14
+          canonical-status: external-standard
+          canonicality: derivative
+          authority-status: accepted-standard
+          evidence-lineage: external-standard-reference
+          related-kads: []
+          provenance-confidence: high
 
           relevance: >
             Common data interchange format frequently encountered
@@ -304,6 +407,18 @@ content:
           title: UTF-8
           type: encoding-standard
           owner: Industry Standard
+          source-type: encoding-standard
+          source-locator: https://www.rfc-editor.org/rfc/rfc3629
+          locator: https://www.rfc-editor.org/rfc/rfc3629
+          publication-date: null
+          version: null
+          accessed-date: 2026-12-14
+          canonical-status: external-standard
+          canonicality: derivative
+          authority-status: accepted-standard
+          evidence-lineage: external-standard-reference
+          related-kads: []
+          provenance-confidence: high
 
           relevance: >
             Character encoding standard frequently involved in
@@ -314,6 +429,18 @@ content:
           title: ISO8601
           type: date-standard
           owner: International Standard
+          source-type: date-standard
+          source-locator: https://www.iso.org/iso-8601-date-and-time-format.html
+          locator: https://www.iso.org/iso-8601-date-and-time-format.html
+          publication-date: null
+          version: null
+          accessed-date: 2026-12-14
+          canonical-status: external-standard
+          canonicality: derivative
+          authority-status: accepted-standard
+          evidence-lineage: external-standard-reference
+          related-kads: []
+          provenance-confidence: high
 
           relevance: >
             Standardized date representation heavily utilized in

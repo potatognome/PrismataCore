@@ -1,13 +1,13 @@
-id: KAD-PRISMATA-2-04-DECISIONS
+﻿id: KAD-PRISMATA-2-04-DECISIONS
 udi: prismata.kad.architecture.decisions
 kind: knowledge architecture document
-version: 1.1.0
+version: 1.1.1
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-02
-  last-updated: 2026-12-07
+  last-updated: 2026-12-14
   path: evolution/kadd/2-architecture/2-04-decisions.yaml
 
 metadata:
@@ -46,7 +46,7 @@ relations:
   conflict-resolution: Architectural decisions take precedence over implementation preferences and localized design choices.
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.definitions.documentation-discipline
       - prismata.kad.definitions.vision
       - prismata.kad.definitions.project-profile
@@ -69,7 +69,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
     
   principal-review:
@@ -79,7 +79,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
 
@@ -270,3 +270,4 @@ content:
     rationale: >
       Discoverability enables navigation, reuse,
       governance, preservation, and operational awareness. 
+

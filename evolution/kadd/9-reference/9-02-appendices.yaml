@@ -1,13 +1,13 @@
-id: KAD-PRISMATA-9-02-APPENDICES
+﻿id: KAD-PRISMATA-9-02-APPENDICES
 udi: prismata.kad.reference.appendices
 kind: knowledge architecture document
-version: 1.1.0
+version: 1.1.1
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-09
-  last-updated: 2026-12-07
+  last-updated: 2026-12-14
   path: evolution/kadd/9-reference/9-02-appendices.yaml
 
 metadata:
@@ -61,7 +61,7 @@ relations:
     Decisions, and related KADs.
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.reference.glossary
       - prismata.kad.reference.references
       - prismata.kad.definitions.documentation-discipline
@@ -97,7 +97,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
   
   principal-review:
@@ -107,7 +107,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
   recurring-pass:

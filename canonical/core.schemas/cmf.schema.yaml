@@ -1,4 +1,4 @@
-id: cmf
+﻿id: cmf
 udi: prismata.core.schema.cmf
 kind: schema
 version: 1.2.0
@@ -21,16 +21,16 @@ metadata:
 
 relations:
   depends_on:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.schema
   provides:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.cmf
   conflicts_with: []
 
 validation:
   schema: 
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.cmf
   status: valid
   errors: []

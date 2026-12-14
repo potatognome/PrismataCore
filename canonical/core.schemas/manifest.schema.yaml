@@ -1,4 +1,4 @@
-id: manifest
+﻿id: manifest
 udi: prismata.core.schema.manifest
 kind: schema
 version: 1.2.0
@@ -24,15 +24,15 @@ metadata:
 
 relations:
   depends_on: 
-    udi_ref_set: []
+    udi-ref-set: []
   provides:
-    udi_ref_set: []
+    udi-ref-set: []
   conflicts_with:
-    udi_ref_set: []
+    udi-ref-set: []
 
 validation:
   schema:
-    udi_ref_set:
+    udi-ref-set:
     - prismata.core.schema.schema
   status: valid
   errors: []
@@ -68,3 +68,4 @@ content:
     - dependencies
     - tags
     - metadata
+

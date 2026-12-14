@@ -7,13 +7,13 @@ def validate_relations(cmf: dict, known_udis: set[str]) -> None:
         value = rel[field]
         if isinstance(value, list):
             udis = value
-        elif isinstance(value, dict) and set(value) == {"udi_ref_set"}:
-            udis = value["udi_ref_set"]
+        elif isinstance(value, dict) and set(value) == {"udi-ref-set"}:
+            udis = value["udi-ref-set"]
             if not isinstance(udis, list):
-                raise ValueError(f"relations.{field}.udi_ref_set must be a list")
+                raise ValueError(f"relations.{field}.udi-ref-set must be a list")
         else:
             raise ValueError(
-                f"relations.{field} must be a list or object containing udi_ref_set"
+                f"relations.{field} must be a list or object containing udi-ref-set"
             )
 
         for udi in udis:

@@ -1,7 +1,7 @@
-id: KAD-PRISMATA-5-03-RETROSPECTIVES
+﻿id: KAD-PRISMATA-5-03-RETROSPECTIVES
 udi: prismata.kad.post-implementation.retrospectives
 kind: knowledge architecture document
-version: 1.1.2
+version: 1.1.3
 tenant: null
 
 source:
@@ -60,7 +60,7 @@ relations:
     without review and approval.
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.reference.glossary
       - prismata.kad.reference.references
       - prismata.kad.reference.appendices
@@ -96,7 +96,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
   
   principal-review:
@@ -106,7 +106,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
 notes:
@@ -174,11 +174,17 @@ content:
       - follow-up-owner
       - lifecycle-status
       - decision-evidence
+      - provenance
+      - record-owner
+      - review-status
     optional-elements:
       - metrics
       - references
       - related-research
       - related-lessons-learned
+    conformance-rule: >
+      Retrospective records without provenance, record owner, and review status are not
+      valid basis for governance decisions or archival readiness.
 
   retrospective-categories:
 

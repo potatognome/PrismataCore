@@ -1,7 +1,7 @@
-id: KAD-PRISMATA-3-01-REQUIREMENTS
+﻿id: KAD-PRISMATA-3-01-REQUIREMENTS
 udi: prismata.kad.planning.requirements
 kind: knowledge architecture document
-version: 1.1.1
+version: 1.1.2
 tenant: null
 
 source:
@@ -41,7 +41,7 @@ relations:
   conflict-resolution: Requirements define mandatory outcomes and take precedence over implementation preferences.
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.reference.glossary
       - prismata.kad.reference.references
       - prismata.kad.reference.appendices
@@ -67,7 +67,7 @@ validation:
     findings:
       overall-rating: strong
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
 notes:
@@ -106,6 +106,9 @@ content:
       - acceptance-evidence
       - implementation-owner
     required-record-fields:
+      - id
+      - udi
+      - statement
       - source-adrs
       - linked-risks
       - roadmap-items
@@ -115,6 +118,9 @@ content:
     promotion-gate: >
       Requirement records without explicit evidence, ownership, and verification
       metadata are not considered review-ready for governance or promotion.
+    conformance-rule: >
+      Every concrete requirement record must declare id, udi, statement, source-adrs,
+      linked-risks, roadmap-items, verification, acceptance-evidence, and implementation-owner.
 
   requirement-types:
     structural:
@@ -168,36 +174,102 @@ content:
       type: structural
       statement: >
         Every persistent artifact SHALL conform to a CMF structure.
+      source-adrs:
+        - prismata.kadd.adr.universal-artifact-structure-through-cmf
+      linked-risks:
+        - prismata.kadd.risks.schema-sprawl
+      roadmap-items:
+        - prismata.kadd.roadmap.core-schema-completion
+      verification:
+        method: schema-validation
+        acceptance-evidence: CMF conformance checks across canonical artifact inventory.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-003
       udi: prismata.kadd.requirements.pso-runtime-structure
       type: structural
       statement: >
         Every runtime object SHALL conform to a PSO structure.
+      source-adrs:
+        - prismata.kadd.adr.universal-runtime-structure-through-pso
+      linked-risks:
+        - prismata.kadd.risks.validation-bypass
+      roadmap-items:
+        - prismata.kadd.roadmap.pso-maturation
+      verification:
+        method: schema-validation
+        acceptance-evidence: PSO validation against canonical runtime object classes.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-004
       udi: prismata.kadd.requirements.schema-identity
       type: structural
       statement: >
         Every schema SHALL possess a governing UDI.
+      source-adrs:
+        - prismata.kadd.adr.universal-identity-through-udi
+      linked-risks:
+        - prismata.kadd.risks.udi-namespace-fragmentation
+      roadmap-items:
+        - prismata.kadd.roadmap.core-schema-completion
+      verification:
+        method: validation-rule
+        acceptance-evidence: Schema registry inventory validated for unique governing UDIs.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-005
       udi: prismata.kadd.requirements.law-identity
       type: structural
       statement: >
         Every law SHALL possess a governing UDI.
+      source-adrs:
+        - prismata.kadd.adr.separation-of-structure-and-behavior
+      linked-risks:
+        - prismata.kadd.risks.validation-bypass
+      roadmap-items:
+        - prismata.kadd.roadmap.core-law-completion
+      verification:
+        method: validation-rule
+        acceptance-evidence: Law inventory validated against canonical identity and scope assertions.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-006
       udi: prismata.kadd.requirements.capability-identity
       type: structural
       statement: >
         Every capability SHALL possess a Capability UDI.
+      source-adrs:
+        - prismata.kadd.adr.capability-based-composition
+      linked-risks:
+        - prismata.kadd.risks.capability-ambiguity
+      roadmap-items:
+        - prismata.kadd.roadmap.capability-ecosystem
+      verification:
+        method: validation-rule
+        acceptance-evidence: Capability registry scanned for unique Capability UDI coverage.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-007
       udi: prismata.kadd.requirements.manifest-identity
       type: structural
       statement: >
         Every manifest SHALL possess a Manifest UDI.
+      source-adrs:
+        - prismata.kadd.adr.capability-based-composition
+      linked-risks:
+        - prismata.kadd.risks.capability-ambiguity
+      roadmap-items:
+        - prismata.kadd.roadmap.capability-ecosystem
+      verification:
+        method: validation-rule
+        acceptance-evidence: Manifest registry validated against unique Manifest UDI assignments.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-008
       udi: prismata.kadd.requirements.mandatory-ecosystem-layers
@@ -205,36 +277,102 @@ content:
       statement: >
         The ecosystem SHALL maintain the mandatory layers
         PrismataCore, PrismataSDK, and PrismataCorp.
+      source-adrs:
+        - prismata.kadd.adr.capability-based-composition
+      linked-risks:
+        - prismata.kadd.risks.tenant-ambiguity
+      roadmap-items:
+        - prismata.kadd.roadmap.capability-ecosystem
+      verification:
+        method: architecture-review
+        acceptance-evidence: Layer boundary review confirms all required ecosystem layers are present.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-009
       udi: prismata.kadd.requirements.cmf-validation-before-use
       type: validation
       statement: >
         CMF artifacts SHALL be validated before operational use.
+      source-adrs:
+        - prismata.kadd.adr.validation-as-a-first-class-capability
+      linked-risks:
+        - prismata.kadd.risks.validation-bypass
+      roadmap-items:
+        - prismata.kadd.roadmap.cmf-maturation
+      verification:
+        method: validation-rule
+        acceptance-evidence: CMF validation results logged for each adopted artifact.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-010
       udi: prismata.kadd.requirements.schema-validation-before-adoption
       type: validation
       statement: >
         Schemas SHALL be validated before adoption.
+      source-adrs:
+        - prismata.kadd.adr.validation-as-a-first-class-capability
+      linked-risks:
+        - prismata.kadd.risks.schema-sprawl
+      roadmap-items:
+        - prismata.kadd.roadmap.core-schema-completion
+      verification:
+        method: validation-rule
+        acceptance-evidence: Schema adoption requires successful validation before onboarding.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-011
       udi: prismata.kadd.requirements.pso-runtime-validation
       type: validation
       statement: >
         Runtime objects SHALL be validated against PSO requirements.
+      source-adrs:
+        - prismata.kadd.adr.validation-as-a-first-class-capability
+      linked-risks:
+        - prismata.kadd.risks.validation-bypass
+      roadmap-items:
+        - prismata.kadd.roadmap.pso-maturation
+      verification:
+        method: validation-rule
+        acceptance-evidence: Runtime object validation logs confirm PSO conformance.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-012
       udi: prismata.kadd.requirements.validation-capability-availability
       type: validation
       statement: >
         Validation capabilities SHALL be available throughout the ecosystem.
+      source-adrs:
+        - prismata.kadd.adr.validation-as-a-first-class-capability
+      linked-risks:
+        - prismata.kadd.risks.validation-bypass
+      roadmap-items:
+        - prismata.kadd.roadmap.cmf-maturation
+      verification:
+        method: capability-review
+        acceptance-evidence: Validation tooling and validators are discoverable and available across layers.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-013
       udi: prismata.kadd.requirements.capability-discoverability
       type: interoperability
       statement: >
         Capabilities SHALL be discoverable through manifests.
+      source-adrs:
+        - prismata.kadd.adr.capability-based-composition
+      linked-risks:
+        - prismata.kadd.risks.capability-ambiguity
+      roadmap-items:
+        - prismata.kadd.roadmap.capability-ecosystem
+      verification:
+        method: registry-review
+        acceptance-evidence: Capability manifest registry confirms discoverability.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-014
       udi: prismata.kadd.requirements.asset-discoverability
@@ -242,18 +380,51 @@ content:
       statement: >
         Ecosystem assets SHALL be discoverable through registries,
         metadata, indices, or relationships.
+      source-adrs:
+        - prismata.kadd.adr.universal-identity-through-udi
+      linked-risks:
+        - prismata.kadd.risks.udi-namespace-fragmentation
+      roadmap-items:
+        - prismata.kadd.roadmap.core-schema-completion
+      verification:
+        method: registry-review
+        acceptance-evidence: Asset inventory verified via registries, metadata, and relationship graph.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-015
       udi: prismata.kadd.requirements.capability-composition
       type: interoperability
       statement: >
         Systems SHALL support capability-based composition.
+      source-adrs:
+        - prismata.kadd.adr.capability-based-composition
+      linked-risks:
+        - prismata.kadd.risks.capability-ambiguity
+      roadmap-items:
+        - prismata.kadd.roadmap.capability-ecosystem
+      verification:
+        method: architecture-review
+        acceptance-evidence: Capability composition patterns validated through design and registry review.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-016
       udi: prismata.kadd.requirements.metadata-driven-interoperability
       type: interoperability
       statement: >
         Systems SHALL support metadata-driven interoperability.
+      source-adrs:
+        - prismata.kadd.adr.metadata-driven-governance
+      linked-risks:
+        - prismata.kadd.risks.capability-ambiguity
+      roadmap-items:
+        - prismata.kadd.roadmap.capability-ecosystem
+      verification:
+        method: integration-review
+        acceptance-evidence: Metadata-driven interoperability validated across canonical ecosystem components.
+      implementation-owner:
+        - PrismataCore
 
     - id: REQ-017
       udi: prismata.kadd.requirements.tenant-isolation
@@ -341,3 +512,4 @@ content:
       statement: >
         Ecosystem operation SHALL prioritize accessibility,
         discoverability, and maintainability.
+

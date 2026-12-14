@@ -1,4 +1,4 @@
-id: ui-framework
+﻿id: ui-framework
 udi: prismata.core.schema.ui-framework
 kind: schema
 version: 1.1.0
@@ -22,17 +22,17 @@ metadata:
 
 relations:
   depends_on:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.pane
       - prismata.core.schema.menu
   provides:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.ui-framework
   conflicts_with: []
 
 validation:
   schema:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.ui-framework
   status: valid
   errors: []
@@ -52,21 +52,21 @@ content:
       description: Optional. Border pattern for the UI framework. Defaults to 'single-line'.
 
     panes:
-      udi_ref_set:
+      udi-ref-set:
         type: array
         items:
           type: string
         description: Required. List of UDI strings of the pane objects.
 
     menus:
-      udi_ref_set:
+      udi-ref-set:
         type: array
         items:
           type: string
         description: Optional. List of UDI strings of the menu objects.
 
     pane_bindings:
-      udi_ref_set:
+      udi-ref-set:
 
         type: array
         items:
@@ -112,3 +112,4 @@ content:
               description: Only required when menu_enable_mode is conditional. Condition for the enable state of the menu. Defaults to 'always'.
         description: Optional. List of pane-to-menu bindings.
   required: []
+

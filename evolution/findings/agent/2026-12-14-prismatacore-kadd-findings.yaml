@@ -1,0 +1,88 @@
+﻿id: AX-PRISMATACORE-KADD-2026-12-14
+udi: alexandria.meta.finding.prismatacore-kadd-2026-12-14
+kind: finding
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Orchestration Guide
+  created: 2026-12-14
+  last-updated: 2026-12-14
+  path: evolution/findings/agent/2026-12-14-prismatacore-kadd-findings.yaml
+metadata:
+  name: PrismataCore KADD review findings
+  description: Fresh findings generated from the current canonical KADD review cycle.
+  tags:
+    - alexandria
+    - kadd
+    - prismatacore
+    - review
+    - governance
+relations:
+  depends_on: []
+  provides: []
+  conflicts_with: []
+validation:
+  schema: prismata.core.schema.schema
+  status: reviewed
+  errors: []
+notes:
+  - Findings are based on read-only review of the current canonical KADD collection.
+  - This record does not alter source KADD files.
+content:
+  cycle:
+    repository: PrismataCore
+    scope: PrismataCore/evolution/kadd
+    context_repository: PrismataSDK
+    status: blocked-for-promotion
+  findings:
+    - id: AX-101
+      severity: high
+      title: Concrete record instances do not consistently satisfy the declared required-field model
+      evidence:
+        - PrismataCore/evolution/kadd/3-planning/3-01-requirements.yaml
+        - PrismataCore/evolution/kadd/3-planning/3-03-roadmap.yaml
+      rationale: The governance sections declare required fields for requirement and roadmap records, but several concrete entries still omit a portion of those fields.
+      remediation: Enforce the required fields on every record instance and add a validation gate that fails when the declared fields are absent.
+    - id: AX-102
+      severity: high
+      title: Governance language outpaces deterministic enforcement
+      evidence:
+        - PrismataCore/evolution/kadd/2-architecture/2-03-relationships.yaml
+        - PrismataCore/evolution/kadd/3-planning/3-01-requirements.yaml
+        - PrismataCore/evolution/kadd/3-planning/3-03-roadmap.yaml
+      rationale: The KADD files describe review gates and promotion checks clearly, but they remain policy-level statements rather than machine-enforced validation checkpoints.
+      remediation: Implement a canonical review-gate registry and require the same rules to be reported and enforced across every affected record.
+    - id: AX-103
+      severity: medium
+      title: Layer 5 and Layer 9 provenance metadata remains uneven across record examples
+      evidence:
+        - PrismataCore/evolution/kadd/5-post-implementation/5-01-research.yaml
+        - PrismataCore/evolution/kadd/5-post-implementation/5-02-lessons-learned.yaml
+        - PrismataCore/evolution/kadd/5-post-implementation/5-03-retrospectives.yaml
+        - PrismataCore/evolution/kadd/9-reference/9-03-references.yaml
+      rationale: The governance intent is stronger than the instance-level consistency, particularly where record identity, evidence source, and canonical status are expected.
+      remediation: Add concrete provenance and lifecycle examples for each record category and require consistency checks before archival or promotion.
+    - id: AX-104
+      severity: medium
+      title: Canonical YAML and metadata quality still contains edge-case anomalies
+      evidence:
+        - PrismataCore/evolution/kadd/9-reference/9-03-references.yaml
+      rationale: The reference catalog contains irregular field formatting and typing patterns that should be normalized to avoid brittleness and validation drift.
+      remediation: Normalize field names, syntax, and value conventions across the canonical KADD set and validate the file before promotion.
+    - id: AX-105
+      severity: medium
+      title: Promotion readiness depends too heavily on human review rather than registry evidence
+      evidence:
+        - PrismataCore/.github/copilot-instructions.d/kadd-workflow.md
+        - PrismataCore/evolution/reviews/agent/2026-12-13/prismatacore-kadd-review-report_2026-12-13_090000.md
+      rationale: The workflow language is strong but still relies on interpretation and manual compliance checks instead of a single formal readiness record.
+      remediation: Define and publish a canonical promotion readiness register with explicit pass/fail evidence tied to required metadata and review gates.
+    - id: AX-106
+      severity: low
+      title: Example and canonical record form should be aligned more closely
+      evidence:
+        - PrismataCore/evolution/kadd/3-planning/3-01-requirements.yaml
+        - PrismataCore/evolution/kadd/3-planning/3-03-roadmap.yaml
+        - PrismataCore/evolution/kadd/5-post-implementation/5-01-research.yaml
+      rationale: The collection currently mixes authoritative policy with illustrative examples, leading to ambiguity about what is mandatory versus merely representative.
+      remediation: Separate canonical requirements from example records and ensure every exemplary instance explicitly labels its status.

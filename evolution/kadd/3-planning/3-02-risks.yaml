@@ -1,13 +1,13 @@
-id: KAD-PRISMATA-3-02-RISKS
+﻿id: KAD-PRISMATA-3-02-RISKS
 udi: prismata.kad.planning.risks
 kind: knowledge architecture document
-version: 1.1.1
+version: 1.1.2
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-02
-  last-updated: 2026-12-08
+  last-updated: 2026-12-14
   path: evolution/kadd/3-planning/3-02-risks.yaml
 
 metadata:
@@ -41,7 +41,7 @@ relations:
   conflict-resolution: Risks identify potential threats and should inform planning, governance, architecture, and future mitigation activities.
   
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.reference.glossary
       - prismata.kad.reference.references
       - prismata.kad.reference.appendices
@@ -68,7 +68,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
   
   principal-review:
@@ -78,7 +78,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
 notes:
@@ -299,3 +299,4 @@ content:
       mitigation: >
         Maintain a documentation-first and architecture-first
         discipline throughout ecosystem evolution.
+

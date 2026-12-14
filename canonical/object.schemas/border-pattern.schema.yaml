@@ -1,4 +1,4 @@
-id: border-pattern
+﻿id: border-pattern
 udi: prismata.core.schema.border-pattern
 kind: schema
 version: 1.1.0
@@ -22,18 +22,18 @@ metadata:
 
 relations:
   depends_on:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.colour-role
 
   provides:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.border-pattern
 
   conflicts_with: []
 
 validation:
   schema: 
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.border-pattern
   status: valid
   errors: []

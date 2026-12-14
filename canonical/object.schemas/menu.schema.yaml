@@ -1,4 +1,4 @@
-id: menu
+﻿id: menu
 udi: prismata.core.schema.menu
 kind: schema
 version: 1.1.0
@@ -22,19 +22,19 @@ metadata:
 
 relations:
   depends_on:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.header
       - prismata.core.schema.menu-item
       - prismata.core.schema.pane
   provides:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.menu
   conflicts_with: 
-    udi_ref_set: []
+    udi-ref-set: []
 
 validation:
   schema: 
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.menu
   status: valid
   errors: []
@@ -55,3 +55,4 @@ content:
 
   required:
     - items
+

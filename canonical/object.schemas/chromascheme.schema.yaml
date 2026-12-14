@@ -1,4 +1,4 @@
-id: chromascheme
+﻿id: chromascheme
 udi: prismata.core.schema.chromascheme
 kind: schema
 version: 1.1.0
@@ -22,17 +22,17 @@ metadata:
 
 relations:
   depends_on:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.colour-role
       - prismata.core.schema.colour-scheme
   provides:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.chromascheme
   conflicts_with: []
 
 validation:
   schema: 
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.chromascheme
   status: valid
   errors: []
@@ -62,4 +62,5 @@ content:
     - geometry
     - roles
     - metadata
+
 

@@ -29,6 +29,14 @@ Every KADD change must satisfy the following gates before promoting a proposal o
 - Promotion decisions require authoritative evidence from Seshat or an equivalent repository record; otherwise the status remains `BLOCKED`.
 - If any required gate is missing, the proposal is not considered review-ready.
 
+## Required Conformance and Readiness Controls
+
+- Every KADD record instance must declare the fields required by its governing section; missing values fail the review gate.
+- A proposal is not review-ready until the affected record set has passed the record-conformance check for ownership, lifecycle, evidence, and provenance metadata.
+- The review-gate registry is the canonical record of required gates, pass criteria, and evidence sources for each governance decision.
+- The promotion-readiness register is the operational ledger used to record status, evidence, gate outcomes, and acceptance conditions for KADD promotion.
+- Canonical KADD records are authoritative. Example, derived, or illustrative records must be clearly labeled and never treated as the canonical source of truth.
+
 ## Documentation Rules
 
 - Maintain current status in the document header.

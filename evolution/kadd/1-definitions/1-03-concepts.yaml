@@ -1,13 +1,13 @@
-id: KAD-PRISMATA-1-03-CONCEPTS
+﻿id: KAD-PRISMATA-1-03-CONCEPTS
 udi: prismata.kad.definitions.concepts
 kind: knowledge architecture document
-version: 1.1.0
+version: 1.1.1
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-01
-  last-updated: 2026-12-07
+  last-updated: 2026-12-14
   path: evolution/kadd/1-definitions/1-03-concepts.yaml
 
 metadata:
@@ -40,7 +40,7 @@ relations:
   conflict-resolution: Concept definitions take precedence over implementation interpretations.
 
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.definitions.documentation-discipline
       - prismata.kad.definitions.vision
       - prismata.kad.definitions.project-profile
@@ -352,3 +352,4 @@ content:
     knowledge, and reusable metadata. These concepts work
     together to create a self-describing, interoperable, and
     continuously evolving cybernetic ecosystem.
+

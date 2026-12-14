@@ -1,4 +1,4 @@
-id: colour-role
+﻿id: colour-role
 udi: prismata.core.schema.colour-role
 kind: schema
 version: 1.1.0
@@ -22,17 +22,17 @@ metadata:
 
 relations:
   depends_on:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.colour-scheme
   provides:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.colour-role
   conflicts_with:
-    udi_ref_set: []
+    udi-ref-set: []
 
 validation:
   schema: 
-    udi_ref_set:
+    udi-ref-set:
       - prismata.core.schema.colour-role
   status: valid
   errors: []
@@ -58,3 +58,4 @@ content:
           description: Optional. Style information for the role (e.g., bold, italic).
   required:
     - layers
+

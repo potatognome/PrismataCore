@@ -69,13 +69,13 @@ def test_candidate_scanner_finds_json_parent_field():
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
         (root / "sample.json").write_text(
-            '{"relations":{"udi_ref_set":["prismata.core.schema.pane"]}}',
+            '{"relations":{"udi-ref-set":["prismata.core.schema.pane"]}}',
             encoding="utf-8",
         )
 
         records = scan_udi_candidates(root)
         assert len(records) == 1
-        assert records[0].parent_field == "udi_ref_set"
+        assert records[0].parent_field == "udi-ref-set"
 
 
 def test_source_path_formatting_defaults_to_three_parents_and_full_overrides():

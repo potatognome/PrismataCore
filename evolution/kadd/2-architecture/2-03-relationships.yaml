@@ -1,7 +1,7 @@
-id: KAD-PRISMATA-2-03-RELATIONSHIPS
+﻿id: KAD-PRISMATA-2-03-RELATIONSHIPS
 udi: prismata.kad.architecture.relationships
 kind: knowledge architecture document
-version: 1.1.1
+version: 1.1.2
 tenant: null
 
 source:
@@ -41,7 +41,7 @@ relations:
   priority: critical
   conflict-resolution: Relationship ownership follows the architectural boundaries defined in Systems and Subsystems KADs.
   imports:
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.definitions.documentation-discipline
       - prismata.kad.definitions.vision
       - prismata.kad.definitions.project-profile
@@ -238,5 +238,6 @@ content:
         cardinality: "N:1"
         description: >
           Vault controls operate under tenant governance policy boundaries.
+
 
 

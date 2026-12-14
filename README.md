@@ -1,4 +1,4 @@
-# PrismataCore
+﻿# PrismataCore
 
 ---
 
@@ -16,7 +16,7 @@ PrismataCore is the canonical nucleus of the Prismata ecosystem.
 It defines the universal rules, schemas, identity model, and validation
 framework that all other Prismata repositories depend on.
 
-PrismataCore is **pure**, **deterministic**, and **tenant‑agnostic**.  
+PrismataCore is **pure**, **deterministic**, and **tenantâ€‘agnostic**.  
 It contains no preview engine, no SDK tooling, and no tenant metadata.
 
 ---
@@ -25,7 +25,7 @@ It contains no preview engine, no SDK tooling, and no tenant metadata.
 
 ### 1. Common Metadata Framework (CMF)
 PrismataCore defines the CMF envelope used to store every metadata object
-in the ecosystem. CMF provides a stable, future‑proof capsule, each containing
+in the ecosystem. CMF provides a stable, futureâ€‘proof capsule, each containing
 exactly 11 fields represented in the following order:
 
 #### The 5 *Descriptor* Fields - udi, id, kind, version, tenant
@@ -48,7 +48,7 @@ Purpose: Cover all Content, Scope, Governance, Status & Metadata
 All Prismata metadata must conform to CMF.
 
 ### 2. Prismata Schematic Object (PSO)
-PrismataCore defines a *canonical object model (COM)*, called the **PSO** runtime model, the canonical in‑memory representation of CMF objects. PSO ensures deterministic loading, validation, and runtime behavior across all Prismata Compliant modules.
+PrismataCore defines a *canonical object model (COM)*, called the **PSO** runtime model, the canonical inâ€‘memory representation of CMF objects. PSO ensures deterministic loading, validation, and runtime behavior across all Prismata Compliant modules.
 
 ### 3. Universal Deterministic Identity / Universal Deterministic Identifier (UDI)
 PrismataCore defines the UDI format and enforces identity rules across
@@ -65,12 +65,12 @@ PrismataCore provides the schema definitions required for rendering various Inte
 - panes
 - ui framework
 - menus
-- menu items (with UDI‑compliant capability field)
+- menu items (with UDIâ€‘compliant capability field)
 - headers
 
 These *interface objects* are rendered through tooling modules that are part of the **PrismataSDK** repository.
 
-Core also includes meta‑schemas:
+Core also includes metaâ€‘schemas:
 
 - manifest schema
 - schema schema
@@ -83,7 +83,7 @@ PrismataCore includes the validator suite responsible for enforcing:
 - canonical schema correctness
 - relations correctness
 - PSO construction correctness
-- UDI scan reporting across YAML/JSON/Markdown artifacts for root `udi`, singular `ref_udi`, and list `udi_ref_set` fields (`validators/scan_udi_fields.py`)
+- UDI scan reporting across YAML/JSON/Markdown artifacts for root `udi`, singular `ref_udi`, and list `udi-ref-set` fields (`validators/scan_udi_fields.py`)
 - Externally available recursive UDI candidate scanning for strict four-segment regex matches (`validators/udi_candidate_scanner.py`)
 
 The candidate scanner accepts one folder and is always recursive. It scans
@@ -136,7 +136,7 @@ powershell -File .\scripts\shared-policy-scan\Invoke-SharedPolicyScan.ps1 -Repos
 ## Architectural Role
 
 PrismataCore is the **law layer** of the ecosystem:
-PrismataCore → PrismataSDK → PrismataCorp
+PrismataCore â†’ PrismataSDK â†’ PrismataCorp
 
 - Core defines the rules.
 - SDK provides tools and rendering.
@@ -151,7 +151,7 @@ PrismataCore must never depend on SDK or tenant repositories.
 - All schemas must include a valid UDI.
 - All metadata must conform to CMF.
 - All runtime objects must conform to PSO.
-- Core must remain deterministic and tenant‑agnostic.
+- Core must remain deterministic and tenantâ€‘agnostic.
 - No preview logic or SDK tooling may be added to this repo.
 
 ---
@@ -159,7 +159,7 @@ PrismataCore must never depend on SDK or tenant repositories.
 ## License
 
 This repository defines the canonical Prismata metadata model and may be
-used by any Prismata‑compatible tooling or tenant ecosystem.
+used by any Prismataâ€‘compatible tooling or tenant ecosystem.
 
 ---
 

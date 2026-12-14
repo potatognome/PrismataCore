@@ -1,13 +1,13 @@
-id: KAD-KADD-1-00-DOCUMENTATION-DISCIPLINE
+﻿id: KAD-KADD-1-00-DOCUMENTATION-DISCIPLINE
 udi: kadd.kad.definitions.documentation-discipline
 kind: knowledge architecture document
-version: 2.2.0
+version: 2.2.1
 tenant: prismata
 
 source:
   author: Principal
   created: 2026-10-28
-  last-updated: 2026-12-08
+  last-updated: 2026-12-14
   path: evolution/kadd/1-definitions/1-00-documentation-discipline.yaml
 
 metadata:
@@ -27,7 +27,7 @@ relations:
   priority: high
   conflict-resolution: null
   imports: 
-    udi_ref_set:
+    udi-ref-set:
       - prismata.kad.reference.glossary
       - prismata.kad.reference.references
       - prismata.kad.reference.appendices
@@ -40,7 +40,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
   
   principal-review:
@@ -50,7 +50,7 @@ validation:
     findings:
       overall-rating: null
       scorecard: []
-      udi_ref_set: []
+      udi-ref-set: []
       file_paths: []
 
 notes:

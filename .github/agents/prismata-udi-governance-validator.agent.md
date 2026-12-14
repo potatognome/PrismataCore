@@ -1,4 +1,4 @@
----
+﻿---
 name: prismata-udi-governance-validator
 description: Enforces UDI format, scope alignment, references, and uniqueness governance.
 ---
@@ -27,7 +27,7 @@ Validate UDI compliance, cross-reference usage, and uniqueness for CMF artifacts
 ## Enforcement Rules
 
 1. Root `udi` must satisfy canonical pattern and repository scope.
-2. `scan_udi_fields.py` findings must be reported for root `udi`, `ref_udi`, and `udi_ref_set`.
+2. `scan_udi_fields.py` findings must be reported for root `udi`, `ref_udi`, and `udi-ref-set`.
 3. Root `udi` values must be unique within the scan set.
 4. Candidate UDIs discovered by scanner must be reconciled or explicitly excluded.
 
@@ -42,5 +42,6 @@ Validate UDI compliance, cross-reference usage, and uniqueness for CMF artifacts
 
 1. UDI validity report
 2. Duplicate UDI report
-3. Reference field report (`ref_udi`, `udi_ref_set`)
+3. Reference field report (`ref_udi`, `udi-ref-set`)
 4. Candidate reconciliation report
+

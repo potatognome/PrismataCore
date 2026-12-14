@@ -43,23 +43,23 @@ class PSO:
 def relation_udis(value) -> List[str]:
     if isinstance(value, list):
         return value
-    if isinstance(value, dict) and set(value) == {"udi_ref_set"}:
-        udis = value["udi_ref_set"]
+    if isinstance(value, dict) and set(value) == {"udi-ref-set"}:
+        udis = value["udi-ref-set"]
         if isinstance(udis, list):
             return udis
     raise ValueError(
-        "Relation value must be a list or object containing udi_ref_set"
+        "Relation value must be a list or object containing udi-ref-set"
     )
 
 
 def reference_udi(value) -> str:
     if isinstance(value, str):
         return value
-    if isinstance(value, dict) and set(value) == {"udi_ref_set"}:
-        udis = value["udi_ref_set"]
+    if isinstance(value, dict) and set(value) == {"udi-ref-set"}:
+        udis = value["udi-ref-set"]
         if isinstance(udis, list) and len(udis) == 1 and isinstance(udis[0], str):
             return udis[0]
-    raise ValueError("Reference must be a string or a single-item udi_ref_set")
+    raise ValueError("Reference must be a string or a single-item udi-ref-set")
 
 
 def source_info(src: dict) -> SourceInfo:
