@@ -1,0 +1,11 @@
+
+
+run the prismata validation invocation playbook sequence 
+targeting the prismatacore, prismatasdk and prismatacorp repository folders as a single unified whole ecosystem 
+requesting internal validation reports.  run full validator sequence 
+and produce all output reports in the PrismataCore/templates folder.
+where multiple agent processes produce reports, 
+create a subfolder within the PrismataCore/templates folder named for the agent process creating that set of reports, logs or other agent generated artifacts.
+reproduce all standard agent generated artifacts in their default scaffold within the templates/$agent subfolders.  
+Build any new folders where required.
+Do not modify any existing files.  Generate change requests within the templates folder based on the existing default scaffold.
