@@ -2,7 +2,7 @@ id: KAD-KADD-1-00-DOCUMENTATION-DISCIPLINE
 udi: kadd.kad.definitions.documentation-discipline
 kind: knowledge architecture document
 version: 2.2.0
-tenant: null
+tenant: prismata
 
 source:
   author: Principal
