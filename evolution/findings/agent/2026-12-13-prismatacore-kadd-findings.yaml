@@ -1,0 +1,79 @@
+id: AX-PRISMATACORE-KADD-2026-12-13
+udi: alexandria.meta.finding.prismatacore-kadd-2026-12-13
+kind: finding
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Orchestration Guide
+  created: 2026-12-13
+  last-updated: 2026-12-13
+  path: evolution/findings/agent/2026-12-13-prismatacore-kadd-findings.yaml
+metadata:
+  name: PrismataCore KADD review findings
+  description: Findings generated from a fresh review of the PrismataCore KADD collection.
+  tags:
+    - alexandria
+    - kadd
+    - prismatacore
+    - traceability
+    - governance
+relations:
+  depends_on: []
+  provides: []
+  conflicts_with: []
+validation:
+  schema: prismata.core.schema.schema
+  status: reviewed
+  errors: []
+notes:
+  - Findings are generated from read-only KADD evidence and proposal-based remediation logic.
+  - This record does not modify source KADD files.
+content:
+  cycle:
+    repository: PrismataCore
+    scope: PrismataCore/evolution/kadd
+    context_repository: PrismataSDK
+    status: blocked-for-promotion
+  findings:
+    - id: AX-001
+      severity: high
+      title: Relationship governance needs explicit ownership and dependency semantics
+      evidence:
+        - PrismataCore/evolution/kadd/2-architecture/
+      rationale: Layer 2 documents describe architectural relationships without a strict governance model for ownership, priority, and dependency closure.
+      remediation: Add explicit ownership, lifecycle, and dependency metadata to relationship records and require review-time validation.
+    - id: AX-002
+      severity: high
+      title: Requirement records need stronger evidence and traceability metadata
+      evidence:
+        - PrismataCore/evolution/kadd/3-planning/
+      rationale: Planning records reference intent and directions, but they do not consistently carry evidence, owner, and validation metadata.
+      remediation: Require traceability fields for requirement statements, acceptance evidence, and implementation ownership.
+    - id: AX-003
+      severity: high
+      title: Roadmap records need stronger governance and gate semantics
+      evidence:
+        - PrismataCore/evolution/kadd/3-planning/
+      rationale: Roadmap and sequencing items need clearer gate state, ownership, and execution accountability.
+      remediation: Add roadmap status, gate checks, and approval/ownership metadata for each record.
+    - id: AX-004
+      severity: medium
+      title: Layer 5 record population and identity rules need explicit enforcement
+      evidence:
+        - PrismataCore/evolution/kadd/5-post-implementation/
+      rationale: Post-implementation records are conceptually present, but identity and archival semantics are not uniformly required.
+      remediation: Define canonical record identity and population rules for implementation and post-implementation artifacts.
+    - id: AX-005
+      severity: medium
+      title: Reference provenance and canonicality are not uniformly encoded
+      evidence:
+        - PrismataCore/evolution/kadd/9-reference/
+      rationale: Layer 9 references are usable but are not consistently classified by canonicality, source status, and evidence lineage.
+      remediation: Require provenance fields and canonicality metadata for all references.
+    - id: AX-006
+      severity: medium
+      title: Review gates are not yet machine-enforced
+      evidence:
+        - PrismataCore/evolution/kadd/
+      rationale: The collection has good intent and layout, but validation and review rules remain descriptive rather than deterministic.
+      remediation: Add formal review, provenance, and template gates to the operational lifecycle.
