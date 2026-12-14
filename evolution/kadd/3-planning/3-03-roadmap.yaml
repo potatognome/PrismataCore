@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-3-03-ROADMAP
 udi: prismata.kad.planning.roadmap
 kind: knowledge architecture document
-version: 1.1.1
+version: 1.1.2
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-02
-  last-updated: 2026-12-08
+  last-updated: 2026-12-14
   path: evolution/kadd/3-planning/3-03-roadmap.yaml
 
 metadata:
@@ -121,6 +121,17 @@ content:
         - success-metric-verified
         - evidence-artifact-linked
         - proposal-status-approved
+    required-item-fields:
+      - phase
+      - owner
+      - repository-owner
+      - entry-gate
+      - exit-gate
+      - target-window
+      - completion-evidence
+    promotion-gate: >
+      Roadmap entries without explicit gate conditions, accountable ownership,
+      and completion evidence are considered planning-only and not execution-ready.
 
   statuses:
     - planned

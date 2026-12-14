@@ -1,6 +1,7 @@
 # KADD Change Request: Requirement Evidence Envelope
 
-**Status:** Proposed  
+**Status:** Actioned  
+**Actioned Date:** 2026-12-14  
 **Date Submitted:** 2026-12-13  
 **Submitted By:** Alexandria Orchestration Guide  
 **Priority:** High  

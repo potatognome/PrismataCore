@@ -1,5 +1,7 @@
 # KADD Change Proposal and Archive Workflow
 
+Last Updated: 2026-12-14
+
 The KADD governance workflow is a repeatable review cycle for proposals, reviews, implementation, and archival decisions.
 
 ## Operating Model
@@ -15,6 +17,17 @@ The KADD governance workflow is a repeatable review cycle for proposals, reviews
 3. Decision update indicating one of: Proposed, In Review, Changes Requested, Approved, Actioned, Archived, Rejected.
 4. Once implementation is complete, mark the proposal `Status: Actioned` and file it in `evolution/change-requests/actioned-workflow/`.
 5. Retain accepted or superseded artifacts with their change-request or review records for traceability.
+
+## Required Review Gates
+
+Every KADD change must satisfy the following gates before promoting a proposal or making a governance decision:
+
+- Baseline and inventory validation must be complete before review execution.
+- Affected KADs, lifecycle scope, and dependency boundaries must be identified explicitly.
+- Review provenance, document owner, and template selection must be recorded.
+- Scoring method and gating rules must be versioned and applied consistently.
+- Promotion decisions require authoritative evidence from Seshat or an equivalent repository record; otherwise the status remains `BLOCKED`.
+- If any required gate is missing, the proposal is not considered review-ready.
 
 ## Documentation Rules
 

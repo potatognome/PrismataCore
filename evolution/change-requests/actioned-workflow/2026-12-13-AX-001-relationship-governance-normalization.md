@@ -1,6 +1,7 @@
 # KADD Change Request: Relationship Governance Normalization
 
-**Status:** Proposed  
+**Status:** Actioned  
+**Actioned Date:** 2026-12-14  
 **Date Submitted:** 2026-12-13  
 **Submitted By:** Alexandria Orchestration Guide  
 **Priority:** High  

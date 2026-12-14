@@ -1,5 +1,7 @@
 # KADD Reference
 
+Last Updated: 2026-12-14
+
 The architectural intent is maintained in `evolution/kadd/`.
 Use the layered KADD set rather than reconstructing architecture from source files.
 
@@ -19,3 +21,5 @@ Use the layered KADD set rather than reconstructing architecture from source fil
 - Do not change canonical KAD files directly from implementation tasks.
 - Changes to architectural intent require the KADD proposal workflow.
 - KADD operational reports do not supersede canonical KAD content.
+- Relationship, requirement, roadmap, and post-implementation records must carry explicit owner, evidence, and lifecycle metadata when they are used as governance artifacts.
+- Reference entries must declare provenance class, authority status, and canonicality before being treated as review evidence.

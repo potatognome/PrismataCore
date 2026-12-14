@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-2-03-RELATIONSHIPS
 udi: prismata.kad.architecture.relationships
 kind: knowledge architecture document
-version: 1.1.0
+version: 1.1.1
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-02
-  last-updated: 2026-12-07
+  last-updated: 2026-12-14
   path: evolution/kadd/2-architecture/2-03-relationships.yaml 
 
 metadata:
@@ -96,6 +96,20 @@ content:
     - Capabilities should be discoverable through manifests.
     - Validation should occur before operational usage.
     - Archives should preserve provenance and traceability.
+    - Every relationship entry MUST declare a governing owner, dependency direction, and lifecycle state.
+    - Relationship drift MUST trigger review and dependency closure assessment before promotion.
+
+  governance-model:
+    review-gate: required
+    required-fields:
+      - owner
+      - dependency-direction
+      - lifecycle-state
+      - review-status
+      - evidence-source
+    decision-rule: >
+      A relationship record is not promotion-ready until ownership, dependency
+      direction, and lifecycle state are explicit and reviewable.
   
   cardinality-model:
     notation:

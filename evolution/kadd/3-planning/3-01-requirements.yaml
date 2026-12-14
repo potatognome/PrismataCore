@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-3-01-REQUIREMENTS
 udi: prismata.kad.planning.requirements
 kind: knowledge architecture document
-version: 1.1.0
+version: 1.1.1
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-02
-  last-updated: 2026-12-07
+  last-updated: 2026-12-14
   path: evolution/kadd/3-planning/3-01-requirements.yaml
 
 metadata:
@@ -105,6 +105,16 @@ content:
       - verification-method
       - acceptance-evidence
       - implementation-owner
+    required-record-fields:
+      - source-adrs
+      - linked-risks
+      - roadmap-items
+      - verification
+      - acceptance-evidence
+      - implementation-owner
+    promotion-gate: >
+      Requirement records without explicit evidence, ownership, and verification
+      metadata are not considered review-ready for governance or promotion.
 
   requirement-types:
     structural:

@@ -1,13 +1,13 @@
 id: KAD-PRISMATA-9-03-REFERENCES
 udi: prismata.kad.reference.references
 kind: knowledge architecture document
-version: 1.1.1
+version: 1.1.2
 tenant: null
 
 source:
   author: Principal
   created: 2026-11-09
-  last-updated: 2026-12-08
+  last-updated: 2026-12-14
   path: evolution/kadd/9-reference/9-03-references.yaml
 
 metadata:
@@ -162,6 +162,16 @@ content:
       - canonical-status
       - related-kads
       - provenance-confidence
+      - authority-status
+      - evidence-lineage
+    required-classification:
+      - canonical
+      - derivative
+      - draft
+      - legacy
+    governance-rule: >
+      References without provenance class, authority status, and evidence lineage
+      are not valid review evidence for canonical governance decisions.
 
   reference-categories:
     internal-references:

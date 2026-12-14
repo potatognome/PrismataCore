@@ -1,6 +1,8 @@
 # KADD Change Request: Cross-Layer Evidence Matrix
 
-**Status:** Deferred
+**Status:** Actioned  
+**Actioned Date:** 2026-12-14  
+**Date Approved:** 2026-12-14
 **Date Submitted:** 2026-11-23
 **Submitted By:** KADD Integrity & Cohesion Analysis Agent
 **Priority:** High
