@@ -35,8 +35,8 @@ VALIDITY_NONCONFORMANCES = {NONCONFORMANCE_INVALID_SEGMENT_COUNT}
 UNIQUENESS_NONCONFORMANCES = {NONCONFORMANCE_NON_UNIQUE}
 
 SUPPORTED_EXTENSIONS = {".yaml", ".yml", ".json", ".md"}
-UDI_FIELD_NAMES = {"udi", "ref_udi", "udi-ref-set"}
-REFERENCE_FIELD_NAMES = {"ref_udi", "udi-ref-set"}
+UDI_FIELD_NAMES = {"udi", "udi-ref", "udi-ref-set"}
+REFERENCE_FIELD_NAMES = {"udi-ref", "udi-ref-set"}
 
 
 @dataclass

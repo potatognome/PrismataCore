@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-2-04-DECISIONS
+id: KAD-PRISMATA-2-04-DECISIONS
 udi: prismata.kad.architecture.decisions
 kind: knowledge architecture document
 version: 1.1.1
@@ -70,7 +70,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
     
   principal-review:
     review-status: null
@@ -80,7 +80,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 
 notes:
@@ -270,4 +270,5 @@ content:
     rationale: >
       Discoverability enables navigation, reuse,
       governance, preservation, and operational awareness. 
+
 

@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-3-01-REQUIREMENTS
+id: KAD-PRISMATA-3-01-REQUIREMENTS
 udi: prismata.kad.planning.requirements
 kind: knowledge architecture document
 version: 1.1.2
@@ -68,7 +68,7 @@ validation:
       overall-rating: strong
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Requirements define mandatory expectations.
@@ -512,4 +512,5 @@ content:
       statement: >
         Ecosystem operation SHALL prioritize accessibility,
         discoverability, and maintainability.
+
 

@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-9-02-APPENDICES
+id: KAD-PRISMATA-9-02-APPENDICES
 udi: prismata.kad.reference.appendices
 kind: knowledge architecture document
 version: 1.1.1
@@ -98,7 +98,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -108,7 +108,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
   recurring-pass:
   recurring-pass:
@@ -371,3 +371,4 @@ content:
 
     Their purpose is to improve discoverability, onboarding, navigation, governance understanding, and
     long-term knowledge continuity.
+

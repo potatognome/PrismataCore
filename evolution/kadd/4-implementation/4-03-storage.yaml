@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-4-03-STORAGE
+id: KAD-PRISMATA-4-03-STORAGE
 udi: prismata.kad.implementation.storage
 kind: knowledge architecture document
 version: 1.1.1
@@ -90,7 +90,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -100,7 +100,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Storage exists to preserve knowledge rather than files.
@@ -468,3 +468,4 @@ content:
       Storage exists to preserve knowledge,
       context, lineage, and understanding rather
       than merely preserve files.
+

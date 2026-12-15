@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-9-01-GLOSSARY
+id: KAD-PRISMATA-9-01-GLOSSARY
 udi: prismata.kad.reference.glossary
 kind: knowledge architecture document
 version: 1.2.1
@@ -88,7 +88,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -98,7 +98,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
   recurring-pass:
     cadence: monthly
@@ -144,7 +144,7 @@ content:
   categories:
     ecosystem:
       - id: GLOSSARY-001
-        ref_udi: prismata.kad.glossary.prismata
+        udi-ref: prismata.kad.glossary.prismata
         term: Prismata
         acronym: null
         definition: >
@@ -153,7 +153,7 @@ content:
           indexing, and interoperability for metadata-driven ecosystems.
 
       - id: GLOSSARY-002
-        ref_udi: prismata.kad.glossary.universe
+        udi-ref: prismata.kad.glossary.universe
         term: Universe
         acronym: null
         definition: >
@@ -163,7 +163,7 @@ content:
           and related assets.
 
       - id: GLOSSARY-003
-        ref_udi: prismata.kad.glossary.vaultguard
+        udi-ref: prismata.kad.glossary.vaultguard
         term: VaultGuard
         acronym: null
         definition: >
@@ -172,7 +172,7 @@ content:
           and trusted access control.
 
       - id: GLOSSARY-004
-        ref_udi: prismata.kad.glossary.coreprimitives
+        udi-ref: prismata.kad.glossary.coreprimitives
         term: CorePrimitives
         acronym: null
         definition: >
@@ -181,7 +181,7 @@ content:
           functions, and shared capability providers.
 
       - id: GLOSSARY-005
-        ref_udi: prismata.kad.glossary.ecosystem-consumer
+        udi-ref: prismata.kad.glossary.ecosystem-consumer
         term: Ecosystem Consumer
         acronym: null
         definition: >
@@ -191,7 +191,7 @@ content:
 
     documentation:
       - id: GLOSSARY-006
-        ref_udi: prismata.kad.glossary.kadd
+        udi-ref: prismata.kad.glossary.kadd
         term: KADD
         acronym: Knowledge Architecture Documentation Discipline
         definition: >
@@ -200,7 +200,7 @@ content:
           a project's lifecycle.
 
       - id: GLOSSARY-007
-        ref_udi: prismata.kad.glossary.kad
+        udi-ref: prismata.kad.glossary.kad
         term: KAD
         acronym: Knowledge Architecture Document
         definition: >
@@ -208,7 +208,7 @@ content:
           the KADD discipline.
 
       - id: GLOSSARY-008
-        ref_udi: prismata.kad.glossary.kad-collection
+        udi-ref: prismata.kad.glossary.kad-collection
         term: KAD Collection
         acronym: null
         definition: >
@@ -217,7 +217,7 @@ content:
           organization, or ecosystem component.
 
       - id: GLOSSARY-009
-        ref_udi: prismata.kad.glossary.formal-concept-document
+        udi-ref: prismata.kad.glossary.formal-concept-document
         term: Formal Concept Document
         acronym: null
         definition: >
@@ -226,7 +226,7 @@ content:
           rationale, and architectural understanding.
 
       - id: GLOSSARY-010
-        ref_udi: prismata.kad.glossary.authors-notes
+        udi-ref: prismata.kad.glossary.authors-notes
         term: Author's Notes
         acronym: null
         definition: >
@@ -236,7 +236,7 @@ content:
     identity:
 
       - id: GLOSSARY-011
-        ref_udi: prismata.kad.glossary.udi
+        udi-ref: prismata.kad.glossary.udi
         term: UDI
         acronym: Universal Document Identifier
         definition: >
@@ -245,7 +245,7 @@ content:
           configurations, schemas, laws, and other ecosystem assets.
 
       - id: GLOSSARY-012
-        ref_udi: prismata.kad.glossary.udi-subtype
+        udi-ref: prismata.kad.glossary.udi-subtype
         term: UDI Subtype
         acronym: null
         definition: >
@@ -253,27 +253,27 @@ content:
           documentation, discussion, and communication purposes.
 
       - id: GLOSSARY-013
-        ref_udi: prismata.kad.glossary.cudi
+        udi-ref: prismata.kad.glossary.cudi
         term: cUDI
         acronym: Capability UDI
         canonical: false
         alias-of: 
-          ref_udi: prismata.kad.glossary.capability-udi
+          udi-ref: prismata.kad.glossary.capability-udi
         definition: >
           An informal UDI subtype used to describe a capability identity.
 
       - id: GLOSSARY-014
-        ref_udi: prismata.kad.glossary.mudi
+        udi-ref: prismata.kad.glossary.mudi
         term: mUDI
         acronym: Manifest UDI
         canonical: false
         alias-of: 
-          ref_udi: prismata.kad.glossary.manifest-udi
+          udi-ref: prismata.kad.glossary.manifest-udi
         definition: >
           An informal UDI subtype used to describe a manifest artifact.
 
       - id: GLOSSARY-060
-        ref_udi: prismata.kad.glossary.capability-udi
+        udi-ref: prismata.kad.glossary.capability-udi
         term: Capability UDI
         acronym: null
         aliases:
@@ -283,7 +283,7 @@ content:
           Canonical identity term for capability assets.
 
       - id: GLOSSARY-061
-        ref_udi: prismata.kad.glossary.manifest-udi
+        udi-ref: prismata.kad.glossary.manifest-udi
         term: Manifest UDI
         acronym: null
         aliases:
@@ -295,7 +295,7 @@ content:
     architecture:
 
       - id: GLOSSARY-019
-        ref_udi: prismata.kad.glossary.architectural-intent
+        udi-ref: prismata.kad.glossary.architectural-intent
         term: Architectural Intent
         acronym: null
         definition: >
@@ -304,7 +304,7 @@ content:
           implementation details.
 
       - id: GLOSSARY-020
-        ref_udi: prismata.kad.glossary.capability
+        udi-ref: prismata.kad.glossary.capability
         term: Capability
         acronym: null
         definition: >
@@ -312,7 +312,7 @@ content:
           that may be provided or required by a component.
 
       - id: GLOSSARY-021
-        ref_udi: prismata.kad.glossary.capability-definition
+        udi-ref: prismata.kad.glossary.capability-definition
         term: Capability Definition
         acronym: null
         definition: >
@@ -320,7 +320,7 @@ content:
           purpose, intent, identity, and conceptual behavior.
 
       - id: GLOSSARY-022
-        ref_udi: prismata.kad.glossary.capability-manifest
+        udi-ref: prismata.kad.glossary.capability-manifest
         term: Capability Manifest
         acronym: null
         definition: >
@@ -329,7 +329,7 @@ content:
           exposes, and governs.
 
       - id: GLOSSARY-023
-        ref_udi: prismata.kad.glossary.interoperability
+        udi-ref: prismata.kad.glossary.interoperability
         term: Interoperability
         acronym: null
         definition: >
@@ -340,7 +340,7 @@ content:
     knowledge:
 
       - id: GLOSSARY-024
-        ref_udi: prismata.kad.glossary.knowledge-object
+        udi-ref: prismata.kad.glossary.knowledge-object
         term: Knowledge Object
         acronym: null
         definition: >
@@ -349,7 +349,7 @@ content:
           or management of knowledge.
 
       - id: GLOSSARY-025
-        ref_udi: prismata.kad.glossary.knowledge-artifact
+        udi-ref: prismata.kad.glossary.knowledge-artifact
         term: Knowledge Artifact
         acronym: null
         definition: >
@@ -357,7 +357,7 @@ content:
           or communicate knowledge.
 
       - id: GLOSSARY-026
-        ref_udi: prismata.kad.glossary.historical-artifact
+        udi-ref: prismata.kad.glossary.historical-artifact
         term: Historical Artifact
         acronym: null
         definition: >
@@ -365,7 +365,7 @@ content:
           decisions, observations, events, or learned knowledge.
 
       - id: GLOSSARY-027
-        ref_udi: prismata.kad.glossary.knowledge-index
+        udi-ref: prismata.kad.glossary.knowledge-index
         term: Knowledge Index
         acronym: null
         definition: >
@@ -374,7 +374,7 @@ content:
           locate knowledge assets.
 
       - id: GLOSSARY-028
-        ref_udi: prismata.kad.glossary.historical-index
+        udi-ref: prismata.kad.glossary.historical-index
         term: Historical Index
         acronym: null
         definition: >
@@ -383,7 +383,7 @@ content:
           locate historical assets.
 
       - id: GLOSSARY-029
-        ref_udi: prismata.kad.glossary.knowledge-graph
+        udi-ref: prismata.kad.glossary.knowledge-graph
         term: Knowledge Graph
         acronym: null
         definition: >
@@ -392,7 +392,7 @@ content:
           traceability, analysis, and reasoning.
 
       - id: GLOSSARY-030
-        ref_udi: prismata.kad.glossary.authoritative-knowledge-base
+        udi-ref: prismata.kad.glossary.authoritative-knowledge-base
         term: Authoritative Knowledge Base
         acronym: null
         definition: >
@@ -400,7 +400,7 @@ content:
           definitive source of project knowledge and intent.
 
       - id: GLOSSARY-031
-        ref_udi: prismata.kad.glossary.knowledge-custodian
+        udi-ref: prismata.kad.glossary.knowledge-custodian
         term: Knowledge Custodian
         acronym: null
         definition: >
@@ -410,7 +410,7 @@ content:
 
     governance:
       - id: GLOSSARY-032
-        ref_udi: prismata.kad.glossary.principal
+        udi-ref: prismata.kad.glossary.principal
         term: Principal
         acronym: null
         definition: >
@@ -418,7 +418,7 @@ content:
           architecture, governance, and canonical knowledge artifacts.
 
       - id: GLOSSARY-033
-        ref_udi: prismata.kad.glossary.proposal-based-governance
+        udi-ref: prismata.kad.glossary.proposal-based-governance
         term: Proposal-Based Governance
         acronym: null
         definition: >
@@ -427,7 +427,7 @@ content:
           updates.
 
       - id: GLOSSARY-034
-        ref_udi: prismata.kad.glossary.change-proposal
+        udi-ref: prismata.kad.glossary.change-proposal
         term: Change Proposal
         acronym: null
         definition: >
@@ -435,7 +435,7 @@ content:
           modifications to canonical artifacts.
 
       - id: GLOSSARY-035
-        ref_udi: prismata.kad.glossary.source-of-truth
+        udi-ref: prismata.kad.glossary.source-of-truth
         term: Source of Truth
         acronym: null
         definition: >
@@ -443,7 +443,7 @@ content:
           information is considered definitive.
 
       - id: GLOSSARY-036
-        ref_udi: prismata.kad.glossary.source-of-law
+        udi-ref: prismata.kad.glossary.source-of-law
         term: Source of Law
         acronym: null
         definition: >
@@ -452,7 +452,7 @@ content:
           ecosystem validation and operation.
 
       - id: GLOSSARY-037
-        ref_udi: prismata.kad.glossary.adr
+        udi-ref: prismata.kad.glossary.adr
         term: ADR
         acronym: Architecture Decision Record
         definition: >
@@ -460,7 +460,7 @@ content:
           its context, rationale, consequences, and governance status.
 
       - id: GLOSSARY-038
-        ref_udi: prismata.kad.glossary.llr
+        udi-ref: prismata.kad.glossary.llr
         term: LLR
         acronym: Lessons Learned Record
         definition: >
@@ -470,7 +470,7 @@ content:
 
     metadata:
       - id: GLOSSARY-039
-        ref_udi: prismata.kad.glossary.cmf
+        udi-ref: prismata.kad.glossary.cmf
         term: CMF
         acronym: Common Metadata Framework
         definition: >
@@ -479,7 +479,7 @@ content:
           and describe persistent ecosystem artifacts.
           
       - id: GLOSSARY-040
-        ref_udi: prismata.kad.glossary.pso
+        udi-ref: prismata.kad.glossary.pso
         term: PSO
         acronym: Prismata Schematic Object
         definition: >
@@ -487,21 +487,21 @@ content:
           runtime entities within the ecosystem.
 
       - id: GLOSSARY-041
-        ref_udi: prismata.kad.glossary.schema
+        udi-ref: prismata.kad.glossary.schema
         term: Schema
         acronym: null
         definition: >
           A formal definition that describes structure.
 
       - id: GLOSSARY-042
-        ref_udi: prismata.kad.glossary.law
+        udi-ref: prismata.kad.glossary.law
         term: Law
         acronym: null
         definition: >
           A formal definition that describes permitted behavior.
 
       - id: GLOSSARY-043
-        ref_udi: prismata.kad.glossary.metadata
+        udi-ref: prismata.kad.glossary.metadata
         term: Metadata
         acronym: null
         definition: 
@@ -509,7 +509,7 @@ content:
           classify, identify, relate, validate, or discover assets.
 
       - id: GLOSSARY-044
-        ref_udi: prismata.kad.glossary.metadata-driven
+        udi-ref: prismata.kad.glossary.metadata-driven
         term: Metadata-Driven
         acronym: null
         definition: >
@@ -519,7 +519,7 @@ content:
 
     diagnostics:
       - id: GLOSSARY-045
-        ref_udi: prismata.kad.glossary.validation-engine
+        udi-ref: prismata.kad.glossary.validation-engine
         term: Validation Engine
         acronym: null
         definition: >
@@ -528,7 +528,7 @@ content:
           structural requirements.
 
       - id: GLOSSARY-046
-        ref_udi: prismata.kad.glossary.knowledge-integrity-review
+        udi-ref: prismata.kad.glossary.knowledge-integrity-review
         term: Knowledge Integrity Review
         acronym: KIR
         definition: >
@@ -537,7 +537,7 @@ content:
           governance, and quality across a KAD collection.
 
       - id: GLOSSARY-047
-        ref_udi: prismata.kad.glossary.knowledge-graph-readiness
+        udi-ref: prismata.kad.glossary.knowledge-graph-readiness
         term: Knowledge Graph Readiness
         acronym: null
         definition: >
@@ -546,7 +546,7 @@ content:
           analyzable knowledge graph.
 
       - id: GLOSSARY-048
-        ref_udi: prismata.kad.glossary.concept-viability
+        udi-ref: prismata.kad.glossary.concept-viability
         term: Concept Viability
         acronym: null
         definition: >
@@ -554,7 +554,7 @@ content:
           distinct, scalable, reusable, and maintainable.
 
       - id: GLOSSARY-049
-        ref_udi: prismata.kad.glossary.cost-efficiency-assessment
+        udi-ref: prismata.kad.glossary.cost-efficiency-assessment
         term: Cost Efficiency Assessment
         acronym: null
         definition: >
@@ -563,7 +563,7 @@ content:
           relative to delivered value.
 
       - id: GLOSSARY-050
-        ref_udi: prismata.kad.glossary.canonical
+        udi-ref: prismata.kad.glossary.canonical
         term: Canonical
         acronym: null
         definition: >
@@ -571,7 +571,7 @@ content:
           standard, schema, law, or knowledge asset.
 
       - id: GLOSSARY-051
-        ref_udi: prismata.kad.glossary.genesis
+        udi-ref: prismata.kad.glossary.genesis
         term: Genesis
         acronym: null
         definition: >
@@ -582,7 +582,7 @@ content:
           minimum operational state.
 
       - id: GLOSSARY-052
-        ref_udi: prismata.kad.glossary.cam
+        udi-ref: prismata.kad.glossary.cam
         term: CAM
         acronym: Capability Access Matrix
         definition: >
@@ -593,7 +593,7 @@ content:
           capability classification, or interface state.
 
       - id: GLOSSARY-053
-        ref_udi: prismata.kad.glossary.describe
+        udi-ref: prismata.kad.glossary.describe
         term: Describe
         acronym: null
         definition: >
@@ -604,7 +604,7 @@ content:
           available when higher-risk actions are denied.
 
       - id: GLOSSARY-054
-        ref_udi: prismata.kad.glossary.candidate-capability
+        udi-ref: prismata.kad.glossary.candidate-capability
         term: Candidate Capability
         acronym: null
         definition: >
@@ -613,7 +613,7 @@ content:
           yet completed approval or registration.
 
       - id: GLOSSARY-055
-        ref_udi: prismata.kad.glossary.satisficing-resolution
+        udi-ref: prismata.kad.glossary.satisficing-resolution
         term: Satisficing Resolution
         acronym: null
         definition: >
@@ -623,7 +623,7 @@ content:
           or global selection.
 
       - id: GLOSSARY-056
-        ref_udi: prismata.kad.glossary.compliance-profile
+        udi-ref: prismata.kad.glossary.compliance-profile
         term: Compliance Profile
         acronym: null
         definition: >
@@ -633,7 +633,7 @@ content:
           or other addressable ecosystem entity.
 
       - id: GLOSSARY-057
-        ref_udi: prismata.kad.glossary.capability-classification
+        udi-ref: prismata.kad.glossary.capability-classification
         term: Capability Classification
         acronym: null
         definition: >
@@ -643,7 +643,7 @@ content:
           implementation details, or authorization.
 
       - id: GLOSSARY-058
-        ref_udi: prismata.kad.glossary.bounded-capability-collection
+        udi-ref: prismata.kad.glossary.bounded-capability-collection
         term: Bounded Capability Collection
         acronym: null
         definition: >
@@ -652,7 +652,7 @@ content:
           a common operational purpose.
 
       - id: GLOSSARY-059
-        ref_udi: prismata.kad.glossary.capability-origin
+        udi-ref: prismata.kad.glossary.capability-origin
         term: Capability Origin
         acronym: null
         definition: >
@@ -662,22 +662,23 @@ content:
           of an existing implementation.
 
       - id: GLOSSARY-062
-        ref_udi: prismata.kad.glossary.pcms-2026
+        udi-ref: prismata.kad.glossary.pcms-2026
         term: PCMS-2026
         acronym: null
         definition: >
           Menu-driven interaction framework for navigation and orchestration.
 
       - id: GLOSSARY-063
-        ref_udi: prismata.kad.glossary.vile
+        udi-ref: prismata.kad.glossary.vile
         term: VILE
         acronym: null
         definition: >
           Multiline editing environment for ecosystem assets and content.
 
       - id: GLOSSARY-064
-        ref_udi: prismata.kad.glossary.vise
+        udi-ref: prismata.kad.glossary.vise
         term: VISE
         acronym: null
         definition: >
           Structured editing environment for schemas, manifests, objects, and metadata.
+

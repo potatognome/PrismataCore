@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-4-01-INTERFACES
+id: KAD-PRISMATA-4-01-INTERFACES
 udi: prismata.kad.implementation.interfaces
 kind: knowledge architecture document
 version: 1.1.1
@@ -92,7 +92,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -102,7 +102,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Everything addressable is selectable.
@@ -574,3 +574,4 @@ content:
       Together these components establish the
       metadata-driven interface architecture
       of the Prismata ecosystem.
+

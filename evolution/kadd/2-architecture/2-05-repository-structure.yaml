@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-2-05-repository-structure
+id: KAD-PRISMATA-2-05-repository-structure
 udi: prismata.kad.architecture.repository-structure
 kind: knowledge architecture document
 version: 1.1.2
@@ -67,7 +67,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: null
@@ -77,7 +77,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Repository structure should be consistent and follow the defined scaffold to ensure clarity, discoverability, and maintainability.
@@ -234,3 +234,4 @@ content:
     - Validation is explicitly represented.
     - Promotion pathways are visible.
     - Knowledge lineage remains traceable.
+

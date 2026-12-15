@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-1-01-VISION
+id: KAD-PRISMATA-1-01-VISION
 udi: prismata.kad.definitions.vision
 kind: knowledge architecture document
 version: 1.1.2
@@ -58,7 +58,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -68,7 +68,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Prismata is intended to remain small, deterministic, portable, and extensible.
@@ -203,4 +203,5 @@ content:
     historical memory, validation, discoverability, and interoperability for a
     broad ecosystem of applications, agents, devices, services, robots, and
     future cybernetic systems. 
+
 

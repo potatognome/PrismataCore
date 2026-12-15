@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-4-05-DEVELOPMENT
+id: KAD-PRISMATA-4-05-DEVELOPMENT
 udi: prismata.kad.implementation.development
 kind: knowledge architecture document
 version: 1.1.1
@@ -94,7 +94,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -104,7 +104,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Version 1.0.0 represented the initial implementation draft and established the foundational development framework.
@@ -845,3 +845,4 @@ content:
 
     The preferred outcome of development is not merely executable code, but durable,
     understandable, addressable, and governable knowledge.
+

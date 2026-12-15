@@ -1,4 +1,4 @@
-﻿id: KAD-KADD-1-00-DOCUMENTATION-DISCIPLINE
+id: KAD-KADD-1-00-DOCUMENTATION-DISCIPLINE
 udi: kadd.kad.definitions.documentation-discipline
 kind: knowledge architecture document
 version: 2.2.1
@@ -41,7 +41,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -51,7 +51,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Layered architecture-first documentation standard intended for planning, architecture, implementation, operation, and long-term project knowledge management.
@@ -134,7 +134,7 @@ content:
         - operation
 
     kad-layer-5:
-      name: PostImplementation
+      name: Post-Implementation
       purpose: >
         Capture discoveries, observations,
         lessons learned, retrospectives,
@@ -479,3 +479,4 @@ content:
       report_from_standard: true
       dashboard_from_standard: true
       agent_analysis_from_standard: true
+

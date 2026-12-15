@@ -1,4 +1,4 @@
-﻿id: artifact-governance
+id: artifact-governance
 udi: prismata.kad.definitions.artifact-governance
 kind: kad-document
 version: 1.1.1
@@ -84,7 +84,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: null
@@ -94,7 +94,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes: 
   - Artifact governance defines the rules and principles for managing artifacts within the Prismata ecosystem.
@@ -271,4 +271,5 @@ content:
     - Confidence emerges from evidence.
     - Validation remains independent of origin.
     - Validation remains independent of priority.
+
 

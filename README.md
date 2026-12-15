@@ -36,7 +36,7 @@ Purpose: Find what you are looking for or identify what you have
 - version
 - tenant
 
-#### The 5 *Semantic* Fields
+#### The 6 *Semantic* Fields
 Purpose: Cover all Content, Scope, Governance, Status & Metadata
 - source
 - metadata
@@ -83,7 +83,7 @@ PrismataCore includes the validator suite responsible for enforcing:
 - canonical schema correctness
 - relations correctness
 - PSO construction correctness
-- UDI scan reporting across YAML/JSON/Markdown artifacts for root `udi`, singular `ref_udi`, and list `udi-ref-set` fields (`validators/scan_udi_fields.py`)
+- UDI scan reporting across YAML/JSON/Markdown artifacts for root `udi`, `udi-ref`, and list `udi-ref-set` fields (`validators/scan_udi_fields.py`)
 - Externally available recursive UDI candidate scanning for strict four-segment regex matches (`validators/udi_candidate_scanner.py`)
 
 The candidate scanner accepts one folder and is always recursive. It scans

@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-4-02-DATA-MODEL
+id: KAD-PRISMATA-4-02-DATA-MODEL
 udi: prismata.kad.implementation.data-model
 kind: knowledge architecture document
 version: 1.1.1
@@ -86,7 +86,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -96,7 +96,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
  
 notes:
   - Not all addressable entities are artifacts.
@@ -409,3 +409,4 @@ content:
       PSO governs runtime objects.
       Together these models form the canonical
       Prismata data architecture.
+

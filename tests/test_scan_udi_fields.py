@@ -31,7 +31,7 @@ def test_scan_yaml_json_markdown_and_nonconformances():
         )
 
         (root / "b.json").write_text(
-            '{"udi":"prismata.core.test-schema.example","nested":{"udi-ref-set":["prismata.core.test-schema.inner","prismata.core.test-schema.inner"]},"another":{"ref_udi":"prismata.core.test-schema.inner"}}',
+            '{"udi":"prismata.core.test-schema.example","nested":{"udi-ref-set":["prismata.core.test-schema.inner","prismata.core.test-schema.inner"]},"another":{"udi-ref":"prismata.core.test-schema.inner"}}',
             encoding="utf-8",
         )
 
@@ -40,7 +40,7 @@ def test_scan_yaml_json_markdown_and_nonconformances():
                 [
                     "# Artifact",
                     "---",
-                    "ref_udi: prismata.core.test-schema.doc",
+                    "udi-ref: prismata.core.test-schema.doc",
                     "---",
                     "",
                     "udi: prismata.core.test-schema.bad.extra",
@@ -63,7 +63,7 @@ def test_scan_yaml_json_markdown_and_nonconformances():
 
         duplicate_ref_records = [r for r in records if r.udi == "prismata.core.test-schema.inner"]
         assert len(duplicate_ref_records) == 3
-        assert {r.field_name for r in duplicate_ref_records} == {"udi-ref-set", "ref_udi"}
+        assert {r.field_name for r in duplicate_ref_records} == {"udi-ref-set", "udi-ref"}
         assert all(NONCONFORMANCE_NON_UNIQUE not in r.non_conformances for r in duplicate_ref_records)
 
         bad_segment = [r for r in records if r.udi == "prismata.core.test-schema.bad.extra"]
@@ -78,7 +78,7 @@ def test_scan_tolerates_ref_udi_double_colon_key():
             "\n".join(
                 [
                     "items:",
-                    "  - ref_udi:: prismata.kad.test-reference.example",
+                    "  - udi-ref:: prismata.kad.test-reference.example",
                 ]
             )
             + "\n",

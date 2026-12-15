@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-4-04-CONFIGURATION
+id: KAD-PRISMATA-4-04-CONFIGURATION
 udi: prismata.kad.implementation.configuration
 kind: knowledge architecture document
 version: 1.1.1
@@ -89,7 +89,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -99,7 +99,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Configuration exists to alter settings rather than behavior.
@@ -363,3 +363,4 @@ content:
       Together these rules establish a predictable,
       metadata-driven configuration architecture
       for the Prismata ecosystem.
+

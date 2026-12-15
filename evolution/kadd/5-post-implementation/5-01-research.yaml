@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-5-01-RESEARCH
+id: KAD-PRISMATA-5-01-RESEARCH
 udi: prismata.kad.post-implementation.research
 kind: knowledge architecture document
 version: 1.1.2
@@ -95,7 +95,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -105,7 +105,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Research may validate existing assumptions or challenge them.
@@ -282,4 +282,5 @@ content:
     answers but to preserve understanding in
     a durable, discoverable, and governable
     form.
+
 

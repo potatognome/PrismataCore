@@ -1,4 +1,4 @@
-﻿id: KAD-PRISMATA-3-03-ROADMAP
+id: KAD-PRISMATA-3-03-ROADMAP
 udi: prismata.kad.planning.roadmap
 kind: knowledge architecture document
 version: 1.1.3
@@ -70,7 +70,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -80,7 +80,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Roadmap items describe intended future work.
@@ -123,7 +123,7 @@ content:
         - proposal-status-approved
     required-item-fields:
       - id
-      - ref_udi
+      - udi-ref
       - title
       - status
       - objective
@@ -141,7 +141,7 @@ content:
       Roadmap entries without explicit gate conditions, accountable ownership,
       and completion evidence are considered planning-only and not execution-ready.
     conformance-rule: >
-      Every roadmap item must declare a stable id, ref_udi, title, status, objective,
+      Every roadmap item must declare a stable id, udi-ref, title, status, objective,
       success-metric, phase, repository, owner, repository-owner, gate, entry-gate,
       exit-gate, target-window, and completion-evidence before it is considered execution-ready.
 
@@ -154,7 +154,7 @@ content:
 
   roadmap-items:
     - id: ROADMAP-001
-      ref_udi: prismata.kadd.roadmap.core-schema-completion
+      udi-ref: prismata.kadd.roadmap.core-schema-completion
       title: Core Schema Completion
       status: planned
       objective: Complete canonical schema coverage for all foundational ecosystem assets.
@@ -187,7 +187,7 @@ content:
           udi-ref-set: []
 
     - id: ROADMAP-002
-      ref_udi: prismata.kadd.roadmap.core-law-completion
+      udi-ref: prismata.kadd.roadmap.core-law-completion
       title: Core Law Completion
       status: planned
       objective: Complete canonical law coverage for foundational ecosystem structures and behaviors.
@@ -207,7 +207,7 @@ content:
             - prismata.kadd.roadmap.core-schema-completion
 
     - id: ROADMAP-003
-      ref_udi: prismata.kadd.roadmap.cmf-maturation
+      udi-ref: prismata.kadd.roadmap.cmf-maturation
       title: CMF Maturation
       status: planned
       objective: Mature and refine CMF standards, schemas, validators, and supporting documentation.
@@ -230,7 +230,7 @@ content:
             - prismata.kadd.roadmap.core-law-completion
 
     - id: ROADMAP-004
-      ref_udi: prismata.kadd.roadmap.pso-maturation
+      udi-ref: prismata.kadd.roadmap.pso-maturation
       title: PSO Maturation
       status: planned
       objective: Mature and refine PSO standards, schemas, validators, and lifecycle definitions.
@@ -253,7 +253,7 @@ content:
             - prismata.kadd.roadmap.core-law-completion
 
     - id: ROADMAP-005
-      ref_udi: prismata.kadd.roadmap.capability-ecosystem
+      udi-ref: prismata.kadd.roadmap.capability-ecosystem
       title: Capability Ecosystem
       status: planned
       objective: Expand capability definitions, manifests, registries, and composition models.
@@ -278,7 +278,7 @@ content:
             - prismata.kadd.roadmap.pso-maturation
 
     - id: ROADMAP-006
-      ref_udi: prismata.kadd.roadmap.registry-framework
+      udi-ref: prismata.kadd.roadmap.registry-framework
       title: Registry Framework Expansion
       status: planned
       objective: Develop ecosystem-wide discovery and indexing capabilities.
@@ -298,7 +298,7 @@ content:
             - prismata.kadd.roadmap.capability-ecosystem
 
     - id: ROADMAP-007
-      ref_udi: prismata.kadd.roadmap.universe-authoring-environment
+      udi-ref: prismata.kadd.roadmap.universe-authoring-environment
       title: Universe Authoring Environment
       status: planned
       objective: Provide comprehensive authoring, editing, administration, and ecosystem management capabilities.
@@ -321,7 +321,7 @@ content:
             - prismata.kadd.roadmap.registry-framework
 
     - id: ROADMAP-008
-      ref_udi: prismata.kadd.roadmap.universe-schema-editor
+      udi-ref: prismata.kadd.roadmap.universe-schema-editor
       title: Universe Schema Editor
       status: planned
       objective: Provide structured schema management and editing capabilities.
@@ -339,7 +339,7 @@ content:
             - prismata.kadd.roadmap.universe-authoring-environment
 
     - id: ROADMAP-009
-      ref_udi: prismata.kadd.roadmap.universe-object-designer
+      udi-ref: prismata.kadd.roadmap.universe-object-designer
       title: Universe Object Designer
       status: planned
       objective: Enable creation, composition, preview, and validation of ecosystem objects.
@@ -358,7 +358,7 @@ content:
             - prismata.kadd.roadmap.universe-schema-editor
 
     - id: ROADMAP-010
-      ref_udi: prismata.kadd.roadmap.ui-framework-evolution
+      udi-ref: prismata.kadd.roadmap.ui-framework-evolution
       title: UI Framework Evolution
       status: planned
       objective: Expand metadata-driven interface composition and rendering.
@@ -379,7 +379,7 @@ content:
             - prismata.kadd.roadmap.pso-maturation
 
     - id: ROADMAP-011
-      ref_udi: prismata.kadd.roadmap.pcms-2026-evolution
+      udi-ref: prismata.kadd.roadmap.pcms-2026-evolution
       title: PCMS-2026 Evolution
       status: planned
       objective: Expand menu-driven orchestration, navigation, presentation, and interaction capabilities.
@@ -398,7 +398,7 @@ content:
             - prismata.kadd.roadmap.ui-framework-evolution
 
     - id: ROADMAP-012
-      ref_udi: prismata.kadd.roadmap.vile-editor
+      udi-ref: prismata.kadd.roadmap.vile-editor
       title: VILE Editor
       status: planned
       objective: Provide multiline editing workflows for text-centric ecosystem assets.
@@ -416,7 +416,7 @@ content:
             - prismata.kadd.roadmap.universe-authoring-environment
 
     - id: ROADMAP-013
-      ref_udi: prismata.kadd.roadmap.vise-structured-editor
+      udi-ref: prismata.kadd.roadmap.vise-structured-editor
       title: VISE Structured Editor
       status: planned
       objective: Provide structured editing workflows for schemas, manifests, objects, and metadata.
@@ -438,7 +438,7 @@ content:
             - prismata.kadd.roadmap.universe-schema-editor
 
     - id: ROADMAP-014
-      ref_udi: prismata.kadd.roadmap.prismata-labs-expansion
+      udi-ref: prismata.kadd.roadmap.prismata-labs-expansion
       title: PrismataLabs Expansion
       status: planned
       objective: Expand experimentation, composition, simulation, testing, and preview capabilities.
@@ -458,7 +458,7 @@ content:
             - prismata.kadd.roadmap.ui-framework-evolution
 
     - id: ROADMAP-015
-      ref_udi: prismata.kadd.roadmap.vaultguard-foundation
+      udi-ref: prismata.kadd.roadmap.vaultguard-foundation
       title: VaultGuard Foundation
       status: planned
       objective: Mature security, RBAC, archive protection, secrets management, and tenant isolation services.
@@ -480,7 +480,7 @@ content:
           udi-ref-set: []
 
     - id: ROADMAP-016
-      ref_udi: prismata.kadd.roadmap.tenant-governance-model
+      udi-ref: prismata.kadd.roadmap.tenant-governance-model
       title: Tenant Governance Model
       status: planned
       objective: Support tenant-specific governance while preserving compatibility with canonical ecosystem standards.
@@ -500,7 +500,7 @@ content:
             - prismata.kadd.roadmap.vaultguard-foundation
 
     - id: ROADMAP-017
-      ref_udi: prismata.kadd.roadmap.tenant-archive-stewardship
+      udi-ref: prismata.kadd.roadmap.tenant-archive-stewardship
       title: Tenant Archive Stewardship
       status: planned
       objective: Expand preservation, archival, and stewardship capabilities for tenant ecosystems.
@@ -521,7 +521,7 @@ content:
             - prismata.kadd.roadmap.tenant-governance-model
 
     - id: ROADMAP-018
-      ref_udi: prismata.kadd.roadmap.ecosystem-knowledge-indexing
+      udi-ref: prismata.kadd.roadmap.ecosystem-knowledge-indexing
       title: Ecosystem Knowledge Indexing
       status: planned
       objective: Improve classification, indexing, relationships, discoverability, and knowledge navigation.
@@ -542,7 +542,7 @@ content:
             - prismata.kadd.roadmap.registry-framework
 
     - id: ROADMAP-019
-      ref_udi: prismata.kadd.roadmap.reference-object-library
+      udi-ref: prismata.kadd.roadmap.reference-object-library
       title: Reference Object Library
       status: planned
       objective: Expand the collection of validated reference objects, examples, and implementation patterns.
@@ -562,7 +562,7 @@ content:
             - prismata.kadd.roadmap.cmf-maturation
 
     - id: ROADMAP-020
-      ref_udi: prismata.kadd.roadmap.ecosystem-consumer-support
+      udi-ref: prismata.kadd.roadmap.ecosystem-consumer-support
       title: Ecosystem Consumer Support
       status: planned
       objective: Improve the ability of external ecosystem projects to adopt and leverage Prismata standards, capabilities, and governance models.
@@ -585,5 +585,6 @@ content:
           udi-ref-set:
             - prismata.kadd.roadmap.capability-ecosystem
             - prismata.kadd.roadmap.registry-framework
+
 
 

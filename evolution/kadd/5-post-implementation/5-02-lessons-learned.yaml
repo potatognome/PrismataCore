@@ -1,4 +1,4 @@
-﻿id: PRISMATA-KAD-5-02-LESSONS-LEARNED
+id: PRISMATA-KAD-5-02-LESSONS-LEARNED
 udi: prismata.kad.post-implementation.lessons-learned
 kind: knowledge architecture document
 version: 1.1.2
@@ -72,7 +72,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
   
   principal-review:
     review-status: completed
@@ -82,7 +82,7 @@ validation:
       overall-rating: null
       scorecard: []
       udi-ref-set: []
-      file_paths: []
+      file-paths: []
 
 notes:
   - Lessons Learned Records (LLRs) are first-class knowledge artifacts.
@@ -258,6 +258,7 @@ content:
         - 1-01-vision.yaml
         - 2-01-systems.yaml
         - 9-01-glossary.yaml
+
 
 
 
