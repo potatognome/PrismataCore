@@ -1,7 +1,8 @@
-# KADD Proposal: Baseline Manifest and Snapshot Gate
+﻿# KADD Proposal: Baseline Manifest and Snapshot Gate
 
-**Status:** Proposed
+**Status:** Actioned
 **Date Submitted:** 2026-12-14
+**Actioned Date:** 2026-12-16
 **Submitted By:** Alexandria Orchestration Guide
 **Priority:** High
 **Layer:** Cross-layer governance
@@ -54,3 +55,6 @@ Promotion-grade reviews require a deterministic starting point. Without an appro
 
 Status: Proposed
 Recommended outcome: approve for implementation and enforce before the next canonical KADD promotion.
+
+
+

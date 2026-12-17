@@ -1,0 +1,76 @@
+id: KADD-GATE-REGISTRY-PRISMATACORE-2026-12-16
+udi: prismata.kad.review.gate-registry-prismatacore-2026-12-16
+kind: review-gate-registry
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Orchestration Guide
+  created: 2026-12-16
+  last-updated: 2026-12-16
+  path: evolution/reviews/agent/2026-12-16/prismatacore-kadd-review-gate-registry_2026-12-16.yaml
+metadata:
+  name: PrismataCore KADD review gate registry
+  description: Canonical registry of mandatory gates, evidence, and pass criteria for KADD governance decisions.
+  tags:
+    - prismatacore
+    - kadd
+    - governance
+    - registry
+relations:
+  depends_on:
+    - prismata.kad.review.baseline-prismatacore-kadd-2026-12-16
+  provides:
+    - prismata.kad.review.readiness-register
+  conflicts_with: []
+validation:
+  schema: prismata.core.schema.schema
+  status: active
+  errors: []
+notes:
+  - Gates are mandatory and must be declared in the review evidence path.
+  - Missing evidence blocks promotion even when conceptual content is strong.
+content:
+  gate-registry:
+    - gate: baseline-manifest
+      required: true
+      evidence: PrismataCore/evolution/reviews/agent/2026-12-16/prismatacore-kadd-baseline-manifest_2026-12-16.yaml
+      pass-criteria:
+        - manifest-exists
+        - inventory-counts-declared
+        - baseline-scope-declared
+        - review-cycle-declared
+    - gate: record-conformance
+      required: true
+      evidence: PrismataCore/evolution/kadd/3-planning/3-01-requirements.yaml
+      pass-criteria:
+        - required-fields-present
+        - review-status-not-null
+        - owner-and-evidence-declared
+    - gate: provenance-lineage
+      required: true
+      evidence: PrismataCore/evolution/kadd/9-reference/9-03-references.yaml
+      pass-criteria:
+        - canonicality-classified
+        - authority-status-declared
+        - evidence-lineage-present
+    - gate: template-selection
+      required: true
+      evidence: PrismataCore/.github/copilot-instructions.d/kadd-workflow.md
+      pass-criteria:
+        - template-selected
+        - template-version-declared
+        - review-and-archive-status-recorded
+    - gate: scoring-method
+      required: true
+      evidence: PrismataCore/evolution/reviews/agent/2026-12-16
+      pass-criteria:
+        - scorecard-versioned
+        - scoring-method-declared
+        - readiness-outcome-evidenced
+    - gate: canonical-vs-example-boundary
+      required: true
+      evidence: PrismataCore/evolution/kadd/1-definitions/1-05-foundational-narratives.yaml
+      pass-criteria:
+        - illustrative-records-labeled
+        - canonical-records-distinct-from-examples
+        - example-status-not-taken-as-authoritative

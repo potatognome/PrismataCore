@@ -1,0 +1,55 @@
+id: KADD-PROVENANCE-LINEAGE-PRISMATACORE-2026-12-16
+udi: prismata.kad.review.provenance-lineage-prismatacore-2026-12-16
+kind: provenance-lineage-registry
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Orchestration Guide
+  created: 2026-12-16
+  last-updated: 2026-12-16
+  path: evolution/reviews/agent/2026-12-16/prismatacore-kadd-provenance-lineage-registry_2026-12-16.yaml
+metadata:
+  name: PrismataCore KADD provenance lineage registry
+  description: Canonical lineage and provenance attributes required for KADD review and promotion records.
+  tags:
+    - prismatacore
+    - kadd
+    - provenance
+    - lineage
+relations:
+  depends_on:
+    - prismata.kad.review.baseline-prismatacore-kadd-2026-12-16
+  provides: []
+  conflicts_with: []
+validation:
+  schema: prismata.core.schema.schema
+  status: active
+  errors: []
+notes:
+  - Provenance evidence is required before a record is treated as governance-grade.
+  - Canonical, derivative, illustrative, and draft statuses must be recorded explicitly.
+content:
+  provenance-fields:
+    - source
+    - owner
+    - tenant
+    - created
+    - last-updated
+    - review-status
+    - last-agent-review
+    - next-agent-review
+    - canonicality
+    - authority-status
+    - evidence-lineage
+    - approval-state
+  record-classification:
+    canonical: required-for-authoritative-policy
+    derivative: allowed-with-explicit-origin
+    illustrative: permitted-only-when-labeled-non-authoritative
+    draft: permitted-only-when-review-status-is-draft
+  lineage-rules:
+    - every-record-must-declare-origin
+    - every-record-must-declare-owner
+    - every-record-must-declare-review-state
+    - every-canonical-record-must-declare-canonicality
+    - illustrative-records-must-not-be-treated-as-policy

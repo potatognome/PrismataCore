@@ -1,7 +1,8 @@
-# KADD Proposal: Canonical vs Example Boundary Clarification
+﻿# KADD Proposal: Canonical vs Example Boundary Clarification
 
-**Status:** Approved
+**Status:** Actioned
 **Date Submitted:** 2026-12-14
+**Actioned Date:** 2026-12-16
 **Submitted By:** Alexandria Orchestration Guide
 **Priority:** Medium
 **Layer:** Governance clarity
@@ -46,3 +47,6 @@ When canonical and illustrative content are merged, reviews can reasonably treat
 
 Status: Proposed
 Recommended outcome: approve as a documentation and enforcement improvement to reduce governance ambiguity before the next review cycle.
+
+
+

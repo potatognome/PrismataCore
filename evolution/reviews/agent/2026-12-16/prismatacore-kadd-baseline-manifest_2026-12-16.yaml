@@ -1,0 +1,59 @@
+id: KADD-BASELINE-PRISMATACORE-2026-12-16
+udi: prismata.kad.review.baseline-prismatacore-kadd-2026-12-16
+kind: baseline-manifest
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Orchestration Guide
+  created: 2026-12-16
+  last-updated: 2026-12-16
+  path: evolution/reviews/agent/2026-12-16/prismatacore-kadd-baseline-manifest_2026-12-16.yaml
+metadata:
+  name: PrismataCore KADD baseline manifest
+  description: Canonical snapshot manifest for the current PrismataCore KADD review baseline.
+  tags:
+    - prismatacore
+    - kadd
+    - baseline
+    - governance
+relations:
+  depends_on: []
+  provides:
+    - prismata.kad.review.gate-registry
+    - prismata.kad.review.readiness-register
+  conflicts_with: []
+validation:
+  schema: prismata.core.schema.schema
+  status: active
+  errors: []
+notes:
+  - This manifest defines the authoritative operational baseline for the current KADD review cycle.
+  - All review, promotion, and readiness decisions must reference this baseline or explicitly declare a delta.
+content:
+  repository: PrismataCore
+  scope: PrismataCore/evolution/kadd
+  snapshot-date: 2026-12-16
+  baseline-source: working-tree
+  baseline-commit: not-declared
+  review-cycle: 2026-12-16
+  inventory:
+    total-files: 27
+    layer-1-definitions: 8
+    layer-2-architecture: 5
+    layer-3-planning: 3
+    layer-4-implementation: 5
+    layer-5-post-implementation: 3
+    layer-9-reference: 3
+  inclusion-rules:
+    - canonical-kadd-files-under-evolution-kadd
+    - review-and-governance-artifacts-under-evolution-reviews
+    - actioned-workflow-and-proposal-archives-under-evolution-change-requests
+  exclusions:
+    - draft-experimental-artifacts-outside-authoritative-kadd-tree
+    - non-canonical-sdk-usage-docs
+  review-status: blocked-for-promotion
+  approval-state: baseline-declared
+  evidence-paths:
+    - PrismataCore/evolution/kadd
+    - PrismataCore/evolution/reviews/agent/2026-12-16
+    - PrismataCore/.github/copilot-instructions.d/kadd-workflow.md

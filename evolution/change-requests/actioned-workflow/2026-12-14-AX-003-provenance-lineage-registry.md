@@ -1,7 +1,8 @@
-# KADD Proposal: Provenance and Lineage Registry
+﻿# KADD Proposal: Provenance and Lineage Registry
 
-**Status:** Approved
+**Status:** Actioned
 **Date Submitted:** 2026-12-14
+**Actioned Date:** 2026-12-16
 **Submitted By:** Alexandria Orchestration Guide
 **Priority:** High
 **Layer:** Governance and traceability
@@ -52,3 +53,6 @@ The review cannot be trusted as a promotion-grade evidence chain if the lineage 
 
 Status: Proposed
 Recommended outcome: approve and implement as a required traceability gate for the next KADD review cycle.
+
+
+

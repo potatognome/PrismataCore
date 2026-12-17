@@ -1,7 +1,8 @@
-# KADD Proposal: Template Selection and Review Gate Registry
+﻿# KADD Proposal: Template Selection and Review Gate Registry
 
-**Status:** Approved
+**Status:** Actioned
 **Date Submitted:** 2026-12-14
+**Actioned Date:** 2026-12-16
 **Submitted By:** Alexandria Orchestration Guide
 **Priority:** High
 **Layer:** Governance workflow
@@ -52,3 +53,6 @@ A repository can describe a review process without any guarantee that the used t
 
 Status: Proposed
 Recommended outcome: approve as a required control for all reviewable KADD proposals and governance decisions.
+
+
+

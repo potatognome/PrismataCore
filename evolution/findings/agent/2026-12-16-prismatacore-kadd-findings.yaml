@@ -1,0 +1,69 @@
+﻿id: AX-PRISMATACORE-KADD-2026-12-16
+udi: alexandria.meta.finding.prismatacore-kadd-2026-12-16
+kind: finding
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Orchestration Guide
+  created: 2026-12-16
+  last-updated: 2026-12-16
+  path: evolution/findings/agent/2026-12-16-prismatacore-kadd-findings.yaml
+metadata:
+  name: PrismataCore KADD findings for 2026-12-16 review cycle
+  description: Fresh findings generated from the current canonical KADD review cycle after baseline and registry controls were introduced.
+  tags:
+    - alexandria
+    - kadd
+    - prismatacore
+    - review
+    - governance
+relations:
+  depends_on: []
+  provides: []
+  conflicts_with: []
+validation:
+  schema: prismata.core.schema.schema
+  status: reviewed
+  errors: []
+notes:
+  - Findings are based on read-only review of the canonical KADD collection and its 2026-12-16 governance artifacts.
+  - This record does not alter source KADD files.
+content:
+  cycle:
+    repository: PrismataCore
+    scope: PrismataCore/evolution/kadd
+    context_repository: PrismataSDK
+    status: blocked-for-promotion
+  findings:
+    - id: AX-201
+      severity: high
+      title: Registry controls exist but are not yet enforced across all canonical records
+      evidence:
+        - PrismataCore/evolution/reviews/agent/2026-12-16/prismatacore-kadd-baseline-manifest_2026-12-16.yaml
+        - PrismataCore/evolution/reviews/agent/2026-12-16/prismatacore-kadd-review-gate-registry_2026-12-16.yaml
+      rationale: The repository now defines the required baseline, gates, and readiness framework, but the record-level enforcement pattern is still not consistently applied.
+      remediation: Require each canonical KADD record to declare the required metadata and pass the gate validation before review or promotion status is accepted.
+    - id: AX-202
+      severity: high
+      title: Provenance and lineage metadata are defined but not fully normalized in the authoritative records
+      evidence:
+        - PrismataCore/evolution/reviews/agent/2026-12-16/prismatacore-kadd-provenance-lineage-registry_2026-12-16.yaml
+        - PrismataCore/evolution/kadd/9-reference/9-03-references.yaml
+      rationale: The provenance structure is much clearer than the prior cycle, but actual field normalization remains uneven at the instance level.
+      remediation: Normalize lineage and canonicality metadata across all authoritative records and explicitly validate the required fields before promotion.
+    - id: AX-203
+      severity: medium
+      title: Canonical versus illustrative status remains partly ambiguous in the curated examples
+      evidence:
+        - PrismataCore/evolution/kadd/3-planning/3-01-requirements.yaml
+        - PrismataCore/evolution/kadd/5-post-implementation/5-01-research.yaml
+      rationale: The governance boundary between canonical policy and representative examples is much clearer, but a few records still require status labeling to remove ambiguity.
+      remediation: Explicitly label every illustrative record as non-authoritative and ensure the canonical policy set is distinguished from examples in each layer.
+    - id: AX-204
+      severity: medium
+      title: Promotion readiness is documented but not yet operationally satisfied
+      evidence:
+        - PrismataCore/evolution/reviews/agent/2026-12-16/prismatacore-kadd-promotion-readiness-register_2026-12-16.yaml
+        - PrismataCore/.github/copilot-instructions.d/kadd-workflow.md
+      rationale: The readiness register records a blocked outcome, which is appropriate, but the current repository state still depends on manual interpretation for the final decision.
+      remediation: Treat the readiness register as the required gate ledger and block any promotion action until every required gate is marked passed.

@@ -1,7 +1,8 @@
-# KADD Proposal: Versioned Scoring and Promotion Readiness Register
+﻿# KADD Proposal: Versioned Scoring and Promotion Readiness Register
 
-**Status:** Approved
+**Status:** Actioned
 **Date Submitted:** 2026-12-14
+**Actioned Date:** 2026-12-16
 **Submitted By:** Alexandria Orchestration Guide
 **Priority:** High
 **Layer:** Review operations and governance evidence
@@ -50,3 +51,6 @@ A score that cannot be recalculated from a disclosed method is not governance ev
 
 Status: Proposed
 Recommended outcome: approve and implement as a mandatory review operating control for the next canonical KADD promotion cycle.
+
+
+

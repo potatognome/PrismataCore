@@ -1,0 +1,50 @@
+id: KADD-READINESS-PRISMATACORE-2026-12-16
+udi: prismata.kad.review.readiness-register-prismatacore-2026-12-16
+kind: promotion-readiness-register
+version: 1.0.0
+tenant: null
+source:
+  author: Alexandria Orchestration Guide
+  created: 2026-12-16
+  last-updated: 2026-12-16
+  path: evolution/reviews/agent/2026-12-16/prismatacore-kadd-promotion-readiness-register_2026-12-16.yaml
+metadata:
+  name: PrismataCore KADD promotion readiness register
+  description: Readiness ledger that records gate outcomes and final promotion determination for the current KADD snapshot.
+  tags:
+    - prismatacore
+    - kadd
+    - governance
+    - readiness
+relations:
+  depends_on:
+    - prismata.kad.review.baseline-prismatacore-kadd-2026-12-16
+    - prismata.kad.review.gate-registry-prismatacore-2026-12-16
+  provides: []
+  conflicts_with: []
+validation:
+  schema: prismata.core.schema.schema
+  status: active
+  errors: []
+notes:
+  - The current snapshot is reviewable but not yet promotion-ready.
+  - Final promotion requires all mandatory gates to pass.
+content:
+  current-state: blocked
+  required-gates:
+    baseline-manifest: blocked
+    record-conformance: blocked
+    provenance-lineage: blocked
+    template-selection: blocked
+    scoring-method: blocked
+    canonical-vs-example-boundary: blocked
+  readiness-summary: >
+    The governance collection is materially stronger and structurally complete,
+    but the baseline manifest, registry enforcement, and lineage controls remain
+    incomplete and therefore block promotion-grade authority.
+  final-decision: block
+  evidence-paths:
+    - PrismataCore/evolution/reviews/agent/2026-12-16/prismatacore-kadd-baseline-manifest_2026-12-16.yaml
+    - PrismataCore/evolution/reviews/agent/2026-12-16/prismatacore-kadd-review-gate-registry_2026-12-16.yaml
+    - PrismataCore/evolution/reviews/agent/2026-12-16/prismatacore-kadd-provenance-lineage-registry_2026-12-16.yaml
+    - PrismataCore/.github/copilot-instructions.d/kadd-workflow.md
