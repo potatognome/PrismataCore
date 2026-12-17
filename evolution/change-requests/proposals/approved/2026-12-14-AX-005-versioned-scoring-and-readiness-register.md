@@ -1,6 +1,6 @@
 # KADD Proposal: Versioned Scoring and Promotion Readiness Register
 
-**Status:** Proposed
+**Status:** Approved
 **Date Submitted:** 2026-12-14
 **Submitted By:** Alexandria Orchestration Guide
 **Priority:** High
